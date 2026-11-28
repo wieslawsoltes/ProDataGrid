@@ -306,8 +306,13 @@ internal
                 if (widthChanged || heightChanged)
                 {
                     OwningGrid.RowsPresenterAvailableSize = viewport;
-                    DataGridDiagnostics.RecordRowsArrangeMeasureInvalidated();
-                    InvalidateMeasure();
+                    // A presenter arranged at the height it measured measures the same again, and another measure would only repeat this arrange.
+                    var arrangedAtDesiredHeight = !widthChanged && AreScrollInfoSizeClose(DesiredSize.Height, effectiveRowsHeight);
+                    if (!arrangedAtDesiredHeight)
+                    {
+                        DataGridDiagnostics.RecordRowsArrangeMeasureInvalidated();
+                        InvalidateMeasure();
+                    }
                 }
             }
 
