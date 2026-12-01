@@ -13922,6 +13922,16 @@
     },
     {
       "type": "Conceptual",
+      "source_relative_path": "articles/trimming-and-native-aot.md",
+      "output": {
+        ".html": {
+          "relative_path": "articles/trimming-and-native-aot.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
       "source_relative_path": "articles/validation-and-errors.md",
       "output": {
         ".html": {

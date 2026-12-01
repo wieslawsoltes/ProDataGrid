@@ -125,7 +125,7 @@ grid.ItemsSource = view;
 <h2 id="datatable-and-typedescriptor-support">DataTable and TypeDescriptor Support</h2>
 <p>When binding to <code>DataTable.DefaultView</code>, the grid uses <code>TypeDescriptor</code> to resolve column metadata and cell bindings. This allows auto-generated columns without manual indexers.</p>
 <h2 id="trimming-notes">Trimming Notes</h2>
-<p><code>DataGridCollectionView</code> uses reflection and <code>TypeDescriptor</code> to access properties. For trimming or AOT scenarios, prefer explicit columns or a custom collection view that does not rely on reflection.</p>
+<p><code>DataGridCollectionView</code> uses reflection and <code>TypeDescriptor</code> only while reflection is enabled. In a trimmed or Native AOT application it reads values through column accessors and compiled bindings, and <code>AddNew</code> requires <code>NewItemFactory</code>. See <a href="trimming-and-native-aot.html">Trimming and Native AOT</a>.</p>
 
 </article>
 

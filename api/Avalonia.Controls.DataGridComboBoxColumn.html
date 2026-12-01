@@ -492,6 +492,37 @@ Class DataGridComboBoxColumn  <a class="header-action link-secondary" title="Vie
 
 
 
+  <h3 id="Avalonia_Controls_DataGridComboBoxColumn_DisplayMemberBindingProperty" data-uid="Avalonia.Controls.DataGridComboBoxColumn.DisplayMemberBindingProperty">
+  DisplayMemberBindingProperty
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L175"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Defines the <a class="xref" href="Avalonia.Controls.DataGridComboBoxColumn.html#Avalonia_Controls_DataGridComboBoxColumn_DisplayMemberBinding">DisplayMemberBinding</a> property.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly StyledProperty&lt;BindingBase&gt; DisplayMemberBindingProperty</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">StyledProperty</span>&lt;<span class="xref">BindingBase</span>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
   <h3 id="Avalonia_Controls_DataGridComboBoxColumn_DisplayMemberPathProperty" data-uid="Avalonia.Controls.DataGridComboBoxColumn.DisplayMemberPathProperty">
   DisplayMemberPathProperty
   <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L144"><i class="bi bi-code-slash"></i></a>
@@ -648,6 +679,37 @@ that describes how to convert Items into UI elements by using the specified path
 
 
 
+  <h3 id="Avalonia_Controls_DataGridComboBoxColumn_SelectedValueMemberBindingProperty" data-uid="Avalonia.Controls.DataGridComboBoxColumn.SelectedValueMemberBindingProperty">
+  SelectedValueMemberBindingProperty
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L196"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Defines the <a class="xref" href="Avalonia.Controls.DataGridComboBoxColumn.html#Avalonia_Controls_DataGridComboBoxColumn_SelectedValueMemberBinding">SelectedValueMemberBinding</a> property.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly StyledProperty&lt;BindingBase&gt; SelectedValueMemberBindingProperty</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">StyledProperty</span>&lt;<span class="xref">BindingBase</span>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
   <h3 id="Avalonia_Controls_DataGridComboBoxColumn_SelectedValuePathProperty" data-uid="Avalonia.Controls.DataGridComboBoxColumn.SelectedValuePathProperty">
   SelectedValuePathProperty
   <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L159"><i class="bi bi-code-slash"></i></a>
@@ -783,7 +845,7 @@ May return null when no matching resource is found.</p>
 
   <h3 id="Avalonia_Controls_DataGridComboBoxColumn_ClipboardContentBinding" data-uid="Avalonia.Controls.DataGridComboBoxColumn.ClipboardContentBinding">
   ClipboardContentBinding
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L229"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L272"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The binding that will be used to get or set cell content for the clipboard.</p>
@@ -809,6 +871,44 @@ public override BindingBase ClipboardContentBinding { get; set; }</code></pre>
 
 
 
+
+
+
+
+  <a id="Avalonia_Controls_DataGridComboBoxColumn_DisplayMemberBinding_" data-uid="Avalonia.Controls.DataGridComboBoxColumn.DisplayMemberBinding*"></a>
+
+  <h3 id="Avalonia_Controls_DataGridComboBoxColumn_DisplayMemberBinding" data-uid="Avalonia.Controls.DataGridComboBoxColumn.DisplayMemberBinding">
+  DisplayMemberBinding
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L185"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the binding that reads the displayed value from each combo box item.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[AssignBinding]
+[InheritDataTypeFromItems(&quot;ItemsSource&quot;)]
+public BindingBase DisplayMemberBinding { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">BindingBase</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="Avalonia_Controls_DataGridComboBoxColumn_DisplayMemberBinding_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The binding takes precedence over <a class="xref" href="Avalonia.Controls.DataGridComboBoxColumn.html#Avalonia_Controls_DataGridComboBoxColumn_DisplayMemberPath">DisplayMemberPath</a>. A compiled binding reads the
+value without reflection, so it keeps working in trimmed and Native AOT applications.</p>
+</div>
 
 
 
@@ -913,7 +1013,7 @@ public override BindingBase ClipboardContentBinding { get; set; }</code></pre>
 
   <h3 id="Avalonia_Controls_DataGridComboBoxColumn_IsReadOnly" data-uid="Avalonia.Controls.DataGridComboBoxColumn.IsReadOnly">
   IsReadOnly
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L273"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L316"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1008,7 +1108,7 @@ public override BindingBase ClipboardContentBinding { get; set; }</code></pre>
 
   <h3 id="Avalonia_Controls_DataGridComboBoxColumn_SelectedItemBinding" data-uid="Avalonia.Controls.DataGridComboBoxColumn.SelectedItemBinding">
   SelectedItemBinding
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L175"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L218"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The binding applied to <span class="xref">Avalonia.Controls.Primitives.SelectingItemsControl.SelectedItem</span>.</p>
@@ -1041,7 +1141,7 @@ public BindingBase SelectedItemBinding { get; set; }</code></pre>
 
   <h3 id="Avalonia_Controls_DataGridComboBoxColumn_SelectedValueBinding" data-uid="Avalonia.Controls.DataGridComboBoxColumn.SelectedValueBinding">
   SelectedValueBinding
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L193"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L236"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The binding applied to <span class="xref">Avalonia.Controls.Primitives.SelectingItemsControl.SelectedValue</span>.</p>
@@ -1066,6 +1166,45 @@ public BindingBase SelectedValueBinding { get; set; }</code></pre>
 
 
 
+
+
+
+
+  <a id="Avalonia_Controls_DataGridComboBoxColumn_SelectedValueMemberBinding_" data-uid="Avalonia.Controls.DataGridComboBoxColumn.SelectedValueMemberBinding*"></a>
+
+  <h3 id="Avalonia_Controls_DataGridComboBoxColumn_SelectedValueMemberBinding" data-uid="Avalonia.Controls.DataGridComboBoxColumn.SelectedValueMemberBinding">
+  SelectedValueMemberBinding
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L207"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the binding that reads
+<span class="xref">Avalonia.Controls.Primitives.SelectingItemsControl.SelectedValue</span> from each combo box item.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[AssignBinding]
+[InheritDataTypeFromItems(&quot;ItemsSource&quot;)]
+public BindingBase SelectedValueMemberBinding { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">BindingBase</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="Avalonia_Controls_DataGridComboBoxColumn_SelectedValueMemberBinding_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The binding takes precedence over <a class="xref" href="Avalonia.Controls.DataGridComboBoxColumn.html#Avalonia_Controls_DataGridComboBoxColumn_SelectedValuePath">SelectedValuePath</a>. A compiled binding reads the
+value without reflection, so it keeps working in trimmed and Native AOT applications.</p>
+</div>
 
 
 
@@ -1107,7 +1246,7 @@ public BindingBase SelectedValueBinding { get; set; }</code></pre>
 
   <h3 id="Avalonia_Controls_DataGridComboBoxColumn_TextBinding" data-uid="Avalonia.Controls.DataGridComboBoxColumn.TextBinding">
   TextBinding
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L211"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L254"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The binding applied to <span class="xref">Avalonia.Controls.ComboBox.Text</span>.</p>
@@ -1176,7 +1315,7 @@ public BindingBase TextBinding { get; set; }</code></pre>
 
   <h3 id="Avalonia_Controls_DataGridComboBoxColumn_CancelCellEdit_Avalonia_Controls_Control_System_Object_" data-uid="Avalonia.Controls.DataGridComboBoxColumn.CancelCellEdit(Avalonia.Controls.Control,System.Object)">
   CancelCellEdit(Control, object)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L292"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L335"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Causes the column cell being edited to revert to the specified value.</p>
@@ -1212,7 +1351,7 @@ public BindingBase TextBinding { get; set; }</code></pre>
 
   <h3 id="Avalonia_Controls_DataGridComboBoxColumn_GenerateEditingElement_Avalonia_Controls_DataGridCell_System_Object_Avalonia_Controls_Utils_ICellEditBinding__" data-uid="Avalonia.Controls.DataGridComboBoxColumn.GenerateEditingElement(Avalonia.Controls.DataGridCell,System.Object,Avalonia.Controls.Utils.ICellEditBinding@)">
   GenerateEditingElement(DataGridCell, object, out ICellEditBinding)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L318"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L361"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets a <span class="xref">Avalonia.Controls.ComboBox</span> control that is bound to the column's bindings.</p>
@@ -1256,7 +1395,7 @@ public BindingBase TextBinding { get; set; }</code></pre>
 
   <h3 id="Avalonia_Controls_DataGridComboBoxColumn_GenerateElement_Avalonia_Controls_DataGridCell_System_Object_" data-uid="Avalonia.Controls.DataGridComboBoxColumn.GenerateElement(Avalonia.Controls.DataGridCell,System.Object)">
   GenerateElement(DataGridCell, object)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L345"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L388"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets a read-only <span class="xref">Avalonia.Controls.ComboBox</span> control that is bound to the column's bindings.</p>
@@ -1298,7 +1437,7 @@ public BindingBase TextBinding { get; set; }</code></pre>
 
   <h3 id="Avalonia_Controls_DataGridComboBoxColumn_OnPropertyChanged_Avalonia_AvaloniaPropertyChangedEventArgs_" data-uid="Avalonia.Controls.DataGridComboBoxColumn.OnPropertyChanged(Avalonia.AvaloniaPropertyChangedEventArgs)">
   OnPropertyChanged(AvaloniaPropertyChangedEventArgs)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L478"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L523"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Called when a avalonia property changes on the object.</p>
@@ -1331,7 +1470,7 @@ public BindingBase TextBinding { get; set; }</code></pre>
 
   <h3 id="Avalonia_Controls_DataGridComboBoxColumn_PrepareCellForEdit_Avalonia_Controls_Control_Avalonia_Interactivity_RoutedEventArgs_" data-uid="Avalonia.Controls.DataGridComboBoxColumn.PrepareCellForEdit(Avalonia.Controls.Control,Avalonia.Interactivity.RoutedEventArgs)">
   PrepareCellForEdit(Control, RoutedEventArgs)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L365"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L408"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Called when a cell in the column enters editing mode.</p>
@@ -1373,7 +1512,7 @@ public BindingBase TextBinding { get; set; }</code></pre>
 
   <h3 id="Avalonia_Controls_DataGridComboBoxColumn_RefreshCellContent_Avalonia_Controls_Control_System_String_" data-uid="Avalonia.Controls.DataGridComboBoxColumn.RefreshCellContent(Avalonia.Controls.Control,System.String)">
   RefreshCellContent(Control, string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L394"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridComboBoxColumn.cs/#L437"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Called by the DataGrid control when this column asks for its elements to be updated.</p>

@@ -903,6 +903,19 @@ references:
   isSpec: "True"
   fullName: Avalonia.Collections.DataGridCollectionView.NeedsRefresh
   nameWithType: DataGridCollectionView.NeedsRefresh
+- uid: Avalonia.Collections.DataGridCollectionView.NewItemFactory
+  name: NewItemFactory
+  href: api/Avalonia.Collections.DataGridCollectionView.html#Avalonia_Collections_DataGridCollectionView_NewItemFactory
+  commentId: P:Avalonia.Collections.DataGridCollectionView.NewItemFactory
+  fullName: Avalonia.Collections.DataGridCollectionView.NewItemFactory
+  nameWithType: DataGridCollectionView.NewItemFactory
+- uid: Avalonia.Collections.DataGridCollectionView.NewItemFactory*
+  name: NewItemFactory
+  href: api/Avalonia.Collections.DataGridCollectionView.html#Avalonia_Collections_DataGridCollectionView_NewItemFactory_
+  commentId: Overload:Avalonia.Collections.DataGridCollectionView.NewItemFactory
+  isSpec: "True"
+  fullName: Avalonia.Collections.DataGridCollectionView.NewItemFactory
+  nameWithType: DataGridCollectionView.NewItemFactory
 - uid: Avalonia.Collections.DataGridCollectionView.NewItemPlaceholder
   name: NewItemPlaceholder
   href: api/Avalonia.Collections.DataGridCollectionView.html#Avalonia_Collections_DataGridCollectionView_NewItemPlaceholder
@@ -16199,6 +16212,25 @@ references:
   isSpec: "True"
   fullName: Avalonia.Controls.DataGridComboBoxColumn.ClipboardContentBinding
   nameWithType: DataGridComboBoxColumn.ClipboardContentBinding
+- uid: Avalonia.Controls.DataGridComboBoxColumn.DisplayMemberBinding
+  name: DisplayMemberBinding
+  href: api/Avalonia.Controls.DataGridComboBoxColumn.html#Avalonia_Controls_DataGridComboBoxColumn_DisplayMemberBinding
+  commentId: P:Avalonia.Controls.DataGridComboBoxColumn.DisplayMemberBinding
+  fullName: Avalonia.Controls.DataGridComboBoxColumn.DisplayMemberBinding
+  nameWithType: DataGridComboBoxColumn.DisplayMemberBinding
+- uid: Avalonia.Controls.DataGridComboBoxColumn.DisplayMemberBinding*
+  name: DisplayMemberBinding
+  href: api/Avalonia.Controls.DataGridComboBoxColumn.html#Avalonia_Controls_DataGridComboBoxColumn_DisplayMemberBinding_
+  commentId: Overload:Avalonia.Controls.DataGridComboBoxColumn.DisplayMemberBinding
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridComboBoxColumn.DisplayMemberBinding
+  nameWithType: DataGridComboBoxColumn.DisplayMemberBinding
+- uid: Avalonia.Controls.DataGridComboBoxColumn.DisplayMemberBindingProperty
+  name: DisplayMemberBindingProperty
+  href: api/Avalonia.Controls.DataGridComboBoxColumn.html#Avalonia_Controls_DataGridComboBoxColumn_DisplayMemberBindingProperty
+  commentId: F:Avalonia.Controls.DataGridComboBoxColumn.DisplayMemberBindingProperty
+  fullName: Avalonia.Controls.DataGridComboBoxColumn.DisplayMemberBindingProperty
+  nameWithType: DataGridComboBoxColumn.DisplayMemberBindingProperty
 - uid: Avalonia.Controls.DataGridComboBoxColumn.DisplayMemberPath
   name: DisplayMemberPath
   href: api/Avalonia.Controls.DataGridComboBoxColumn.html#Avalonia_Controls_DataGridComboBoxColumn_DisplayMemberPath
@@ -16407,6 +16439,25 @@ references:
   isSpec: "True"
   fullName: Avalonia.Controls.DataGridComboBoxColumn.SelectedValueBinding
   nameWithType: DataGridComboBoxColumn.SelectedValueBinding
+- uid: Avalonia.Controls.DataGridComboBoxColumn.SelectedValueMemberBinding
+  name: SelectedValueMemberBinding
+  href: api/Avalonia.Controls.DataGridComboBoxColumn.html#Avalonia_Controls_DataGridComboBoxColumn_SelectedValueMemberBinding
+  commentId: P:Avalonia.Controls.DataGridComboBoxColumn.SelectedValueMemberBinding
+  fullName: Avalonia.Controls.DataGridComboBoxColumn.SelectedValueMemberBinding
+  nameWithType: DataGridComboBoxColumn.SelectedValueMemberBinding
+- uid: Avalonia.Controls.DataGridComboBoxColumn.SelectedValueMemberBinding*
+  name: SelectedValueMemberBinding
+  href: api/Avalonia.Controls.DataGridComboBoxColumn.html#Avalonia_Controls_DataGridComboBoxColumn_SelectedValueMemberBinding_
+  commentId: Overload:Avalonia.Controls.DataGridComboBoxColumn.SelectedValueMemberBinding
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridComboBoxColumn.SelectedValueMemberBinding
+  nameWithType: DataGridComboBoxColumn.SelectedValueMemberBinding
+- uid: Avalonia.Controls.DataGridComboBoxColumn.SelectedValueMemberBindingProperty
+  name: SelectedValueMemberBindingProperty
+  href: api/Avalonia.Controls.DataGridComboBoxColumn.html#Avalonia_Controls_DataGridComboBoxColumn_SelectedValueMemberBindingProperty
+  commentId: F:Avalonia.Controls.DataGridComboBoxColumn.SelectedValueMemberBindingProperty
+  fullName: Avalonia.Controls.DataGridComboBoxColumn.SelectedValueMemberBindingProperty
+  nameWithType: DataGridComboBoxColumn.SelectedValueMemberBindingProperty
 - uid: Avalonia.Controls.DataGridComboBoxColumn.SelectedValuePath
   name: SelectedValuePath
   href: api/Avalonia.Controls.DataGridComboBoxColumn.html#Avalonia_Controls_DataGridComboBoxColumn_SelectedValuePath

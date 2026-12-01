@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Trimming and Native AOT | ProDataGrid for Avalonia </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Trimming and Native AOT | ProDataGrid for Avalonia ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/wieslawsoltes/ProDataGrid/blob/master/docfx/articles/trimming-and-native-aot.md/#L1">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="">
+<h1 id="trimming-and-native-aot">Trimming and Native AOT</h1>
+
+<p>ProDataGrid publishes without trimming or AOT warnings.
+Every code path that inspects items through reflection or <code>TypeDescriptor</code> runs only while the <code>ProDataGrid.IsReflectionEnabledByDefault</code> feature switch is on.</p>
+<p>The switch is on by default.
+<code>ProDataGrid.targets</code>, which the package imports into the consuming project, turns it off when the project sets <code>PublishTrimmed</code> or <code>PublishAot</code>.
+The trimmer then removes the guarded code.
+The switch is off in a regular build of such a project too, and a debug run behaves like the published application.</p>
+<h2 id="values-without-reflection">Values without reflection</h2>
+<p>With the switch off, the grid reads item values from typed sources only:</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Source of values</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cells, editing, and validation</td>
+<td>The compiled binding of the column.</td>
+</tr>
+<tr>
+<td>Sorting, filtering, distinct-value filtering, searching, summaries, conditional formatting, formula references, and clipboard paste</td>
+<td>The value accessor of the column. A column without one uses its compiled binding when the binding path equals the sort member path of the column.</td>
+</tr>
+<tr>
+<td>Columns from <code>ColumnDefinitionsSource</code></td>
+<td>The accessors of the definitions. See <a href="column-definitions-aot.html">AOT-Friendly Bindings</a> and <a href="column-definitions-source-generators.html">Source Generators</a>.</td>
+</tr>
+<tr>
+<td>Combo box items</td>
+<td><code>DataGridComboBoxColumn.DisplayMemberBinding</code> and <code>SelectedValueMemberBinding</code>.</td>
+</tr>
+<tr>
+<td>New rows</td>
+<td><code>DataGridCollectionView.NewItemFactory</code>.</td>
+</tr>
+<tr>
+<td>Groups</td>
+<td><code>DataGridGeneratedGroupDescription&lt;TItem, TValue&gt;</code> or a custom <code>DataGridGroupDescription</code>.</td>
+</tr>
+<tr>
+<td>Sorting from code</td>
+<td><code>DataGridSortDescription.FromAccessor</code> or <code>DataGridSortDescription.FromComparer</code>.</td>
+</tr>
+<tr>
+<td>Hierarchical children</td>
+<td><code>HierarchicalOptions.ChildrenSelector</code> or <code>HierarchicalModel&lt;T&gt;</code>.</td>
+</tr>
+</tbody>
+</table>
+<p>A grid declared in XAML with compiled bindings needs no further setup:</p>
+<pre><code class="lang-xml">&lt;UserControl x:Name=&quot;Root&quot; x:DataType=&quot;local:PeopleViewModel&quot;&gt;
+  &lt;DataGrid ItemsSource=&quot;{Binding People}&quot;&gt;
+    &lt;DataGrid.Columns&gt;
+      &lt;DataGridTextColumn Header=&quot;Name&quot; x:DataType=&quot;local:Person&quot; Binding=&quot;{Binding Name}&quot; /&gt;
+      &lt;DataGridTextColumn Header=&quot;Age&quot; x:DataType=&quot;local:Person&quot; Binding=&quot;{Binding Age}&quot; /&gt;
+      &lt;DataGridComboBoxColumn Header=&quot;Department&quot;
+                              ItemsSource=&quot;{Binding #Root.((local:PeopleViewModel)DataContext).Departments}&quot;
+                              SelectedItemBinding=&quot;{Binding Department, x:DataType=local:Person}&quot;
+                              DisplayMemberBinding=&quot;{Binding Name, x:DataType=local:Department}&quot; /&gt;
+    &lt;/DataGrid.Columns&gt;
+  &lt;/DataGrid&gt;
+&lt;/UserControl&gt;
+</code></pre>
+<p>A header click sorts these columns, and the filter, search, and summary features read the same properties the cells show.</p>
+<p>Groups and new rows come from typed delegates:</p>
+<pre><code class="lang-csharp">var people = new DataGridCollectionView(items)
+{
+    NewItemFactory = () =&gt; new Person()
+};
+
+people.GroupDescriptions.Add(
+    new DataGridGeneratedGroupDescription&lt;Person, string&gt;(&quot;department&quot;, person =&gt; person.Department.Name));
+</code></pre>
+<p>The preceding code creates a <code>Person</code> for every new row and groups the rows by the name of the department.</p>
+<h2 id="features-that-require-reflection">Features that require reflection</h2>
+<p>With the switch off, the following features are unavailable, and the grid logs a sort it skips:</p>
+<ul>
+<li><code>AutoGenerateColumns</code>.</li>
+<li><code>DataGridSortDescription.FromPath</code>, <code>DataGridPathGroupDescription</code>, and path group descriptions restored from saved state.</li>
+<li>A column whose <code>SortMemberPath</code> differs from the path of its binding, unless the column has a value accessor.</li>
+<li><code>DataGridComboBoxColumn.DisplayMemberPath</code> and <code>SelectedValuePath</code>.</li>
+<li><code>HierarchicalOptions.ChildrenPropertyPath</code>, which reports an <code>InvalidOperationException</code> as the load error of the node, and <code>IsExpandedPropertyPath</code>, which throws one.</li>
+<li><code>DataTable</code> sources and other items described through <code>TypeDescriptor</code>.</li>
+<li><code>AddNew</code> without <code>NewItemFactory</code>.
+<code>CanAddNew</code> returns <code>false</code>.</li>
+</ul>
+<p>Reflection bindings, such as <code>new Binding(&quot;Name&quot;)</code> in code or a XAML binding with <code>x:CompileBindings=&quot;False&quot;</code>, are an Avalonia limitation and report their own trimming warnings.</p>
+<h2 id="keeping-reflection-in-a-trimmed-application">Keeping reflection in a trimmed application</h2>
+<p>Set the <code>ProDataGridIsReflectionEnabledByDefault</code> MSBuild property to keep the reflection paths in a trimmed or Native AOT publication:</p>
+<pre><code class="lang-xml">&lt;PropertyGroup&gt;
+  &lt;ProDataGridIsReflectionEnabledByDefault&gt;true&lt;/ProDataGridIsReflectionEnabledByDefault&gt;
+&lt;/PropertyGroup&gt;
+</code></pre>
+<p>The application then owns every trimming failure of the item types the grid inspects.</p>
+<h2 id="verification">Verification</h2>
+<p><code>tests/Avalonia.Controls.DataGrid.AotSmoke</code> declares a grid in XAML with compiled bindings.
+The CI publishes it with Native AOT and treats every trimming warning as an error.
+The native binary runs sorting, filtering, searching, editing, grouping, and combo box scenarios.
+<code>tests/ProDataGrid.SourceGeneration.AotSmoke</code> covers generated schemas.</p>
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/docfx/articles/trimming-and-native-aot.md/#L1" class="edit-link">Edit this page</a>
+        </div>
+
+        <div class="next-article d-print-none border-top" id="nextArticle"></div>
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

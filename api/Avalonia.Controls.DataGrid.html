@@ -112,7 +112,6 @@ Class DataGrid  <a class="header-action link-secondary" title="View source" href
 [TemplatePart(&quot;PART_TopRightCornerHeader&quot;, typeof(ContentControl))]
 [TemplatePart(&quot;PART_VerticalScrollbar&quot;, typeof(ScrollBar))]
 [PseudoClasses(new string[] { &quot;:invalid&quot;, &quot;:empty-rows&quot;, &quot;:empty-columns&quot; })]
-[RequiresUnreferencedCode(&quot;DataGrid inspects data items via reflection and is not compatible with trimming.&quot;)]
 public class DataGrid : TemplatedControl, INotifyPropertyChanged, IDataContextProvider, ILogical, IThemeVariantHost, IResourceHost, IResourceNode, IStyleHost, ISetLogicalParent, ISetInheritanceParent, ISupportInitialize, INamed, IInputElement, IDataTemplateHost, ISetterValue</code></pre>
   </div>
 
@@ -1225,7 +1224,7 @@ public class DataGrid : TemplatedControl, INotifyPropertyChanged, IDataContextPr
 
   <h3 id="Avalonia_Controls_DataGrid__ctor" data-uid="Avalonia.Controls.DataGrid.#ctor">
   DataGrid()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L658"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L660"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Initializes a new instance of the <a class="xref" href="Avalonia.Controls.DataGrid.html">DataGrid</a> class.</p>
@@ -3419,7 +3418,7 @@ hierarchical model is created.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_HorizontalScrollEvent" data-uid="Avalonia.Controls.DataGrid.HorizontalScrollEvent">
   HorizontalScrollEvent
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L522"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L521"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Identifies the <a class="xref" href="Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_HorizontalScroll">HorizontalScroll</a> routed event.</p>
@@ -5630,7 +5629,7 @@ sorting model is created.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_VerticalScrollEvent" data-uid="Avalonia.Controls.DataGrid.VerticalScrollEvent">
   VerticalScrollEvent
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L533"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L532"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Identifies the <a class="xref" href="Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_VerticalScroll">VerticalScroll</a> routed event.</p>
@@ -6538,7 +6537,7 @@ If unset, built-in exporters (text, CSV, HTML) are used.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_ClipboardImportModel" data-uid="Avalonia.Controls.DataGrid.ClipboardImportModel">
   ClipboardImportModel
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2597"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2599"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets or sets the clipboard import model that drives paste behavior.</p>
@@ -6570,7 +6569,7 @@ If unset, built-in exporters (text, CSV, HTML) are used.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_ClipboardImportModelFactory" data-uid="Avalonia.Controls.DataGrid.ClipboardImportModelFactory">
   ClipboardImportModelFactory
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2260"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2262"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Optional factory used when creating the default clipboard import model.</p>
@@ -6634,7 +6633,7 @@ If unset, built-in exporters (text, CSV, HTML) are used.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_ColumnDefinitions" data-uid="Avalonia.Controls.DataGrid.ColumnDefinitions">
   ColumnDefinitions
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L829"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L831"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets the columns collection used for inline or programmatic column definitions.</p>
@@ -6666,7 +6665,7 @@ If unset, built-in exporters (text, CSV, HTML) are used.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_ColumnDefinitionsSource" data-uid="Avalonia.Controls.DataGrid.ColumnDefinitionsSource">
   ColumnDefinitionsSource
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L815"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L817"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets or sets the bound column definitions source. Definitions may be shared by multiple grids;
@@ -6987,7 +6986,7 @@ each grid materializes its own column instances. IList + INotifyCollectionChange
 
   <h3 id="Avalonia_Controls_DataGrid_Columns" data-uid="Avalonia.Controls.DataGrid.Columns">
   Columns
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L800"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L802"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets or sets the bound columns source (IList + INotifyCollectionChanged enables TwoWay sync).</p>
@@ -7083,7 +7082,7 @@ each grid materializes its own column instances. IList + INotifyCollectionChange
 
   <h3 id="Avalonia_Controls_DataGrid_ConditionalFormattingAdapterFactory" data-uid="Avalonia.Controls.DataGrid.ConditionalFormattingAdapterFactory">
   ConditionalFormattingAdapterFactory
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2458"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2460"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Optional factory for creating the conditional formatting adapter. Use this to plug in a custom
@@ -7116,7 +7115,7 @@ adapter without subclassing <a class="xref" href="Avalonia.Controls.DataGrid.htm
 
   <h3 id="Avalonia_Controls_DataGrid_ConditionalFormattingModel" data-uid="Avalonia.Controls.DataGrid.ConditionalFormattingModel">
   ConditionalFormattingModel
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2564"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2566"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets or sets the conditional formatting model that drives cell and row styling.</p>
@@ -7148,7 +7147,7 @@ adapter without subclassing <a class="xref" href="Avalonia.Controls.DataGrid.htm
 
   <h3 id="Avalonia_Controls_DataGrid_ConditionalFormattingModelFactory" data-uid="Avalonia.Controls.DataGrid.ConditionalFormattingModelFactory">
   ConditionalFormattingModelFactory
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2233"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2235"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Optional factory used when creating the default conditional formatting model.</p>
@@ -7373,7 +7372,7 @@ after committing the current cell.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_EditingInteractionModel" data-uid="Avalonia.Controls.DataGrid.EditingInteractionModel">
   EditingInteractionModel
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2606"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2608"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets or sets the editing interaction model that drives edit triggers and text input behavior.</p>
@@ -7405,7 +7404,7 @@ after committing the current cell.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_EditingInteractionModelFactory" data-uid="Avalonia.Controls.DataGrid.EditingInteractionModelFactory">
   EditingInteractionModelFactory
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2269"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2271"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Optional factory used when creating the default editing interaction model.</p>
@@ -7469,7 +7468,7 @@ after committing the current cell.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_FastPathOptions" data-uid="Avalonia.Controls.DataGrid.FastPathOptions">
   FastPathOptions
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2415"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2417"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Options for enabling accessor-only fast paths in sorting, filtering, and searching.</p>
@@ -7501,7 +7500,7 @@ after committing the current cell.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_FillModel" data-uid="Avalonia.Controls.DataGrid.FillModel">
   FillModel
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2579"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2581"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets or sets the fill model that drives the fill handle behavior.</p>
@@ -7533,7 +7532,7 @@ after committing the current cell.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_FillModelFactory" data-uid="Avalonia.Controls.DataGrid.FillModelFactory">
   FillModelFactory
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2242"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2244"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Optional factory used when creating the default fill model.</p>
@@ -7565,7 +7564,7 @@ after committing the current cell.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_FilteringAdapterFactory" data-uid="Avalonia.Controls.DataGrid.FilteringAdapterFactory">
   FilteringAdapterFactory
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2357"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2359"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Optional factory for creating the filtering adapter. Use this to plug in a custom adapter
@@ -7598,7 +7597,7 @@ after committing the current cell.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_FilteringModel" data-uid="Avalonia.Controls.DataGrid.FilteringModel">
   FilteringModel
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2546"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2548"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets or sets the filtering model that drives column filtering.</p>
@@ -7630,7 +7629,7 @@ after committing the current cell.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_FilteringModelFactory" data-uid="Avalonia.Controls.DataGrid.FilteringModelFactory">
   FilteringModelFactory
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2215"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2217"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Optional factory used when creating the default filtering model.</p>
@@ -7662,7 +7661,7 @@ after committing the current cell.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_FormulaModel" data-uid="Avalonia.Controls.DataGrid.FormulaModel">
   FormulaModel
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2570"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2572"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -7853,7 +7852,7 @@ after committing the current cell.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_HierarchicalAdapterFactory" data-uid="Avalonia.Controls.DataGrid.HierarchicalAdapterFactory">
   HierarchicalAdapterFactory
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2287"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2289"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Optional factory for creating the hierarchical adapter.</p>
@@ -7885,7 +7884,7 @@ after committing the current cell.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_HierarchicalModel" data-uid="Avalonia.Controls.DataGrid.HierarchicalModel">
   HierarchicalModel
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2615"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2617"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets or sets the hierarchical model that drives tree-like rows.</p>
@@ -7917,7 +7916,7 @@ after committing the current cell.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_HierarchicalModelFactory" data-uid="Avalonia.Controls.DataGrid.HierarchicalModelFactory">
   HierarchicalModelFactory
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2278"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2280"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Optional factory used when creating the default hierarchical model.</p>
@@ -7949,7 +7948,7 @@ after committing the current cell.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_HierarchicalRowsEnabled" data-uid="Avalonia.Controls.DataGrid.HierarchicalRowsEnabled">
   HierarchicalRowsEnabled
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2296"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2298"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Enables hierarchical row rendering through <a class="xref" href="Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_HierarchicalModel">HierarchicalModel</a>.</p>
@@ -8045,7 +8044,7 @@ after committing the current cell.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_IsMultiSortEnabled" data-uid="Avalonia.Controls.DataGrid.IsMultiSortEnabled">
   IsMultiSortEnabled
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2491"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2493"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Enables or disables multi-column sorting (Shift + click).</p>
@@ -8338,7 +8337,7 @@ Use <span class="xref">Avalonia.Input.KeyGesture.Key</span> set to <span class="
 
   <h3 id="Avalonia_Controls_DataGrid_OwnsSortDescriptions" data-uid="Avalonia.Controls.DataGrid.OwnsSortDescriptions">
   OwnsSortDescriptions
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2521"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2523"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>When true the sorting model overwrites the view's SortDescriptions; when false it observes external changes.</p>
@@ -8370,7 +8369,7 @@ Use <span class="xref">Avalonia.Input.KeyGesture.Key</span> set to <span class="
 
   <h3 id="Avalonia_Controls_DataGrid_RangeInteractionModel" data-uid="Avalonia.Controls.DataGrid.RangeInteractionModel">
   RangeInteractionModel
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2588"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2590"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets or sets the range interaction model that drives selection drag and fill handle ranges.</p>
@@ -8402,7 +8401,7 @@ Use <span class="xref">Avalonia.Input.KeyGesture.Key</span> set to <span class="
 
   <h3 id="Avalonia_Controls_DataGrid_RangeInteractionModelFactory" data-uid="Avalonia.Controls.DataGrid.RangeInteractionModelFactory">
   RangeInteractionModelFactory
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2251"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2253"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Optional factory used when creating the default range interaction model.</p>
@@ -8509,7 +8508,7 @@ marked invisible. Defaults to offscreen.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_ReferenceIndexResolver" data-uid="Avalonia.Controls.DataGrid.ReferenceIndexResolver">
   ReferenceIndexResolver
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2125"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2127"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Optional hook used to resolve an item index for reference-based selection lookups.
@@ -9090,7 +9089,7 @@ If not set, a default average-based estimator is used.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_SearchAdapterFactory" data-uid="Avalonia.Controls.DataGrid.SearchAdapterFactory">
   SearchAdapterFactory
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2386"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2388"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Optional factory for creating the search adapter. Use this to plug in a custom adapter
@@ -9123,7 +9122,7 @@ If not set, a default average-based estimator is used.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_SearchModel" data-uid="Avalonia.Controls.DataGrid.SearchModel">
   SearchModel
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2555"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2557"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets or sets the search model that drives global search.</p>
@@ -9155,7 +9154,7 @@ If not set, a default average-based estimator is used.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_SearchModelFactory" data-uid="Avalonia.Controls.DataGrid.SearchModelFactory">
   SearchModelFactory
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2224"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2226"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Optional factory used when creating the default search model.</p>
@@ -9187,7 +9186,7 @@ If not set, a default average-based estimator is used.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_SelectedCells" data-uid="Avalonia.Controls.DataGrid.SelectedCells">
   SelectedCells
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L866"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L868"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets or sets the collection of selected cells.</p>
@@ -9219,7 +9218,7 @@ If not set, a default average-based estimator is used.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_SelectedColumns" data-uid="Avalonia.Controls.DataGrid.SelectedColumns">
   SelectedColumns
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L898"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L900"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets or sets the collection of selected columns.</p>
@@ -9316,7 +9315,7 @@ If not set, a default average-based estimator is used.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_SelectedItems" data-uid="Avalonia.Controls.DataGrid.SelectedItems">
   SelectedItems
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L838"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L840"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets a list that contains the data items corresponding to the selected rows.</p>
@@ -9348,7 +9347,7 @@ If not set, a default average-based estimator is used.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_Selection" data-uid="Avalonia.Controls.DataGrid.Selection">
   Selection
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L929"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L931"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets or sets the selection model that drives row selection.</p>
@@ -9412,7 +9411,7 @@ If not set, a default average-based estimator is used.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_SelectionModelFactory" data-uid="Avalonia.Controls.DataGrid.SelectionModelFactory">
   SelectionModelFactory
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2114"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2116"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Optional factory used when creating the default selection model.</p>
@@ -9572,7 +9571,7 @@ If not set, a default average-based estimator is used.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_SortCycleMode" data-uid="Avalonia.Controls.DataGrid.SortCycleMode">
   SortCycleMode
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2506"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2508"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Controls the sort direction cycle (two-state or three-state).</p>
@@ -9604,7 +9603,7 @@ If not set, a default average-based estimator is used.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_SortingAdapterFactory" data-uid="Avalonia.Controls.DataGrid.SortingAdapterFactory">
   SortingAdapterFactory
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2327"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2329"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Optional factory for creating the sorting adapter. Use this to plug in a custom adapter
@@ -9637,7 +9636,7 @@ If not set, a default average-based estimator is used.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_SortingModel" data-uid="Avalonia.Controls.DataGrid.SortingModel">
   SortingModel
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2537"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2539"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets or sets the sorting model that drives column sorting.</p>
@@ -9669,7 +9668,7 @@ If not set, a default average-based estimator is used.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_SortingModelFactory" data-uid="Avalonia.Controls.DataGrid.SortingModelFactory">
   SortingModelFactory
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2206"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2208"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Optional factory used when creating the default sorting model.</p>
@@ -10764,7 +10763,7 @@ theme, a finite <a class="xref" href="Avalonia.Controls.DataGrid.html#Avalonia_C
 
   <h3 id="Avalonia_Controls_DataGrid_ClearContainerForItemOverride_Avalonia_Controls_DataGridRow_System_Object_" data-uid="Avalonia.Controls.DataGrid.ClearContainerForItemOverride(Avalonia.Controls.DataGridRow,System.Object)">
   ClearContainerForItemOverride(DataGridRow, object)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L144"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L143"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Invoked when clearing a row container for reuse or removal.</p>
@@ -10798,7 +10797,7 @@ theme, a finite <a class="xref" href="Avalonia.Controls.DataGrid.html#Avalonia_C
 
   <h3 id="Avalonia_Controls_DataGrid_ClearFilter_Avalonia_Controls_DataGridColumn_" data-uid="Avalonia.Controls.DataGrid.ClearFilter(Avalonia.Controls.DataGridColumn)">
   ClearFilter(DataGridColumn)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L6245"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L6260"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Clears the active filter for the provided column.</p>
@@ -10837,7 +10836,7 @@ theme, a finite <a class="xref" href="Avalonia.Controls.DataGrid.html#Avalonia_C
 
   <h3 id="Avalonia_Controls_DataGrid_ClearFilterByColumnId_System_Object_" data-uid="Avalonia.Controls.DataGrid.ClearFilterByColumnId(System.Object)">
   ClearFilterByColumnId(object)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L6266"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L6281"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Clears the active filter for the provided column id.</p>
@@ -11128,7 +11127,7 @@ theme, a finite <a class="xref" href="Avalonia.Controls.DataGrid.html#Avalonia_C
 
   <h3 id="Avalonia_Controls_DataGrid_CreateClipboardImportModel" data-uid="Avalonia.Controls.DataGrid.CreateClipboardImportModel">
   CreateClipboardImportModel()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2189"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2191"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates the default clipboard import model for the grid. Override or set
@@ -11161,7 +11160,7 @@ theme, a finite <a class="xref" href="Avalonia.Controls.DataGrid.html#Avalonia_C
 
   <h3 id="Avalonia_Controls_DataGrid_CreateConditionalFormattingAdapter_Avalonia_Controls_DataGridConditionalFormatting_IConditionalFormattingModel_" data-uid="Avalonia.Controls.DataGrid.CreateConditionalFormattingAdapter(Avalonia.Controls.DataGridConditionalFormatting.IConditionalFormattingModel)">
   CreateConditionalFormattingAdapter(IConditionalFormattingModel)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2783"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2785"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates the adapter that connects the conditional formatting model to the grid.</p>
@@ -11200,7 +11199,7 @@ theme, a finite <a class="xref" href="Avalonia.Controls.DataGrid.html#Avalonia_C
 
   <h3 id="Avalonia_Controls_DataGrid_CreateConditionalFormattingModel" data-uid="Avalonia.Controls.DataGrid.CreateConditionalFormattingModel">
   CreateConditionalFormattingModel()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2157"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2159"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -11231,7 +11230,7 @@ theme, a finite <a class="xref" href="Avalonia.Controls.DataGrid.html#Avalonia_C
 
   <h3 id="Avalonia_Controls_DataGrid_CreateEditingInteractionModel" data-uid="Avalonia.Controls.DataGrid.CreateEditingInteractionModel">
   CreateEditingInteractionModel()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2198"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2200"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates the default editing interaction model for the grid. Override or set
@@ -11264,7 +11263,7 @@ theme, a finite <a class="xref" href="Avalonia.Controls.DataGrid.html#Avalonia_C
 
   <h3 id="Avalonia_Controls_DataGrid_CreateFillModel" data-uid="Avalonia.Controls.DataGrid.CreateFillModel">
   CreateFillModel()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2171"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2173"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates the default fill model for the grid. Override or set <a class="xref" href="Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_FillModelFactory">FillModelFactory</a>
@@ -11297,7 +11296,7 @@ before construction completes to supply a custom implementation.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_CreateFilteringAdapter_Avalonia_Controls_DataGridFiltering_IFilteringModel_" data-uid="Avalonia.Controls.DataGrid.CreateFilteringAdapter(Avalonia.Controls.DataGridFiltering.IFilteringModel)">
   CreateFilteringAdapter(IFilteringModel)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2684"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2686"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates the adapter that connects the filtering model to the grid.</p>
@@ -11336,7 +11335,7 @@ before construction completes to supply a custom implementation.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_CreateFilteringModel" data-uid="Avalonia.Controls.DataGrid.CreateFilteringModel">
   CreateFilteringModel()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2147"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2149"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -11367,7 +11366,7 @@ before construction completes to supply a custom implementation.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_CreateFormulaModel" data-uid="Avalonia.Controls.DataGrid.CreateFormulaModel">
   CreateFormulaModel()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2162"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2164"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -11398,7 +11397,7 @@ before construction completes to supply a custom implementation.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_CreateHierarchicalAdapter_Avalonia_Controls_DataGridHierarchical_IHierarchicalModel_" data-uid="Avalonia.Controls.DataGrid.CreateHierarchicalAdapter(Avalonia.Controls.DataGridHierarchical.IHierarchicalModel)">
   CreateHierarchicalAdapter(IHierarchicalModel)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2808"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2810"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates the adapter that connects the hierarchical model to the grid.</p>
@@ -11437,7 +11436,7 @@ before construction completes to supply a custom implementation.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_CreateHierarchicalModel" data-uid="Avalonia.Controls.DataGrid.CreateHierarchicalModel">
   CreateHierarchicalModel()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2136"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2138"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -11468,7 +11467,7 @@ before construction completes to supply a custom implementation.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_CreateRangeInteractionModel" data-uid="Avalonia.Controls.DataGrid.CreateRangeInteractionModel">
   CreateRangeInteractionModel()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2180"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2182"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates the default range interaction model for the grid. Override or set
@@ -11501,7 +11500,7 @@ before construction completes to supply a custom implementation.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_CreateSearchAdapter_Avalonia_Controls_DataGridSearching_ISearchModel_" data-uid="Avalonia.Controls.DataGrid.CreateSearchAdapter(Avalonia.Controls.DataGridSearching.ISearchModel)">
   CreateSearchAdapter(ISearchModel)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2719"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2721"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates the adapter that connects the search model to the grid.</p>
@@ -11540,7 +11539,7 @@ before construction completes to supply a custom implementation.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_CreateSearchModel" data-uid="Avalonia.Controls.DataGrid.CreateSearchModel">
   CreateSearchModel()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2152"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2154"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -11571,7 +11570,7 @@ before construction completes to supply a custom implementation.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_CreateSelectionModel" data-uid="Avalonia.Controls.DataGrid.CreateSelectionModel">
   CreateSelectionModel()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2106"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2108"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates the default selection model for the grid. Override to supply a custom model or
@@ -11604,7 +11603,7 @@ set <a class="xref" href="Avalonia.Controls.DataGrid.html#Avalonia_Controls_Data
 
   <h3 id="Avalonia_Controls_DataGrid_CreateSelectionModelAdapter_Avalonia_Controls_Selection_ISelectionModel_" data-uid="Avalonia.Controls.DataGrid.CreateSelectionModelAdapter(Avalonia.Controls.Selection.ISelectionModel)">
   CreateSelectionModelAdapter(ISelectionModel)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L6404"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L6419"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates the adapter that wraps an <span class="xref">Avalonia.Controls.Selection.ISelectionModel</span> for this grid. Override
@@ -11643,7 +11642,7 @@ to customize index/slot mapping or SelectedItems projection.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_CreateSortingAdapter_Avalonia_Controls_DataGridSorting_ISortingModel_" data-uid="Avalonia.Controls.DataGrid.CreateSortingAdapter(Avalonia.Controls.DataGridSorting.ISortingModel)">
   CreateSortingAdapter(ISortingModel)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2637"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2639"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates the adapter that connects the sorting model to the grid.</p>
@@ -11682,7 +11681,7 @@ to customize index/slot mapping or SelectedItems projection.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_CreateSortingModel" data-uid="Avalonia.Controls.DataGrid.CreateSortingModel">
   CreateSortingModel()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2131"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L2133"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates the default sorting model for the grid. Override or set <a class="xref" href="Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_SortingModelFactory">SortingModelFactory</a>
@@ -11895,7 +11894,7 @@ before construction completes to supply a custom implementation.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_IsItemItsOwnContainerOverride_System_Object_" data-uid="Avalonia.Controls.DataGrid.IsItemItsOwnContainerOverride(System.Object)">
   IsItemItsOwnContainerOverride(object)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L178"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L177"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Determines whether the provided item is already a DataGridRow container.</p>
@@ -12167,7 +12166,7 @@ child elements should not exceed.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_OnCleanUpVirtualizedItem_Avalonia_Controls_DataGridRow_" data-uid="Avalonia.Controls.DataGrid.OnCleanUpVirtualizedItem(Avalonia.Controls.DataGridRow)">
   OnCleanUpVirtualizedItem(DataGridRow)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L184"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L183"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Invoked when a row container is being virtualized/recycled.</p>
@@ -12421,7 +12420,7 @@ child elements should not exceed.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_OnDataContextBeginUpdate" data-uid="Avalonia.Controls.DataGrid.OnDataContextBeginUpdate">
   OnDataContextBeginUpdate()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L1989"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L1991"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Called when the <span class="xref">Avalonia.StyledElement.DataContext</span> begins updating.</p>
@@ -12448,7 +12447,7 @@ child elements should not exceed.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_OnDataContextEndUpdate" data-uid="Avalonia.Controls.DataGrid.OnDataContextEndUpdate">
   OnDataContextEndUpdate()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L1997"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L1999"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Called when the <span class="xref">Avalonia.StyledElement.DataContext</span> finishes updating.</p>
@@ -12508,7 +12507,7 @@ child elements should not exceed.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_OnHorizontalScroll_Avalonia_Controls_DataGridScrollEventArgs_" data-uid="Avalonia.Controls.DataGrid.OnHorizontalScroll(Avalonia.Controls.DataGridScrollEventArgs)">
   OnHorizontalScroll(DataGridScrollEventArgs)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L563"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L562"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Raises the <a class="xref" href="Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_HorizontalScroll">HorizontalScroll</a> event.</p>
@@ -12799,7 +12798,7 @@ child elements should not exceed.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_OnRowsPresenterViewportChanged_Avalonia_Size_Avalonia_Size_" data-uid="Avalonia.Controls.DataGrid.OnRowsPresenterViewportChanged(Avalonia.Size,Avalonia.Size)">
   OnRowsPresenterViewportChanged(Size, Size)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L272"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L271"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Called when the rows presenter viewport changes (virtualization hook).</p>
@@ -12999,7 +12998,7 @@ for this event.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_OnVerticalScroll_Avalonia_Controls_DataGridScrollEventArgs_" data-uid="Avalonia.Controls.DataGrid.OnVerticalScroll(Avalonia.Controls.DataGridScrollEventArgs)">
   OnVerticalScroll(DataGridScrollEventArgs)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L579"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L578"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Raises the <a class="xref" href="Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_VerticalScroll">VerticalScroll</a> event.</p>
@@ -13032,7 +13031,7 @@ for this event.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_PrepareContainerForItemOverride_Avalonia_Controls_DataGridRow_System_Object_" data-uid="Avalonia.Controls.DataGrid.PrepareContainerForItemOverride(Avalonia.Controls.DataGridRow,System.Object)">
   PrepareContainerForItemOverride(DataGridRow, object)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L126"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L125"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Invoked when preparing a row container for an item.
@@ -13553,7 +13552,7 @@ If both item and column are null, the method returns without scrolling.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_SelectionIndexFromSlot_System_Int32_" data-uid="Avalonia.Controls.DataGrid.SelectionIndexFromSlot(System.Int32)">
   SelectionIndexFromSlot(int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L6413"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L6428"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Maps a visual slot to a selection-model index. Override to customize mapping for grouped
@@ -13591,7 +13590,7 @@ or hierarchical scenarios.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_SlotFromSelectionIndex_System_Int32_" data-uid="Avalonia.Controls.DataGrid.SlotFromSelectionIndex(System.Int32)">
   SlotFromSelectionIndex(int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L6438"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L6453"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Maps a selection-model index back to a visual slot. Override to customize mapping for
@@ -13718,7 +13717,7 @@ grouped or hierarchical scenarios.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_TryShowFilterFlyout_System_Object_" data-uid="Avalonia.Controls.DataGrid.TryShowFilterFlyout(System.Object)">
   TryShowFilterFlyout(object)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L6281"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L6296"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Attempts to display the filter flyout for the provided column id.</p>
@@ -14139,7 +14138,7 @@ a preview should be shown, or cancel reordering.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_CopyingRowClipboardContent" data-uid="Avalonia.Controls.DataGrid.CopyingRowClipboardContent">
   CopyingRowClipboardContent
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.Clipboard.cs/#L469"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.Clipboard.cs/#L481"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>This event is raised by OnCopyingRowClipboardContent method after the default row content is prepared.
@@ -14202,7 +14201,7 @@ Event listeners can modify or add to the row clipboard content.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_HorizontalScroll" data-uid="Avalonia.Controls.DataGrid.HorizontalScroll">
   HorizontalScroll
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L537"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L536"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -14602,7 +14601,7 @@ property value changes.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_SelectedCellsChanged" data-uid="Avalonia.Controls.DataGrid.SelectedCellsChanged">
   SelectedCellsChanged
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L892"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L894"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Raised when the set of selected cells changes.</p>
@@ -14633,7 +14632,7 @@ property value changes.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_SelectedColumnsChanged" data-uid="Avalonia.Controls.DataGrid.SelectedColumnsChanged">
   SelectedColumnsChanged
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L924"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L926"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Raised when the set of selected columns changes.</p>
@@ -14885,7 +14884,7 @@ object becomes available for reuse.</p>
 
   <h3 id="Avalonia_Controls_DataGrid_VerticalScroll" data-uid="Avalonia.Controls.DataGrid.VerticalScroll">
   VerticalScroll
-  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L548"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGrid.cs/#L547"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
