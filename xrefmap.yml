@@ -7509,6 +7509,25 @@ references:
   isSpec: "True"
   fullName: Avalonia.Controls.DataGrid.TotalSummaryRow
   nameWithType: DataGrid.TotalSummaryRow
+- uid: Avalonia.Controls.DataGrid.TrackSelectedCellsByItem
+  name: TrackSelectedCellsByItem
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_TrackSelectedCellsByItem
+  commentId: P:Avalonia.Controls.DataGrid.TrackSelectedCellsByItem
+  fullName: Avalonia.Controls.DataGrid.TrackSelectedCellsByItem
+  nameWithType: DataGrid.TrackSelectedCellsByItem
+- uid: Avalonia.Controls.DataGrid.TrackSelectedCellsByItem*
+  name: TrackSelectedCellsByItem
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_TrackSelectedCellsByItem_
+  commentId: Overload:Avalonia.Controls.DataGrid.TrackSelectedCellsByItem
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.TrackSelectedCellsByItem
+  nameWithType: DataGrid.TrackSelectedCellsByItem
+- uid: Avalonia.Controls.DataGrid.TrackSelectedCellsByItemProperty
+  name: TrackSelectedCellsByItemProperty
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_TrackSelectedCellsByItemProperty
+  commentId: F:Avalonia.Controls.DataGrid.TrackSelectedCellsByItemProperty
+  fullName: Avalonia.Controls.DataGrid.TrackSelectedCellsByItemProperty
+  nameWithType: DataGrid.TrackSelectedCellsByItemProperty
 - uid: Avalonia.Controls.DataGrid.TrimRecycledContainers
   name: TrimRecycledContainers
   href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_TrimRecycledContainers
@@ -10633,6 +10652,15 @@ references:
   fullName.vb: Avalonia.Controls.DataGridCellInfo.New(Object, Avalonia.Controls.DataGridColumn, Integer, Integer, Boolean)
   nameWithType: DataGridCellInfo.DataGridCellInfo(object?, DataGridColumn, int, int, bool)
   nameWithType.vb: DataGridCellInfo.New(Object, DataGridColumn, Integer, Integer, Boolean)
+- uid: Avalonia.Controls.DataGridCellInfo.#ctor(System.Object,Avalonia.Controls.DataGridColumn,System.Int32,System.Int32,System.Boolean,System.Boolean)
+  name: DataGridCellInfo(object?, DataGridColumn, int, int, bool, bool)
+  href: api/Avalonia.Controls.DataGridCellInfo.html#Avalonia_Controls_DataGridCellInfo__ctor_System_Object_Avalonia_Controls_DataGridColumn_System_Int32_System_Int32_System_Boolean_System_Boolean_
+  commentId: M:Avalonia.Controls.DataGridCellInfo.#ctor(System.Object,Avalonia.Controls.DataGridColumn,System.Int32,System.Int32,System.Boolean,System.Boolean)
+  name.vb: New(Object, DataGridColumn, Integer, Integer, Boolean, Boolean)
+  fullName: Avalonia.Controls.DataGridCellInfo.DataGridCellInfo(object?, Avalonia.Controls.DataGridColumn, int, int, bool, bool)
+  fullName.vb: Avalonia.Controls.DataGridCellInfo.New(Object, Avalonia.Controls.DataGridColumn, Integer, Integer, Boolean, Boolean)
+  nameWithType: DataGridCellInfo.DataGridCellInfo(object?, DataGridColumn, int, int, bool, bool)
+  nameWithType.vb: DataGridCellInfo.New(Object, DataGridColumn, Integer, Integer, Boolean, Boolean)
 - uid: Avalonia.Controls.DataGridCellInfo.#ctor*
   name: DataGridCellInfo
   href: api/Avalonia.Controls.DataGridCellInfo.html#Avalonia_Controls_DataGridCellInfo__ctor_
