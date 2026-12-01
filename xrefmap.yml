@@ -68945,6 +68945,63 @@ references:
   commentId: F:Avalonia.Controls.Themes.DataGridDensityStyle.Normal
   fullName: Avalonia.Controls.Themes.DataGridDensityStyle.Normal
   nameWithType: DataGridDensityStyle.Normal
+- uid: Avalonia.Controls.Themes.DataGridFluent2Theme
+  name: DataGridFluent2Theme
+  href: api/Avalonia.Controls.Themes.DataGridFluent2Theme.html
+  commentId: T:Avalonia.Controls.Themes.DataGridFluent2Theme
+  fullName: Avalonia.Controls.Themes.DataGridFluent2Theme
+  nameWithType: DataGridFluent2Theme
+- uid: Avalonia.Controls.Themes.DataGridFluent2Theme.#ctor(System.IServiceProvider)
+  name: DataGridFluent2Theme(IServiceProvider?)
+  href: api/Avalonia.Controls.Themes.DataGridFluent2Theme.html#Avalonia_Controls_Themes_DataGridFluent2Theme__ctor_System_IServiceProvider_
+  commentId: M:Avalonia.Controls.Themes.DataGridFluent2Theme.#ctor(System.IServiceProvider)
+  name.vb: New(IServiceProvider)
+  fullName: Avalonia.Controls.Themes.DataGridFluent2Theme.DataGridFluent2Theme(System.IServiceProvider?)
+  fullName.vb: Avalonia.Controls.Themes.DataGridFluent2Theme.New(System.IServiceProvider)
+  nameWithType: DataGridFluent2Theme.DataGridFluent2Theme(IServiceProvider?)
+  nameWithType.vb: DataGridFluent2Theme.New(IServiceProvider)
+- uid: Avalonia.Controls.Themes.DataGridFluent2Theme.#ctor*
+  name: DataGridFluent2Theme
+  href: api/Avalonia.Controls.Themes.DataGridFluent2Theme.html#Avalonia_Controls_Themes_DataGridFluent2Theme__ctor_
+  commentId: Overload:Avalonia.Controls.Themes.DataGridFluent2Theme.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: Avalonia.Controls.Themes.DataGridFluent2Theme.DataGridFluent2Theme
+  fullName.vb: Avalonia.Controls.Themes.DataGridFluent2Theme.New
+  nameWithType: DataGridFluent2Theme.DataGridFluent2Theme
+  nameWithType.vb: DataGridFluent2Theme.New
+- uid: Avalonia.Controls.Themes.DataGridFluent2Theme.DensityStyle
+  name: DensityStyle
+  href: api/Avalonia.Controls.Themes.DataGridFluent2Theme.html#Avalonia_Controls_Themes_DataGridFluent2Theme_DensityStyle
+  commentId: P:Avalonia.Controls.Themes.DataGridFluent2Theme.DensityStyle
+  fullName: Avalonia.Controls.Themes.DataGridFluent2Theme.DensityStyle
+  nameWithType: DataGridFluent2Theme.DensityStyle
+- uid: Avalonia.Controls.Themes.DataGridFluent2Theme.DensityStyle*
+  name: DensityStyle
+  href: api/Avalonia.Controls.Themes.DataGridFluent2Theme.html#Avalonia_Controls_Themes_DataGridFluent2Theme_DensityStyle_
+  commentId: Overload:Avalonia.Controls.Themes.DataGridFluent2Theme.DensityStyle
+  isSpec: "True"
+  fullName: Avalonia.Controls.Themes.DataGridFluent2Theme.DensityStyle
+  nameWithType: DataGridFluent2Theme.DensityStyle
+- uid: Avalonia.Controls.Themes.DataGridFluent2Theme.DensityStyleProperty
+  name: DensityStyleProperty
+  href: api/Avalonia.Controls.Themes.DataGridFluent2Theme.html#Avalonia_Controls_Themes_DataGridFluent2Theme_DensityStyleProperty
+  commentId: F:Avalonia.Controls.Themes.DataGridFluent2Theme.DensityStyleProperty
+  fullName: Avalonia.Controls.Themes.DataGridFluent2Theme.DensityStyleProperty
+  nameWithType: DataGridFluent2Theme.DensityStyleProperty
+- uid: Avalonia.Controls.Themes.DataGridFluent2Theme.OnPropertyChanged(Avalonia.AvaloniaPropertyChangedEventArgs)
+  name: OnPropertyChanged(AvaloniaPropertyChangedEventArgs)
+  href: api/Avalonia.Controls.Themes.DataGridFluent2Theme.html#Avalonia_Controls_Themes_DataGridFluent2Theme_OnPropertyChanged_Avalonia_AvaloniaPropertyChangedEventArgs_
+  commentId: M:Avalonia.Controls.Themes.DataGridFluent2Theme.OnPropertyChanged(Avalonia.AvaloniaPropertyChangedEventArgs)
+  fullName: Avalonia.Controls.Themes.DataGridFluent2Theme.OnPropertyChanged(Avalonia.AvaloniaPropertyChangedEventArgs)
+  nameWithType: DataGridFluent2Theme.OnPropertyChanged(AvaloniaPropertyChangedEventArgs)
+- uid: Avalonia.Controls.Themes.DataGridFluent2Theme.OnPropertyChanged*
+  name: OnPropertyChanged
+  href: api/Avalonia.Controls.Themes.DataGridFluent2Theme.html#Avalonia_Controls_Themes_DataGridFluent2Theme_OnPropertyChanged_
+  commentId: Overload:Avalonia.Controls.Themes.DataGridFluent2Theme.OnPropertyChanged
+  isSpec: "True"
+  fullName: Avalonia.Controls.Themes.DataGridFluent2Theme.OnPropertyChanged
+  nameWithType: DataGridFluent2Theme.OnPropertyChanged
 - uid: Avalonia.Controls.Themes.DataGridFluentTheme
   name: DataGridFluentTheme
   href: api/Avalonia.Controls.Themes.DataGridFluentTheme.html

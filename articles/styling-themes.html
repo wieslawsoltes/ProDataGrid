@@ -85,14 +85,16 @@
 
 <p>ProDataGrid ships updated templates and styling hooks so you can customize rows, cells, and headers while keeping logical scrolling and frozen columns aligned.</p>
 <h2 id="v2-templates">v2 Templates</h2>
-<pre><code class="lang-xml">&lt;StyleInclude Source=&quot;avares://Avalonia.Controls.DataGrid/Themes/Fluent.v2.xaml&quot; /&gt;
+<pre><code class="lang-xml">&lt;StyleInclude Source=&quot;avares://Avalonia.Controls.DataGrid/Themes/Fluent2.v2.xaml&quot; /&gt;
+&lt;StyleInclude Source=&quot;avares://Avalonia.Controls.DataGrid/Themes/Fluent.v2.xaml&quot; /&gt;
 &lt;StyleInclude Source=&quot;avares://Avalonia.Controls.DataGrid/Themes/Simple.v2.xaml&quot; /&gt;
 </code></pre>
+<p>For applications using <code>Avalonia.Themes.Fluent2</code>, include <code>Themes/Fluent2.v2.xaml</code> (or <code>Themes/Fluent2.Flat.xaml</code> for the optional flat visual layout surface, or <code>DataGridFluent2Theme</code> / <code>Themes/Fluent2.xaml</code> for the legacy ScrollBar layout with runtime <code>DensityStyle</code> switching).</p>
 <h2 id="generic-and-legacy-themes">Generic and Legacy Themes</h2>
 <p>ProDataGrid also ships a shared <code>Generic.xaml</code> with core control themes and legacy theme wrappers:</p>
 <ul>
 <li><code>Themes/Generic.xaml</code> is the base theme for custom styling and non-Fluent/Simple environments.</li>
-<li><code>Themes/Fluent.xaml</code> and <code>Themes/Simple.xaml</code> are the legacy (non-v2) templates if you need to stay on the classic ScrollBar layout.</li>
+<li><code>Themes/Fluent2.xaml</code>, <code>Themes/Fluent.xaml</code>, and <code>Themes/Simple.xaml</code> are the legacy (non-v2) templates if you need to stay on the classic ScrollBar layout.</li>
 </ul>
 <pre><code class="lang-xml">&lt;StyleInclude Source=&quot;avares://Avalonia.Controls.DataGrid/Themes/Generic.xaml&quot; /&gt;
 </code></pre>
