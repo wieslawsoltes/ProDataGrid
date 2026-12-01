@@ -458,7 +458,15 @@ namespace Avalonia.Controls
             {
                 if (ColumnsInternal.RowGroupSpacerColumn.IsRepresented && CurrentColumnIndex == 0)
                 {
-                    CurrentColumn = ColumnsInternal.FirstVisibleNonFillerColumn;
+                    var firstVisibleColumn = ColumnsInternal.FirstVisibleNonFillerColumn;
+                    if (firstVisibleColumn != null)
+                    {
+                        CurrentColumn = firstVisibleColumn;
+                    }
+                    else
+                    {
+                        SetCurrentCellCore(-1, -1);
+                    }
                 }
 
                 ProcessFrozenColumnCount();
