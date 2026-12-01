@@ -1380,13 +1380,16 @@ internal
                         var estimator = EffectiveRowHeightEstimator;
                         if (estimator != null)
                         {
+                            var rowDetailsVisibilityMode = RowDetailsVisibilityMode;
+                            bool canHaveDetails = !_showDetailsTable.IsEmpty ||
+                                                  rowDetailsVisibilityMode != DataGridRowDetailsVisibilityMode.Collapsed;
                             // Use the estimator for per-slot height estimation
                             for (int slot = firstSlot; slot <= lastSlot; slot++)
                             {
                                 var rowGroupInfo = GetGroupInfoForSlot(slot);
                                 bool isGroupSlot = rowGroupInfo != null;
                                 int level = isGroupSlot ? rowGroupInfo.Level : 0;
-                                bool hasDetails = !isGroupSlot && GetRowDetailsVisibility(slot);
+                                bool hasDetails = canHaveDetails && !isGroupSlot && GetRowDetailsVisibility(slot, rowDetailsVisibilityMode);
                                 currentHeightChange += estimator.GetEstimatedHeight(slot, isGroupSlot, level, hasDetails);
                             }
                         }
@@ -1592,6 +1595,9 @@ internal
             var estimator = EffectiveRowHeightEstimator;
             if (estimator != null)
             {
+                var rowDetailsVisibilityMode = RowDetailsVisibilityMode;
+                bool canHaveDetails = !_showDetailsTable.IsEmpty ||
+                                      rowDetailsVisibilityMode != DataGridRowDetailsVisibilityMode.Collapsed;
                 double totalHeight = 0;
                 for (int slot = fromSlot; slot <= toSlot; slot++)
                 {
@@ -1600,7 +1606,7 @@ internal
                         var rowGroupInfo = GetGroupInfoForSlot(slot);
                         bool isGroupSlot = rowGroupInfo != null;
                         int level = isGroupSlot ? rowGroupInfo.Level : 0;
-                        bool hasDetails = !isGroupSlot && GetRowDetailsVisibility(slot);
+                        bool hasDetails = canHaveDetails && !isGroupSlot && GetRowDetailsVisibility(slot, rowDetailsVisibilityMode);
                         totalHeight += estimator.GetEstimatedHeight(slot, isGroupSlot, level, hasDetails);
                     }
                 }

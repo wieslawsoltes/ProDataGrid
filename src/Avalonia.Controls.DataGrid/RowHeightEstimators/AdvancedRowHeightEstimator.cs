@@ -914,10 +914,16 @@ namespace Avalonia.Controls
 
         private (double Sum, int Count) QueryFenwickPrefix(int count)
         {
+            int maxIndex = Math.Min(_fenwickSize, _fenwickSumTree.Length - 1);
+            if (maxIndex <= 0)
+            {
+                return (0, 0);
+            }
+
             double measuredSum = 0;
             int measuredCount = 0;
 
-            int i = Math.Min(count, _fenwickSize);
+            int i = Math.Min(count, maxIndex);
             while (i > 0)
             {
                 measuredSum += _fenwickSumTree[i];
