@@ -46,6 +46,8 @@ internal
 
         internal void OnRowsChangedForSelectionOverlay(System.Collections.Specialized.NotifyCollectionChangedAction action)
         {
+            InvalidateCellMergesIfActive();
+
             if (!s_selectedCellsLayouts.TryGetValue(this, out SelectedCellsLayout layout))
             {
                 return;

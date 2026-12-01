@@ -78,6 +78,7 @@ namespace Avalonia.Controls
             bool canReuseArrange = RootElement != null &&
                                    _hasValidArrange &&
                                    !_checkDetailsContentHeight &&
+                                   !OwningGrid.IsCellMergingActive &&
                                    RootElement.IsArrangeValid &&
                                    MathUtilities.AreClose(_lastArrangeSize.Width, finalSize.Width) &&
                                    MathUtilities.AreClose(_lastArrangeSize.Height, finalSize.Height);

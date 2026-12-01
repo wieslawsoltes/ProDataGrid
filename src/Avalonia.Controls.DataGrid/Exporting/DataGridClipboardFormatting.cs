@@ -141,7 +141,18 @@ namespace Avalonia.Controls
             out string html,
             out string cfHtml)
         {
-            var table = BuildHtmlTable(rows);
+            return TryBuildHtmlPayloads(rows, grid: null, out html, out cfHtml);
+        }
+
+        internal static bool TryBuildHtmlPayloads(
+            IReadOnlyList<DataGridRowClipboardEventArgs> rows,
+            DataGrid? grid,
+            out string html,
+            out string cfHtml)
+        {
+            var table = grid is { IsCellMergingActive: true }
+                ? BuildMergedHtmlTable(rows, grid)
+                : BuildHtmlTable(rows);
 
             if (table.Length == 0)
             {
@@ -153,6 +164,126 @@ namespace Avalonia.Controls
             html = BuildHtmlDocument(table);
             cfHtml = BuildCfHtmlDocument(table);
             return true;
+        }
+
+        private static string BuildMergedHtmlTable(IReadOnlyList<DataGridRowClipboardEventArgs> rows, DataGrid grid)
+        {
+            if (rows.Count == 0)
+            {
+                return string.Empty;
+            }
+
+            // Map each exported data row to its view rowIndex.
+            var rowIndexes = new int[rows.Count];
+            for (int i = 0; i < rows.Count; i++)
+            {
+                rowIndexes[i] = rows[i].IsColumnHeadersRow || rows[i].Item == null
+                    ? -1
+                    : grid.DataConnection?.IndexOf(rows[i].Item) ?? -1;
+            }
+
+            var covered = new HashSet<(int ExportRow, int ExportCol)>();
+            var builder = StringBuilderCache.Acquire();
+            builder.Append("<table>");
+
+            for (int r = 0; r < rows.Count; r++)
+            {
+                var rowArgs = rows[r];
+                if (rowArgs.IsColumnHeadersRow)
+                {
+                    AppendHtmlRow(rowArgs, builder);
+                    continue;
+                }
+
+                var cells = rowArgs.ClipboardRowContent;
+                if (cells.Count == 0)
+                {
+                    builder.Append("<tr><td>&nbsp;</td></tr>");
+                    continue;
+                }
+
+                builder.Append("<tr>");
+                int viewRow = rowIndexes[r];
+                for (int c = 0; c < cells.Count; c++)
+                {
+                    if (covered.Contains((r, c)))
+                    {
+                        continue;
+                    }
+
+                    var cell = cells[c];
+                    int exportRowSpan = 1;
+                    int exportColSpan = 1;
+
+                    if (viewRow >= 0 && cell.Column != null)
+                    {
+                        int userCol = grid.GetUserColumnIndex(cell.Column);
+                        if (userCol >= 0 && grid.TryGetMergedCellSpan(viewRow, userCol, out var span))
+                        {
+                            // Count contiguous exported rows belonging to this span
+                            while (r + exportRowSpan < rows.Count &&
+                                   rowIndexes[r + exportRowSpan] >= span.StartRowIndex &&
+                                   rowIndexes[r + exportRowSpan] <= span.EndRowIndex)
+                            {
+                                exportRowSpan++;
+                            }
+
+                            // Count contiguous exported columns belonging to this span
+                            while (c + exportColSpan < cells.Count && cells[c + exportColSpan].Column != null)
+                            {
+                                int nextUserCol = grid.GetUserColumnIndex(cells[c + exportColSpan].Column);
+                                if (nextUserCol < span.StartColumnIndex || nextUserCol > span.EndColumnIndex)
+                                {
+                                    break;
+                                }
+
+                                exportColSpan++;
+                            }
+
+                            if (exportRowSpan > 1 || exportColSpan > 1)
+                            {
+                                for (int dr = 0; dr < exportRowSpan; dr++)
+                                {
+                                    for (int dc = 0; dc < exportColSpan; dc++)
+                                    {
+                                        if (dr != 0 || dc != 0)
+                                        {
+                                            covered.Add((r + dr, c + dc));
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    builder.Append("<td");
+                    if (exportRowSpan > 1)
+                    {
+                        builder.Append(" rowspan=\"").Append(exportRowSpan.ToString(CultureInfo.InvariantCulture)).Append('"');
+                    }
+                    if (exportColSpan > 1)
+                    {
+                        builder.Append(" colspan=\"").Append(exportColSpan.ToString(CultureInfo.InvariantCulture)).Append('"');
+                    }
+                    builder.Append('>');
+
+                    if (cell.Content is null)
+                    {
+                        builder.Append("&nbsp;");
+                    }
+                    else
+                    {
+                        AppendHtmlEncoded(cell.Content.ToString() ?? string.Empty, builder);
+                    }
+
+                    builder.Append("</td>");
+                }
+
+                builder.Append("</tr>");
+            }
+
+            builder.Append("</table>");
+            return StringBuilderCache.GetStringAndRelease(builder);
         }
 
         private static void AppendHtmlRow(DataGridRowClipboardEventArgs args, StringBuilder builder)

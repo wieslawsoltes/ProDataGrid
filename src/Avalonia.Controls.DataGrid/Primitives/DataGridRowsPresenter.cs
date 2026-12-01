@@ -385,6 +385,20 @@ internal
             displayedElements.Clear();
             int arrangedElements = 0;
             int skippedArrangeElements = 0;
+            bool cellMergingActive = OwningGrid.IsCellMergingActive;
+            bool forceMergedRowArrange = false;
+            int lastDisplayedSlotForZIndex = 0;
+            if (cellMergingActive)
+            {
+                int currentFirstSlot = OwningGrid.DisplayData.FirstScrollingSlot;
+                if (currentFirstSlot != OwningGrid.LastMergedFirstDisplayedSlot)
+                {
+                    OwningGrid.LastMergedFirstDisplayedSlot = currentFirstSlot;
+                    forceMergedRowArrange = true;
+                }
+
+                lastDisplayedSlotForZIndex = OwningGrid.DisplayData.LastScrollingSlot;
+            }
             using var arrangeScope = DataGridDiagnostics.BeginRowsArrange();
             if (OwningGrid.DisplayData.HasVirtualScrollingElements)
             {
@@ -398,13 +412,37 @@ internal
                 {
                     Debug.Assert(row.Index != -1); // A displayed row should always have its index
 
+                    if (cellMergingActive)
+                    {
+                        int desiredZIndex = Math.Max(1, lastDisplayedSlotForZIndex - row.Slot + 1);
+                        if (row.ZIndex != desiredZIndex)
+                        {
+                            row.ZIndex = desiredZIndex;
+                        }
+
+                        if (row.ClipToBounds)
+                        {
+                            row.ClipToBounds = false;
+                        }
+
+                        if (row.CellsPresenter != null && row.CellsPresenter.ClipToBounds)
+                        {
+                            row.CellsPresenter.ClipToBounds = false;
+                        }
+
+                        if (forceMergedRowArrange)
+                        {
+                            row.CellsPresenter?.InvalidateArrange();
+                        }
+                    }
+
                     // Visibility for all filler cells needs to be set in one place.  Setting it individually in
                     // each CellsPresenter causes an NxN layout cycle (see DevDiv Bugs 211557)
                     row.EnsureFillerVisibility();
                     var targetRect = OwningGrid.UsesFlatVisualLayout
                         ? new Rect(0, topEdge, Math.Max(finalSize.Width, rowDesiredWidth), element.DesiredSize.Height)
                         : new Rect(-OwningGrid.HorizontalOffset, topEdge, rowDesiredWidth, element.DesiredSize.Height);
-                    if (ShouldArrangeElement(row, targetRect))
+                    if (cellMergingActive || ShouldArrangeElement(row, targetRect))
                     {
                         row.Arrange(targetRect);
                         arrangedElements++;

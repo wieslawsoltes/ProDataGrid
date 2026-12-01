@@ -821,6 +821,9 @@
         <Style Selector="^:focus /template/ Grid#FocusVisual">
           <Setter Property="IsVisible" Value="True" />
         </Style>
+        <Style Selector="^:merged">
+          <Setter Property="Background" Value="{DynamicResource DataGridMergedCellBackgroundBrush}" />
+        </Style>
         <Style Selector="^:searchmatch">
           <Setter Property="Background" Value="{DynamicResource DataGridSearchMatchBrush}" />
           <Setter Property="Foreground" Value="{DynamicResource DataGridSearchMatchForegroundBrush}" />

@@ -293,6 +293,23 @@ internal
             set => SetValue(IsVisibleProperty, value);
         }
 
+        /// <summary>
+        /// Defines the <see cref="CanMergeCells"/> property.
+        /// </summary>
+        public static readonly StyledProperty<bool?> CanMergeCellsProperty =
+            AvaloniaProperty.Register<DataGridColumn, bool?>(nameof(CanMergeCells));
+
+        /// <summary>
+        /// Gets or sets whether adjacent equal cells in this column may be automatically merged when
+        /// <see cref="DataGrid.CellMergeMode"/> is <see cref="DataGridCellMergeMode.AdjacentEqualValues"/>.
+        /// A <see langword="null"/> value inherits the grid's merge mode; <see langword="false"/> opts out.
+        /// </summary>
+        public bool? CanMergeCells
+        {
+            get => GetValue(CanMergeCellsProperty);
+            set => SetValue(CanMergeCellsProperty, value);
+        }
+
         protected override void OnPropertyChanged(AvaloniaPropertyChangedEventArgs change)
         {
             base.OnPropertyChanged(change);
@@ -309,6 +326,12 @@ internal
                 }
 
                 OwningGrid?.OnColumnVisibleStateChanged(this);
+                OwningGrid?.InvalidateCellMergesIfActive();
+                NotifyPropertyChanged(change.Property.Name);
+            }
+            else if (change.Property == CanMergeCellsProperty)
+            {
+                OwningGrid?.InvalidateCellMergesIfActive();
                 NotifyPropertyChanged(change.Property.Name);
             }
             else if (change.Property == DisplayModeProperty)

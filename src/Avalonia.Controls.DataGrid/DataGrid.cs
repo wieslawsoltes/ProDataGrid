@@ -502,6 +502,7 @@ internal
         private bool _deferRecycledChildrenRemoval;
         private bool _recycledChildrenCleanupPending;
         private bool _hasRowGroupSpacerCellTheme;
+        private bool _isCellMergingActive;
         private int _recycledChildrenCleanupToken;
 
         // An approximation of the sum of the heights in pixels of the scrolling rows preceding
@@ -626,6 +627,9 @@ internal
             AreRowGroupHeadersFrozenProperty.Changed.AddClassHandler<DataGrid>((x, e) => x.OnAreRowGroupHeadersFrozenChanged(e));
             RowGroupSublevelIndentProperty.Changed.AddClassHandler<DataGrid>((x, e) => x.OnRowGroupSublevelIndentChanged(e));
             RowGroupSpacerCellThemeProperty.Changed.AddClassHandler<DataGrid>((x, e) => x.OnRowGroupSpacerCellThemeChanged(e));
+            CellMergeModeProperty.Changed.AddClassHandler<DataGrid>((x, e) => x.OnCellMergeModeChanged(e));
+            CellMergeDirectionProperty.Changed.AddClassHandler<DataGrid>((x, e) => x.OnCellMergeDirectionChanged(e));
+            CellMergeComparerProperty.Changed.AddClassHandler<DataGrid>((x, e) => x.OnCellMergeComparerChanged(e));
             RowDetailsTemplateProperty.Changed.AddClassHandler<DataGrid>((x, e) => x.OnRowDetailsTemplateChanged(e));
             RowDetailsVisibilityModeProperty.Changed.AddClassHandler<DataGrid>((x, e) => x.OnRowDetailsVisibilityModeChanged(e));
             AutoGenerateColumnsProperty.Changed.AddClassHandler<DataGrid>((x, e) => x.OnAutoGenerateColumnsChanged(e));

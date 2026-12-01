@@ -68,7 +68,20 @@ namespace Avalonia.Controls
             int nextSlot = -1;
             if (CurrentSlot != -1)
             {
-                nextSlot = GetNextVisibleSlot(CurrentSlot);
+                int baseSlot = CurrentSlot;
+                if (_isCellMergingActive &&
+                    CurrentColumnIndex >= 0 &&
+                    !IsGroupSlot(baseSlot) &&
+                    TryGetInternalColumnMergedSpan(RowIndexFromSlot(baseSlot), CurrentColumnIndex, out var currentSpan, out _))
+                {
+                    int endSlot = SlotFromRowIndex(currentSpan.EndRowIndex);
+                    if (endSlot >= baseSlot && endSlot < SlotCount)
+                    {
+                        baseSlot = endSlot;
+                    }
+                }
+
+                nextSlot = GetNextVisibleSlot(baseSlot);
                 if (nextSlot >= SlotCount)
                 {
                     nextSlot = -1;
@@ -126,6 +139,11 @@ namespace Avalonia.Controls
                         columnIndex = CurrentColumnIndex;
                         action = DataGridSelectionAction.SelectCurrent;
                     }
+                }
+
+                if (_isCellMergingActive)
+                {
+                    NormalizeSlotAndColumnForMergedCell(ref columnIndex, ref desiredSlot);
                 }
 
                 UpdateSelectionAndCurrency(columnIndex, desiredSlot, action, scrollIntoView: true);

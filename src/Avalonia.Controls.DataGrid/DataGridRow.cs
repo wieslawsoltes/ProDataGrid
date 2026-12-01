@@ -552,6 +552,8 @@ internal
             private set;
         }
 
+        internal DataGridCellsPresenter CellsPresenter => _cellsElement;
+
         /// <summary>
         /// Gets the zero-based slot index currently represented by this row, or -1 when unassigned or recycled.
         /// </summary>

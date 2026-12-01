@@ -23,9 +23,47 @@ class DataGridCellAutomationPeer : ContentControlAutomationPeer
         return AutomationControlType.Custom;
     }
 
-    protected override bool IsContentElementCore() => true;
+    protected override bool IsContentElementCore() => !Owner.IsMergedCoveredCell;
 
-    protected override bool IsControlElementCore() => true;
+    protected override bool IsControlElementCore() => !Owner.IsMergedCoveredCell;
+
+    /// <summary>
+    /// Gets the number of rows spanned by the underlying cell (1 when not merged).
+    /// </summary>
+    public int RowSpan => Owner.RowSpan;
+
+    /// <summary>
+    /// Gets the number of columns spanned by the underlying cell (1 when not merged).
+    /// </summary>
+    public int ColumnSpan => Owner.ColumnSpan;
+
+    /// <summary>
+    /// Gets the zero-based anchor data row index of this cell (or its merged span).
+    /// </summary>
+    public int RowIndex => Owner.MergedAnchorRowIndex;
+
+    /// <summary>
+    /// Gets the zero-based anchor user column index of this cell (or its merged span).
+    /// </summary>
+    public int ColumnIndex => Owner.MergedAnchorColumnIndex;
+
+    protected override string? GetItemStatusCore()
+    {
+        var status = base.GetItemStatusCore();
+        if (!string.IsNullOrEmpty(status))
+        {
+            return status;
+        }
+
+        if (Owner.IsMergedCell)
+        {
+            return string.Create(
+                CultureInfo.InvariantCulture,
+                $"RowSpan={Owner.RowSpan}, ColumnSpan={Owner.ColumnSpan}");
+        }
+
+        return status;
+    }
 
     protected override string GetNameCore()
     {

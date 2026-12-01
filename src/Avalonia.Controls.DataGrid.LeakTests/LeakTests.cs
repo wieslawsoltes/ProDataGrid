@@ -640,6 +640,63 @@ public class LeakTests
     }
 
     [ReleaseFact]
+    public void DataGrid_ExternalCellMergeModel_DoesNotLeak()
+    {
+        var items = new ObservableCollection<GroupedRowItem>
+        {
+            new GroupedRowItem("A 1", "Group A"),
+            new GroupedRowItem("A 2", "Group A"),
+            new GroupedRowItem("B 1", "Group B")
+        };
+        var mergeModel = new DataGridCellMergeModel();
+        mergeModel.AddSpan(0, 0, rowSpan: 2, columnSpan: 1);
+
+        WeakReference Run()
+        {
+            var grid = new DataGrid
+            {
+                AutoGenerateColumns = false,
+                CellMergeMode = DataGridCellMergeMode.Explicit,
+                CellMergeProvider = mergeModel,
+                ItemsSource = items
+            };
+            grid.Columns.Add(new DataGridTextColumn
+            {
+                Header = "Group",
+                Binding = new Binding(nameof(GroupedRowItem.Group))
+            });
+            grid.Columns.Add(new DataGridTextColumn
+            {
+                Header = "Name",
+                Binding = new Binding(nameof(GroupedRowItem.Name))
+            });
+
+            var window = new Window
+            {
+                Width = 400,
+                Height = 200
+            };
+            window.SetThemeStyles(DataGridTheme.SimpleV2);
+            window.Content = grid;
+            ShowWindow(window);
+
+            // Mutate shared merge model while grid is open
+            mergeModel.AddSpan(0, 0, rowSpan: 2, columnSpan: 2);
+            Dispatcher.UIThread.RunJobs();
+
+            var gridRef = new WeakReference(grid);
+            CleanupWindow(window);
+            return gridRef;
+        }
+
+        var gridRef = RunInSession(Run);
+        AssertCollected(gridRef);
+
+        GC.KeepAlive(mergeModel);
+        GC.KeepAlive(items);
+    }
+
+    [ReleaseFact]
     public void DataGrid_ExternalCollectionView_GroupingToggle_DoesNotLeak()
     {
         var items = new ObservableCollection<GroupedRowItem>

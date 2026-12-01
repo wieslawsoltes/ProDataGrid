@@ -128,6 +128,9 @@ internal
                 ? horizontalOffset
                 : 0D;
             double lastScrollingRightEdge = frozenLeftWidth;
+            bool cellMergingActive = OwningGrid.IsCellMergingActive;
+            int rowIndex = cellMergingActive ? OwningRow.Index : -1;
+            int firstDisplayedRowIndex = cellMergingActive ? OwningGrid.GetFirstDisplayedDataRowIndex() : -1;
 
             double cellLeftEdge;
             foreach (DataGridColumn column in OwningGrid.ColumnsInternal.GetVisibleColumns())
@@ -151,10 +154,79 @@ internal
                 {
                     cellLeftEdge = scrollingLeftEdge;
                 }
-                if (cell.IsVisible)
+
+                if (cellMergingActive &&
+                    rowIndex >= 0 &&
+                    OwningGrid.TryGetInternalColumnMergedSpan(rowIndex, column.Index, out var span, out int anchorInternalCol))
                 {
-                    cell.Arrange(new Rect(cellLeftEdge + arrangeOffset, 0, column.LayoutRoundedWidth, finalSize.Height));
-                    EnsureCellClip(cell, column.ActualWidth, finalSize.Height, frozenLeftWidth, rightFrozenStart, cellLeftEdge);
+                    int visualHostRowIndex = firstDisplayedRowIndex >= 0
+                        ? Math.Min(span.EndRowIndex, Math.Max(span.StartRowIndex, firstDisplayedRowIndex))
+                        : span.StartRowIndex;
+
+                    if (column.Index == anchorInternalCol && rowIndex == visualHostRowIndex)
+                    {
+                        bool isTopClippedHost = rowIndex > span.StartRowIndex;
+                        object anchorDataContext = isTopClippedHost
+                            ? OwningGrid.DataConnection?.GetDataItem(span.StartRowIndex)
+                            : null;
+                        cell.SetMergedHostState(
+                            span.RowSpan,
+                            span.ColumnSpan,
+                            span.StartRowIndex,
+                            span.StartColumnIndex,
+                            anchorDataContext,
+                            applyAnchorDataContextOverride: isTopClippedHost);
+
+                        double spanWidth = span.ColumnSpan > 1
+                            ? OwningGrid.ComputeMergedSpanWidth(column, span.ColumnSpan)
+                            : column.LayoutRoundedWidth;
+                        double spanHeight = span.EndRowIndex > rowIndex
+                            ? OwningGrid.ComputeMergedSpanHeight(rowIndex, span.EndRowIndex, finalSize.Height)
+                            : finalSize.Height;
+
+                        bool displayHost = OwningGrid.DoesHorizontalSpanIntersectViewport(
+                            column,
+                            span.ColumnSpan,
+                            cellLeftEdge,
+                            frozenLeftWidth,
+                            rightFrozenStart);
+                        if (displayHost)
+                        {
+                            if (!cell.IsVisible)
+                            {
+                                cell.IsVisible = true;
+                            }
+
+                            if (spanWidth != column.LayoutRoundedWidth || spanHeight != finalSize.Height || !cell.IsMeasureValid)
+                            {
+                                cell.Measure(new Size(spanWidth, spanHeight));
+                            }
+
+                            cell.Arrange(new Rect(cellLeftEdge + arrangeOffset, 0, spanWidth, spanHeight));
+                            EnsureCellClip(cell, spanWidth, spanHeight, frozenLeftWidth, rightFrozenStart, cellLeftEdge);
+                        }
+                        else
+                        {
+                            EnsureCellDisplay(cell, displayColumn: false);
+                        }
+                    }
+                    else
+                    {
+                        cell.SetMergedCoveredState(span.StartRowIndex, span.StartColumnIndex);
+                    }
+                }
+                else
+                {
+                    if (cellMergingActive)
+                    {
+                        cell.ClearMergedState();
+                    }
+
+                    if (cell.IsVisible)
+                    {
+                        cell.Arrange(new Rect(cellLeftEdge + arrangeOffset, 0, column.LayoutRoundedWidth, finalSize.Height));
+                        EnsureCellClip(cell, column.ActualWidth, finalSize.Height, frozenLeftWidth, rightFrozenStart, cellLeftEdge);
+                    }
                 }
                 if (!column.IsFrozen)
                 {
@@ -315,16 +387,83 @@ internal
             double scrollingLeftEdge = -OwningGrid.HorizontalOffset;
             OwningGrid.ColumnsInternal.EnsureVisibleEdgedColumnsWidth();
             DataGridColumn lastVisibleColumn = OwningGrid.ColumnsInternal.LastVisibleColumn;
+            bool cellMergingActive = OwningGrid.IsCellMergingActive;
+            int rowIndex = cellMergingActive ? OwningRow.Index : -1;
+            int firstDisplayedRowIndex = cellMergingActive ? OwningGrid.GetFirstDisplayedDataRowIndex() : -1;
             foreach (DataGridColumn column in OwningGrid.ColumnsInternal.GetVisibleColumns())
             {
                 DataGridCell cell = OwningRow.Cells[column.Index];
+                bool isCoveredByMerge = false;
+                bool isMergedHost = false;
+                double mergedMeasureWidth = double.NaN;
+                DataGridCellSpan mergedSpan = default;
+
+                if (cellMergingActive &&
+                    rowIndex >= 0 &&
+                    OwningGrid.TryGetInternalColumnMergedSpan(rowIndex, column.Index, out mergedSpan, out int anchorInternalCol))
+                {
+                    int visualHostRowIndex = firstDisplayedRowIndex >= 0
+                        ? Math.Min(mergedSpan.EndRowIndex, Math.Max(mergedSpan.StartRowIndex, firstDisplayedRowIndex))
+                        : mergedSpan.StartRowIndex;
+
+                    if (column.Index == anchorInternalCol && rowIndex == visualHostRowIndex)
+                    {
+                        isMergedHost = true;
+                        bool isTopClippedHost = rowIndex > mergedSpan.StartRowIndex;
+                        object anchorDataContext = isTopClippedHost
+                            ? OwningGrid.DataConnection?.GetDataItem(mergedSpan.StartRowIndex)
+                            : null;
+                        cell.SetMergedHostState(
+                            mergedSpan.RowSpan,
+                            mergedSpan.ColumnSpan,
+                            mergedSpan.StartRowIndex,
+                            mergedSpan.StartColumnIndex,
+                            anchorDataContext,
+                            applyAnchorDataContextOverride: isTopClippedHost);
+                    }
+                    else
+                    {
+                        isCoveredByMerge = true;
+                        cell.SetMergedCoveredState(mergedSpan.StartRowIndex, mergedSpan.StartColumnIndex);
+                    }
+                }
+                else if (cellMergingActive)
+                {
+                    cell.ClearMergedState();
+                }
+
                 // Measure the entire first row to make the horizontal scrollbar more accurate
-                bool shouldDisplayCell = ShouldDisplayCell(column, frozenLeftEdge, scrollingLeftEdge, rightFrozenEdge, rightFrozenStart) || OwningRow.Index == 0;
-                EnsureCellDisplay(cell, shouldDisplayCell);
+                bool shouldDisplayCell;
+                if (isCoveredByMerge)
+                {
+                    shouldDisplayCell = false;
+                }
+                else if (isMergedHost && mergedSpan.ColumnSpan > 1)
+                {
+                    double hostLeftEdge = column.IsFrozenLeft
+                        ? frozenLeftEdge
+                        : (column.IsFrozenRight ? rightFrozenEdge : scrollingLeftEdge);
+                    shouldDisplayCell = OwningGrid.DoesHorizontalSpanIntersectViewport(
+                        column,
+                        mergedSpan.ColumnSpan,
+                        hostLeftEdge,
+                        frozenLeftWidth,
+                        rightFrozenStart) || OwningRow.Index == 0;
+                    EnsureCellDisplay(cell, shouldDisplayCell);
+                    if (shouldDisplayCell)
+                    {
+                        mergedMeasureWidth = OwningGrid.ComputeMergedSpanWidth(column, mergedSpan.ColumnSpan);
+                    }
+                }
+                else
+                {
+                    shouldDisplayCell = ShouldDisplayCell(column, frozenLeftEdge, scrollingLeftEdge, rightFrozenEdge, rightFrozenStart) || OwningRow.Index == 0;
+                    EnsureCellDisplay(cell, shouldDisplayCell);
+                }
                 if (shouldDisplayCell)
                 {
                     DataGridLength columnWidth = column.Width;
-                    bool autoGrowWidth = columnWidth.IsSizeToCells || columnWidth.IsAuto;
+                    bool autoGrowWidth = !isMergedHost && (columnWidth.IsSizeToCells || columnWidth.IsAuto);
                     if (column != lastVisibleColumn)
                     {
                         cell.EnsureGridLine(lastVisibleColumn);
@@ -355,11 +494,12 @@ internal
                         // measure. Otherwise rows with only offscreen auto cells report zero height,
                         // causing viewport realization to walk the entire source before the first arrange.
                         column.ComputeLayoutRoundedWidth(scrollingLeftEdge);
-                        cell.Measure(new Size(column.LayoutRoundedWidth, measureHeight));
+                        double effectiveMeasureWidth = !double.IsNaN(mergedMeasureWidth) ? mergedMeasureWidth : column.LayoutRoundedWidth;
+                        cell.Measure(new Size(effectiveMeasureWidth, measureHeight));
                     }
 
                     // We need to track the largest height in order to auto-size
-                    if (autoSizeHeight)
+                    if (autoSizeHeight && (!isMergedHost || mergedSpan.RowSpan <= 1))
                     {
                         DesiredHeight = Math.Max(DesiredHeight, cell.DesiredSize.Height);
                     }

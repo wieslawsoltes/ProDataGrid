@@ -239,6 +239,10 @@
     href: layout-performance-benchmarking.md
   - name: Cell Template Reuse
     href: cell-template-reuse.md
+  - name: Cell Merging and Spanning
+    href: cell-merging.md
+  - name: Public Slot and Header Drag APIs
+    href: slots-and-drag-api.md
   - name: Row Details and Templates
     href: row-details-and-templates.md
   - name: Drag and Drop

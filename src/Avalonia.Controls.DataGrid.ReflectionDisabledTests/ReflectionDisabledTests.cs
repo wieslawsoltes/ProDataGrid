@@ -184,6 +184,38 @@ public class ReflectionDisabledTests
         Assert.Equal(2, model.Count);
     }
 
+    [AvaloniaFact]
+    public void CellMerging_AdjacentEqualValues_Works_With_ValueAccessor_Without_Reflection()
+    {
+        var items = new List<Person>
+        {
+            new("Alice", 30),
+            new("Alice", 31),
+            new("Bob", 25)
+        };
+
+        var nameColumn = new DataGridTextColumn
+        {
+            Header = "Name",
+            Width = new DataGridLength(120)
+        };
+        DataGridColumnMetadata.SetValueAccessor(
+            nameColumn,
+            new DataGridColumnValueAccessor<Person, string>(p => p.Name));
+
+        var grid = new DataGrid
+        {
+            AutoGenerateColumns = false,
+            CellMergeMode = DataGridCellMergeMode.AdjacentEqualValues,
+            ItemsSource = items
+        };
+        grid.Columns.Add(nameColumn);
+
+        Assert.True(grid.TryGetMergedCellSpan(0, 0, out var span));
+        Assert.Equal(new DataGridCellSpan(0, 0, 2, 1), span);
+        Assert.False(grid.TryGetMergedCellSpan(2, 0, out _));
+    }
+
     public sealed class Person
     {
         public Person(string name, int age)

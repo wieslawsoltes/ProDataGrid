@@ -83,6 +83,10 @@ namespace Avalonia.Controls
             {
                 row.RecycledDataContext = row.DataContext;
                 row.RecycledIsPlaceholder = row.IsPlaceholder;
+                if (_owner.IsCellMergingActive)
+                {
+                    DataGrid.ResetRowMergedCellState(row);
+                }
                 _owner.NotifyRowRecycling(row);
             }
 

@@ -65,6 +65,7 @@
       <SolidColorBrush x:Key="DataGridDetailsPresenterBackgroundBrush" Color="{DynamicResource ThemeControlMidColor}" />
       <SolidColorBrush x:Key="DataGridRowBackgroundBrush" Color="Transparent" />
       <SolidColorBrush x:Key="DataGridCellBackgroundBrush" Color="Transparent" />
+      <SolidColorBrush x:Key="DataGridMergedCellBackgroundBrush" Color="{DynamicResource ThemeBackgroundColor}" />
       <SolidColorBrush x:Key="DataGridCurrencyVisualPrimaryBrush" Color="Transparent" />
       <SolidColorBrush x:Key="DataGridFillerColumnGridLinesBrush" Color="Transparent" />
       <SolidColorBrush x:Key="DataGridBackgroundBrush" Color="{DynamicResource ThemeBackgroundColor}" />

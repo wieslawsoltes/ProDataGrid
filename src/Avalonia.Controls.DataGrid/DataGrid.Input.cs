@@ -405,7 +405,24 @@ internal
                 return true;
             }
 
-            int previousVisibleSlot = (CurrentSlot != -1) ? GetPreviousVisibleSlot(CurrentSlot) : -1;
+            int previousVisibleSlot = -1;
+            if (CurrentSlot != -1)
+            {
+                int baseSlot = CurrentSlot;
+                if (_isCellMergingActive &&
+                    CurrentColumnIndex >= 0 &&
+                    !IsGroupSlot(baseSlot) &&
+                    TryGetInternalColumnMergedSpan(RowIndexFromSlot(baseSlot), CurrentColumnIndex, out var currentSpan, out _))
+                {
+                    int startSlot = SlotFromRowIndex(currentSpan.StartRowIndex);
+                    if (startSlot >= 0 && startSlot <= baseSlot)
+                    {
+                        baseSlot = startSlot;
+                    }
+                }
+
+                previousVisibleSlot = GetPreviousVisibleSlot(baseSlot);
+            }
 
             _noSelectionChangeCount++;
 
@@ -460,6 +477,11 @@ internal
                         action = DataGridSelectionAction.SelectCurrent;
                     }
                 }
+                if (_isCellMergingActive)
+                {
+                    NormalizeSlotAndColumnForMergedCell(ref columnIndex, ref slot);
+                }
+
                 UpdateSelectionAndCurrency(columnIndex, slot, action, scrollIntoView: true);
             }
             finally
@@ -537,7 +559,16 @@ internal
             int previousVisibleColumnIndex = -1;
             if (CurrentColumnIndex != -1)
             {
-                dataGridColumn = ColumnsInternal.GetPreviousVisibleNonFillerColumn(ColumnsItemsInternal[CurrentColumnIndex]);
+                int baseColumnIndex = CurrentColumnIndex;
+                if (_isCellMergingActive &&
+                    CurrentSlot >= 0 &&
+                    !IsGroupSlot(CurrentSlot) &&
+                    TryGetInternalColumnMergedSpan(RowIndexFromSlot(CurrentSlot), CurrentColumnIndex, out _, out int anchorCol))
+                {
+                    baseColumnIndex = anchorCol;
+                }
+
+                dataGridColumn = ColumnsInternal.GetPreviousVisibleNonFillerColumn(ColumnsItemsInternal[baseColumnIndex]);
                 if (dataGridColumn != null)
                 {
                     previousVisibleColumnIndex = dataGridColumn.Index;
@@ -572,9 +603,16 @@ internal
                             return true;
                         }
 
+                        int targetCol = previousVisibleColumnIndex;
+                        int targetSlot = CurrentSlot;
+                        if (_isCellMergingActive)
+                        {
+                            NormalizeSlotAndColumnForMergedCell(ref targetCol, ref targetSlot);
+                        }
+
                         UpdateSelectionAndCurrency(
-                            previousVisibleColumnIndex,
-                            CurrentSlot,
+                            targetCol,
+                            targetSlot,
                             DataGridSelectionAction.None,
                             scrollIntoView: true);
                     }
@@ -633,7 +671,20 @@ internal
             int nextVisibleColumnIndex = -1;
             if (CurrentColumnIndex != -1)
             {
-                dataGridColumn = ColumnsInternal.GetNextVisibleColumn(ColumnsItemsInternal[CurrentColumnIndex]);
+                int baseColumnIndex = CurrentColumnIndex;
+                if (_isCellMergingActive &&
+                    CurrentSlot >= 0 &&
+                    !IsGroupSlot(CurrentSlot) &&
+                    TryGetInternalColumnMergedSpan(RowIndexFromSlot(CurrentSlot), CurrentColumnIndex, out var currentSpan, out _))
+                {
+                    int endCol = GetInternalColumnIndexFromUserIndex(currentSpan.EndColumnIndex);
+                    if (endCol >= 0)
+                    {
+                        baseColumnIndex = endCol;
+                    }
+                }
+
+                dataGridColumn = ColumnsInternal.GetNextVisibleColumn(ColumnsItemsInternal[baseColumnIndex]);
                 if (dataGridColumn != null)
                 {
                     nextVisibleColumnIndex = dataGridColumn.Index;
@@ -671,9 +722,16 @@ internal
                             return true;
                         }
 
+                        int targetCol = nextVisibleColumnIndex;
+                        int targetSlot = CurrentSlot;
+                        if (_isCellMergingActive)
+                        {
+                            NormalizeSlotAndColumnForMergedCell(ref targetCol, ref targetSlot);
+                        }
+
                         UpdateSelectionAndCurrency(
-                            nextVisibleColumnIndex,
-                            CurrentSlot,
+                            targetCol,
+                            targetSlot,
                             DataGridSelectionAction.None,
                             scrollIntoView: true);
                     }
@@ -1272,6 +1330,11 @@ internal
         {
             using var _ = BeginSelectionChangeScope(DataGridSelectionChangeSource.Pointer, pointerPressedEventArgs);
 
+            if (_isCellMergingActive && columnIndex >= 0 && slot >= 0)
+            {
+                NormalizeSlotAndColumnForMergedCell(ref columnIndex, ref slot);
+            }
+
             if (SelectionUnit != DataGridSelectionUnit.FullRow && columnIndex >= 0)
             {
                 return UpdateCellSelectionOnMouseLeftButtonDown(pointerPressedEventArgs, columnIndex, slot, allowEdit, shift, ctrl);
@@ -1391,7 +1454,7 @@ internal
                     }
 
                     ClearCellSelectionInternal(clearRows: true, raiseEvent: false);
-                    AddSingleCellSelection(columnIndex, slot, added);
+                    AddMergedOrSingleCellSelection(columnIndex, slot, added);
                 }
                 else if (SelectionMode == DataGridSelectionMode.Extended && shift && _cellAnchor.Slot != -1)
                 {
@@ -1411,6 +1474,11 @@ internal
                                 Math.Max(anchorRowIndex, targetRowIndex),
                                 Math.Min(anchorDisplayIndex, targetDisplayIndex),
                                 Math.Max(anchorDisplayIndex, targetDisplayIndex));
+
+                        if (_isCellMergingActive)
+                        {
+                            range = ExpandCellRangeForMergedSpans(range);
+                        }
 
                         if (!ctrl)
                         {
@@ -1435,11 +1503,11 @@ internal
 
                     if (alreadySelected && ctrl)
                     {
-                        RemoveCellSelectionFromSlot(slot, columnIndex, removed);
+                        RemoveMergedOrSingleCellSelection(columnIndex, slot, removed);
                     }
                     else
                     {
-                        AddSingleCellSelection(columnIndex, slot, added);
+                        AddMergedOrSingleCellSelection(columnIndex, slot, added);
                     }
 
                     _cellAnchor = new DataGridCellCoordinates(columnIndex, slot);

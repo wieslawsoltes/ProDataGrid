@@ -179,13 +179,16 @@ internal
                     rows.Add(headerArgs);
                 }
 
+                HashSet<DataGridCellSpan> emittedMergedSpans = _isCellMergingActive ? new HashSet<DataGridCellSpan>() : null;
+
                 for (int index = 0; index < SelectedItems.Count; index++)
                 {
                     object item = SelectedItems[index];
+                    int rowIndex = _isCellMergingActive ? DataConnection.IndexOf(item) : -1;
                     DataGridRowClipboardEventArgs itemArgs = new DataGridRowClipboardEventArgs(item, false, CopyingRowClipboardContentEvent, this);
                     foreach (DataGridColumn column in ColumnsInternal.GetVisibleColumns())
                     {
-                        object content = column.GetCellValue(item, column.ClipboardContentBinding);
+                        object content = GetClipboardCellContentForMerge(item, rowIndex, column, emittedMergedSpans);
                         itemArgs.ClipboardRowContent.Add(new DataGridClipboardCellContent(item, column, content));
                     }
                     OnCopyingRowClipboardContent(itemArgs);
@@ -219,6 +222,8 @@ internal
                     rows.Add(headerArgs);
                 }
 
+                HashSet<DataGridCellSpan> emittedMergedSpans = _isCellMergingActive ? new HashSet<DataGridCellSpan>() : null;
+
                 foreach (var rowGroup in validCells.GroupBy(c => c.RowIndex).OrderBy(g => g.Key))
                 {
                     var item = DataConnection?.GetDataItem(rowGroup.Key);
@@ -236,7 +241,7 @@ internal
                     {
                         if (rowCells.TryGetValue(column, out var cell))
                         {
-                            object content = cell.Column.GetCellValue(item ?? cell.Item, cell.Column.ClipboardContentBinding);
+                            object content = GetClipboardCellContentForMerge(item ?? cell.Item, rowGroup.Key, cell.Column, emittedMergedSpans);
                             itemArgs.ClipboardRowContent.Add(new DataGridClipboardCellContent(item, cell.Column, content));
                         }
                         else
@@ -250,6 +255,35 @@ internal
             }
 
             return rows;
+        }
+
+        private object GetClipboardCellContentForMerge(
+            object item,
+            int rowIndex,
+            DataGridColumn column,
+            HashSet<DataGridCellSpan> emittedMergedSpans)
+        {
+            if (!_isCellMergingActive || emittedMergedSpans == null || rowIndex < 0 || column == null)
+            {
+                return column.GetCellValue(item, column.ClipboardContentBinding);
+            }
+
+            int userColIndex = GetUserColumnIndex(column);
+            if (userColIndex >= 0 && TryGetMergedCellSpan(rowIndex, userColIndex, out var span))
+            {
+                if (!emittedMergedSpans.Add(span))
+                {
+                    return string.Empty;
+                }
+
+                object anchorItem = span.StartRowIndex == rowIndex
+                    ? item
+                    : DataConnection?.GetDataItem(span.StartRowIndex) ?? item;
+                DataGridColumn anchorColumn = Columns[span.StartColumnIndex];
+                return anchorColumn.GetCellValue(anchorItem, anchorColumn.ClipboardContentBinding);
+            }
+
+            return column.GetCellValue(item, column.ClipboardContentBinding);
         }
 
         private static DataGridClipboardExportFormat NormalizeClipboardFormats(DataGridClipboardExportFormat formats)

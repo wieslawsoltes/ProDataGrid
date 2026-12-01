@@ -153,6 +153,28 @@ internal
                 return false;
             }
 
+            if (_isCellMergingActive && !IsGroupSlot(CurrentSlot))
+            {
+                int currentRowIndex = RowIndexFromSlot(CurrentSlot);
+                if (TryResolveMergedAnchor(currentRowIndex, CurrentColumnIndex, out int anchorRow, out int anchorCol, out _))
+                {
+                    int anchorSlot = SlotFromRowIndex(anchorRow);
+                    if (anchorSlot >= 0 && anchorSlot < SlotCount &&
+                        (anchorSlot != CurrentSlot || anchorCol != CurrentColumnIndex))
+                    {
+                        if (!SetCurrentCellCore(anchorCol, anchorSlot))
+                        {
+                            return false;
+                        }
+                    }
+
+                    if (anchorSlot >= 0 && !IsSlotVisible(anchorSlot))
+                    {
+                        ScrollSlotIntoView(anchorCol, anchorSlot, forCurrentCellChange: false, forceHorizontalScroll: false);
+                    }
+                }
+            }
+
             Debug.Assert(CurrentColumnIndex >= 0);
             Debug.Assert(CurrentColumnIndex < ColumnsItemsInternal.Count);
             Debug.Assert(CurrentSlot >= -1);
@@ -709,6 +731,13 @@ internal
             if (raiseEvents)
             {
                 OnCellEditEnded(new DataGridCellEditEndedEventArgs(CurrentColumn, editingRow, editAction));
+            }
+
+            if (editAction == DataGridEditAction.Commit &&
+                _isCellMergingActive &&
+                CellMergeMode == DataGridCellMergeMode.AdjacentEqualValues)
+            {
+                InvalidateCellMerges();
             }
 
             _uneditedCellSourceValue = null;

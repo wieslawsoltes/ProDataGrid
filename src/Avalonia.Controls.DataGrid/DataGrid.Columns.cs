@@ -374,6 +374,7 @@ internal
             // Invalidate layout
             CorrectColumnFrozenStates();
             EnsureHorizontalLayout();
+            InvalidateCellMergesIfActive();
             RequestSelectionOverlayRefresh();
         }
 

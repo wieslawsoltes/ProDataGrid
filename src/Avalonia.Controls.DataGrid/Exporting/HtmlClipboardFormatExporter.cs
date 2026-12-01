@@ -18,6 +18,7 @@ namespace Avalonia.Controls
 
             if (!DataGridClipboardFormatting.TryBuildHtmlPayloads(
                     context.Rows,
+                    context.Grid,
                     out var html,
                     out var cfHtml))
             {
