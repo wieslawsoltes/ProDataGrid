@@ -117,7 +117,16 @@ internal
             double frozenRightWidth = OwningGrid.GetVisibleFrozenColumnsWidthRight();
             double rightFrozenStart = frozenRightWidth > 0 ? Math.Max(0, OwningGrid.CellsWidth - frozenRightWidth) : double.PositiveInfinity;
             double rightFrozenEdge = frozenRightWidth > 0 ? rightFrozenStart : 0;
-            double scrollingLeftEdge = -OwningGrid.HorizontalOffset;
+            double horizontalOffset = OwningGrid.HorizontalOffset;
+            double scrollingLeftEdge = -horizontalOffset;
+            // DataGridRowsPresenter already translates rows by -HorizontalOffset (except in flat visual
+            // layout). Frozen presenters cancel that with a +HorizontalOffset RenderTransform; unfrozen
+            // presenters do not, so arrange their cells in row coordinates to avoid doubling the offset.
+            double arrangeOffset = horizontalOffset != 0 &&
+                                   !OwningGrid.UsesFlatVisualLayout &&
+                                   (OwningRow.RootElement == null || !DataGridFrozenGrid.GetIsFrozen(this))
+                ? horizontalOffset
+                : 0D;
             double lastScrollingRightEdge = frozenLeftWidth;
 
             double cellLeftEdge;
@@ -144,7 +153,7 @@ internal
                 }
                 if (cell.IsVisible)
                 {
-                    cell.Arrange(new Rect(cellLeftEdge, 0, column.LayoutRoundedWidth, finalSize.Height));
+                    cell.Arrange(new Rect(cellLeftEdge + arrangeOffset, 0, column.LayoutRoundedWidth, finalSize.Height));
                     EnsureCellClip(cell, column.ActualWidth, finalSize.Height, frozenLeftWidth, rightFrozenStart, cellLeftEdge);
                 }
                 if (!column.IsFrozen)
@@ -155,7 +164,7 @@ internal
                 column.IsInitialDesiredWidthDetermined = true;
             }
 
-            _fillerLeftEdge = lastScrollingRightEdge;
+            _fillerLeftEdge = lastScrollingRightEdge + arrangeOffset;
 
             if (!OwningGrid.UseLightweightFiller && OwningGrid.ColumnsInternal.FillerColumn.IsActive)
             {
