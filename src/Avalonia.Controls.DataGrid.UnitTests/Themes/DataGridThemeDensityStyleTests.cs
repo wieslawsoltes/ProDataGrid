@@ -44,6 +44,30 @@ public class DataGridThemeDensityStyleTests
     }
 
     [AvaloniaFact]
+    public void Fluent2_density_style_should_switch_runtime_resources()
+    {
+        var theme = new DataGridFluent2Theme();
+
+        AssertDensitySwitch(
+            resources: theme,
+            setDensity: density => theme.DensityStyle = density,
+            normal: new DensityExpectation(
+                CellMinHeight: 32d,
+                ColumnHeaderMinHeight: 32d,
+                SummaryRowMinHeight: 32d,
+                FilterButtonSize: 22d,
+                HierarchicalIndent: 16d,
+                ColumnHeaderPadding: new Thickness(12, 0, 0, 0)),
+            compact: new DensityExpectation(
+                CellMinHeight: 24d,
+                ColumnHeaderMinHeight: 26d,
+                SummaryRowMinHeight: 24d,
+                FilterButtonSize: 18d,
+                HierarchicalIndent: 12d,
+                ColumnHeaderPadding: new Thickness(8, 0, 0, 0)));
+    }
+
+    [AvaloniaFact]
     public void Simple_density_style_should_switch_runtime_resources()
     {
         var theme = new DataGridSimpleTheme();

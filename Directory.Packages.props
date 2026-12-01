@@ -22,6 +22,7 @@
     <PackageVersion Include="ReactiveUI.Primitives.Avalonia.Reactive" Version="7.1.0" />
     <PackageVersion Include="Avalonia.Skia" Version="$(AvaloniaVersion)" />
     <PackageVersion Include="Avalonia.Themes.Fluent" Version="$(AvaloniaVersion)" />
+    <PackageVersion Include="Avalonia.Themes.Fluent2" Version="$(AvaloniaVersion)" />
     <PackageVersion Include="Avalonia.Themes.Simple" Version="$(AvaloniaVersion)" />
     <PackageVersion Include="DynamicData" Version="9.4.31" />
     <PackageVersion Include="Microsoft.PowerFx.Interpreter" Version="1.4.0" />

@@ -17,6 +17,7 @@ using Avalonia.Media;
 using Avalonia.Styling;
 using Avalonia.VisualTree;
 using Avalonia.Themes.Fluent;
+using Avalonia.Themes.Fluent2;
 using Avalonia.Themes.Simple;
 using Xunit;
 
@@ -34,6 +35,8 @@ public class DataGridThemeResourceCoverageTests
         yield return new object[] { DataGridTheme.SimpleV2 };
         yield return new object[] { DataGridTheme.Fluent };
         yield return new object[] { DataGridTheme.FluentV2 };
+        yield return new object[] { DataGridTheme.Fluent2 };
+        yield return new object[] { DataGridTheme.Fluent2V2 };
     }
 
     public static IEnumerable<object[]> SimpleThemes()
@@ -46,6 +49,8 @@ public class DataGridThemeResourceCoverageTests
     {
         yield return new object[] { DataGridTheme.Fluent };
         yield return new object[] { DataGridTheme.FluentV2 };
+        yield return new object[] { DataGridTheme.Fluent2 };
+        yield return new object[] { DataGridTheme.Fluent2V2 };
     }
 
     [AvaloniaTheory]
@@ -163,6 +168,10 @@ public class DataGridThemeResourceCoverageTests
             case DataGridTheme.Fluent:
             case DataGridTheme.FluentV2:
                 AddBaseThemeResources(resources, new FluentTheme(), variant, includeHighlightBrush: false, includeTooltipErrors: true);
+                break;
+            case DataGridTheme.Fluent2:
+            case DataGridTheme.Fluent2V2:
+                AddBaseThemeResources(resources, new Fluent2Theme(), variant, includeHighlightBrush: false, includeTooltipErrors: true);
                 break;
             default:
                 throw new ArgumentOutOfRangeException(nameof(theme), theme, null);

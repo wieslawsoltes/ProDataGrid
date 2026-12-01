@@ -80,6 +80,12 @@ public class DataGridThemeTokenContractTests
     }
 
     [AvaloniaFact]
+    public void Fluent2_theme_should_expose_added_design_tokens()
+    {
+        AssertTokenContract(new DataGridFluent2Theme());
+    }
+
+    [AvaloniaFact]
     public void Simple_theme_should_expose_added_design_tokens()
     {
         AssertTokenContract(new DataGridSimpleTheme());

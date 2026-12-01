@@ -32,6 +32,13 @@ Include the theme in `App.axaml`:
 
 ```xml
 <Application.Styles>
+  <Fluent2Theme />
+  <StyleInclude Source="avares://Avalonia.Controls.DataGrid/Themes/Fluent2.v2.xaml" />
+</Application.Styles>
+```
+
+```xml
+<Application.Styles>
   <FluentTheme />
   <StyleInclude Source="avares://Avalonia.Controls.DataGrid/Themes/Fluent.v2.xaml" />
 </Application.Styles>

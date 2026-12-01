@@ -2,6 +2,7 @@ using System;
 using Avalonia.Markup.Xaml.Styling;
 using Avalonia.Styling;
 using Avalonia.Themes.Fluent;
+using Avalonia.Themes.Fluent2;
 using Avalonia.Themes.Simple;
 
 namespace Avalonia.Controls.DataGridTests;
@@ -22,7 +23,13 @@ public enum DataGridTheme
     /// <summary>Simple theme v2 with the optional flat row/cell surface resources.</summary>
     SimpleFlat,
     /// <summary>Fluent theme v2 with the optional flat row/cell surface resources.</summary>
-    FluentFlat
+    FluentFlat,
+    /// <summary>Fluent2 theme (v1) - uses Fluent2.xaml with Avalonia.Themes.Fluent2</summary>
+    Fluent2,
+    /// <summary>Fluent2 theme v2 - uses Fluent2.v2.xaml with ScrollViewer-based template</summary>
+    Fluent2V2,
+    /// <summary>Fluent2 theme v2 with the optional flat row/cell surface resources.</summary>
+    Fluent2Flat
 }
 
 public static class ThemeHelper
@@ -75,6 +82,27 @@ public static class ThemeHelper
                 styles.Add(new StyleInclude(baseUri)
                 {
                     Source = new Uri("avares://Avalonia.Controls.DataGrid/Themes/Fluent.Flat.xaml")
+                });
+                break;
+            case DataGridTheme.Fluent2:
+                styles.Add(new Fluent2Theme());
+                styles.Add(new StyleInclude(baseUri)
+                {
+                    Source = new Uri("avares://Avalonia.Controls.DataGrid/Themes/Fluent2.xaml")
+                });
+                break;
+            case DataGridTheme.Fluent2V2:
+                styles.Add(new Fluent2Theme());
+                styles.Add(new StyleInclude(baseUri)
+                {
+                    Source = new Uri("avares://Avalonia.Controls.DataGrid/Themes/Fluent2.v2.xaml")
+                });
+                break;
+            case DataGridTheme.Fluent2Flat:
+                styles.Add(new Fluent2Theme());
+                styles.Add(new StyleInclude(baseUri)
+                {
+                    Source = new Uri("avares://Avalonia.Controls.DataGrid/Themes/Fluent2.Flat.xaml")
                 });
                 break;
             default:

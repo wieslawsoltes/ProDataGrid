@@ -5,16 +5,19 @@ ProDataGrid ships updated templates and styling hooks so you can customize rows,
 ## v2 Templates
 
 ```xml
+<StyleInclude Source="avares://Avalonia.Controls.DataGrid/Themes/Fluent2.v2.xaml" />
 <StyleInclude Source="avares://Avalonia.Controls.DataGrid/Themes/Fluent.v2.xaml" />
 <StyleInclude Source="avares://Avalonia.Controls.DataGrid/Themes/Simple.v2.xaml" />
 ```
+
+For applications using `Avalonia.Themes.Fluent2`, include `Themes/Fluent2.v2.xaml` (or `Themes/Fluent2.Flat.xaml` for the optional flat visual layout surface, or `DataGridFluent2Theme` / `Themes/Fluent2.xaml` for the legacy ScrollBar layout with runtime `DensityStyle` switching).
 
 ## Generic and Legacy Themes
 
 ProDataGrid also ships a shared `Generic.xaml` with core control themes and legacy theme wrappers:
 
 - `Themes/Generic.xaml` is the base theme for custom styling and non-Fluent/Simple environments.
-- `Themes/Fluent.xaml` and `Themes/Simple.xaml` are the legacy (non-v2) templates if you need to stay on the classic ScrollBar layout.
+- `Themes/Fluent2.xaml`, `Themes/Fluent.xaml`, and `Themes/Simple.xaml` are the legacy (non-v2) templates if you need to stay on the classic ScrollBar layout.
 
 ```xml
 <StyleInclude Source="avares://Avalonia.Controls.DataGrid/Themes/Generic.xaml" />
