@@ -16,6 +16,9 @@
     <CollectCoverage>true</CollectCoverage>
     <CoverletOutputFormat>cobertura</CoverletOutputFormat>
     <CoverletOutput>$(MSBuildProjectDirectory)/TestResults/</CoverletOutput>
+    <!-- Avalonia 12.2 XamlIl emits compiler-generated XAML builder types containing control characters (0x01)
+         that break Cobertura XML serialization in Coverlet. Exclude compiled XAML files from code coverage. -->
+    <ExcludeByFile>**/*.xaml,**/*.axaml</ExcludeByFile>
     <CoverageReportLimit>0</CoverageReportLimit>
     <CoverageReportFileColumnWidth>64</CoverageReportFileColumnWidth>
     <CoverageReporterSearchDirectory>$(MSBuildProjectDirectory)/../..</CoverageReporterSearchDirectory>
