@@ -3692,6 +3692,25 @@ references:
   commentId: F:Avalonia.Controls.DataGrid.AutoScrollToSelectedItemProperty
   fullName: Avalonia.Controls.DataGrid.AutoScrollToSelectedItemProperty
   nameWithType: DataGrid.AutoScrollToSelectedItemProperty
+- uid: Avalonia.Controls.DataGrid.AutoSelectCurrentItemOnItemsSourceChange
+  name: AutoSelectCurrentItemOnItemsSourceChange
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_AutoSelectCurrentItemOnItemsSourceChange
+  commentId: P:Avalonia.Controls.DataGrid.AutoSelectCurrentItemOnItemsSourceChange
+  fullName: Avalonia.Controls.DataGrid.AutoSelectCurrentItemOnItemsSourceChange
+  nameWithType: DataGrid.AutoSelectCurrentItemOnItemsSourceChange
+- uid: Avalonia.Controls.DataGrid.AutoSelectCurrentItemOnItemsSourceChange*
+  name: AutoSelectCurrentItemOnItemsSourceChange
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_AutoSelectCurrentItemOnItemsSourceChange_
+  commentId: Overload:Avalonia.Controls.DataGrid.AutoSelectCurrentItemOnItemsSourceChange
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.AutoSelectCurrentItemOnItemsSourceChange
+  nameWithType: DataGrid.AutoSelectCurrentItemOnItemsSourceChange
+- uid: Avalonia.Controls.DataGrid.AutoSelectCurrentItemOnItemsSourceChangeProperty
+  name: AutoSelectCurrentItemOnItemsSourceChangeProperty
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_AutoSelectCurrentItemOnItemsSourceChangeProperty
+  commentId: F:Avalonia.Controls.DataGrid.AutoSelectCurrentItemOnItemsSourceChangeProperty
+  fullName: Avalonia.Controls.DataGrid.AutoSelectCurrentItemOnItemsSourceChangeProperty
+  nameWithType: DataGrid.AutoSelectCurrentItemOnItemsSourceChangeProperty
 - uid: Avalonia.Controls.DataGrid.BeginEdit
   name: BeginEdit()
   href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_BeginEdit

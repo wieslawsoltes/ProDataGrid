@@ -153,6 +153,11 @@ See <a href="selection-index-resolution-performance.html">Selection Index Resolu
 <pre><code class="lang-xml">&lt;DataGrid ItemsSource=&quot;{Binding Items}&quot;
           AutoScrollToSelectedItem=&quot;True&quot; /&gt;
 </code></pre>
+<h2 id="automatic-selection-of-a-collection-views-current-item">Automatic Selection of a Collection View's Current Item</h2>
+<p>When a new <code>DataGridCollectionView</code> is assigned to <code>ItemsSource</code>, the grid selects that view's current item by default. Set <code>AutoSelectCurrentItemOnItemsSourceChange</code> to <code>False</code> when replacing a view should leave the grid unselected:</p>
+<pre><code class="lang-xml">&lt;DataGrid ItemsSource=&quot;{Binding Items}&quot;
+          AutoSelectCurrentItemOnItemsSourceChange=&quot;False&quot; /&gt;
+</code></pre>
 <h2 id="selection-change-origin">Selection Change Origin</h2>
 <p><code>SelectionChanged</code> now raises <code>DataGridSelectionChangedEventArgs</code>, which carries:</p>
 <ul>
