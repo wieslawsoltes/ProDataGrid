@@ -834,6 +834,21 @@ internal
         }
 
         /// <summary>
+        /// Identifies the <see cref="RowGroupSpacerCellTheme"/> property.
+        /// </summary>
+        public static readonly StyledProperty<ControlTheme> RowGroupSpacerCellThemeProperty =
+            AvaloniaProperty.Register<DataGrid, ControlTheme>(nameof(RowGroupSpacerCellTheme));
+
+        /// <summary>
+        /// Gets or sets the <see cref="ControlTheme"/> applied to cells in the row group spacer column.
+        /// </summary>
+        public ControlTheme RowGroupSpacerCellTheme
+        {
+            get { return GetValue(RowGroupSpacerCellThemeProperty); }
+            set { SetValue(RowGroupSpacerCellThemeProperty, value); }
+        }
+
+        /// <summary>
         /// Defines the <see cref="IsScrollInertiaEnabled"/> property.
         /// </summary>
         public static readonly AttachedProperty<bool> IsScrollInertiaEnabledProperty =

@@ -7,6 +7,7 @@
 
 using Avalonia.Controls.Utils;
 using Avalonia.Interactivity;
+using Avalonia.Styling;
 using Avalonia.Utilities;
 
 namespace Avalonia.Controls
@@ -42,6 +43,18 @@ namespace Avalonia.Controls
             get;
             set;
         } 
+
+        internal override ControlTheme ResolveCellTheme(DataGrid grid)
+        {
+            if (grid != null &&
+                grid.HasRowGroupSpacerCellTheme &&
+                ReferenceEquals(this, grid.ColumnsInternal.RowGroupSpacerColumn))
+            {
+                return grid.RowGroupSpacerCellTheme ?? base.ResolveCellTheme(grid);
+            }
+
+            return base.ResolveCellTheme(grid);
+        }
 
         internal override DataGridColumnHeader CreateHeader()
         {

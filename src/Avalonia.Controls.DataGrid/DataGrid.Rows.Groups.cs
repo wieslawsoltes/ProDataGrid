@@ -1088,6 +1088,53 @@ namespace Avalonia.Controls
             UpdateGroupingIndentation();
         }
 
+        internal bool HasRowGroupSpacerCellTheme => _hasRowGroupSpacerCellTheme;
+
+        private void OnRowGroupSpacerCellThemeChanged(AvaloniaPropertyChangedEventArgs e)
+        {
+            _hasRowGroupSpacerCellTheme = e.NewValue is ControlTheme;
+            RefreshVirtualCellBackendIfEligibilityChanged();
+
+            if (!ColumnsInternal.RowGroupSpacerColumn.IsRepresented)
+            {
+                return;
+            }
+
+            int spacerIndex = ColumnsInternal.RowGroupSpacerColumn.Index;
+            if (spacerIndex < 0)
+            {
+                return;
+            }
+
+            ControlTheme resolvedTheme = ColumnsInternal.RowGroupSpacerColumn.ResolveCellTheme(this);
+
+            void UpdateRowSpacerCell(DataGridRow row)
+            {
+                if (row != null && spacerIndex < row.Cells.Count)
+                {
+                    var cell = row.Cells[spacerIndex];
+                    if (resolvedTheme != null)
+                    {
+                        cell.SetValue(ThemeProperty, resolvedTheme, BindingPriority.Template);
+                    }
+                    else
+                    {
+                        cell.ClearValue(ThemeProperty);
+                    }
+                }
+            }
+
+            foreach (Control element in DisplayData.GetScrollingElements())
+            {
+                if (element is DataGridRow row)
+                {
+                    UpdateRowSpacerCell(row);
+                }
+            }
+
+            DisplayData.ForEachRecycledRow(UpdateRowSpacerCell);
+        }
+
         internal void OnSublevelIndentUpdated(DataGridRowGroupHeader groupHeader, double newValue)
         {
             Debug.Assert(DataConnection.CollectionView != null);

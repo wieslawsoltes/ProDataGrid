@@ -316,6 +316,7 @@ partial class DataGrid
     {
         if (!double.IsFinite(RowHeight) ||
             CellTheme is not null ||
+            _hasRowGroupSpacerCellTheme ||
             (_conditionalFormattingModel?.Descriptors.Count ?? 0) > 0 ||
             HasActiveSearchPresentation() ||
             HasCellPreparedHandlers ||

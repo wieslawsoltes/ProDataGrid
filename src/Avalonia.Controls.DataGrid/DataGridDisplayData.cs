@@ -506,6 +506,22 @@ namespace Avalonia.Controls
             return GetScrollingElements(element => element is DataGridRow);
         }
 
+        internal void ForEachRecycledRow(Action<DataGridRow> action)
+        {
+            for (int i = 0; i < _recycledRows.Count; i++)
+            {
+                action(_recycledRows[i]);
+            }
+
+            foreach (Stack<DataGridRow> pool in _keyedRecycledRows.Values)
+            {
+                foreach (DataGridRow row in pool)
+                {
+                    action(row);
+                }
+            }
+        }
+
         internal bool TryRetargetDefaultVirtualRows(
             int firstSlot,
             int lastSlot,

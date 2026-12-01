@@ -552,10 +552,13 @@ internal
             private set;
         }
 
-        internal int Slot
+        /// <summary>
+        /// Gets the zero-based slot index currently represented by this row, or -1 when unassigned or recycled.
+        /// </summary>
+        public int Slot
         {
             get;
-            set;
+            internal set;
         }
 
         internal bool AppliedDetailsVisibility => _appliedDetailsVisibility == true;

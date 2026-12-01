@@ -586,7 +586,10 @@ internal
         }
 
 
-        internal int CurrentSlot
+        /// <summary>
+        /// Gets the slot index of the current cell or row group header, or -1 if no slot is current.
+        /// </summary>
+        public int CurrentSlot
         {
             get
             {

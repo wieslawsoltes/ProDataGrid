@@ -627,6 +627,16 @@ internal
 
                 if (_dragMode == DragMode.Resize && _dragColumn != null)
                 {
+                    if (!OwningGrid.NotifyColumnHeaderDragStarted(_dragColumn, DataGridColumnHeaderDragMode.Resize))
+                    {
+                        _dragMode = DragMode.None;
+                        _dragColumn = null;
+                        _dragStart = null;
+                        _lastMousePositionHeaders = null;
+                        handled = false;
+                        return;
+                    }
+
                     _dragStart = _lastMousePositionHeaders;
                     _originalWidth = _dragColumn.ActualWidth;
                     _originalHorizontalOffset = OwningGrid.HorizontalOffset;
@@ -760,12 +770,13 @@ internal
 
                 SetDragCursor(mousePosition);
 
-                // Variables that track drag mode states get reset in DataGridColumnHeader_LostMouseCapture
+                // Reset drag state before releasing pointer capture so PointerCaptureLost does not
+                // treat a normal release as a canceled drag, then notify completion after state is clean.
+                ResetDragState();
                 args.Pointer.Capture(null);
-                OnLostMouseCapture();
-                _dragMode = DragMode.None;
                 _suppressSortOnClick = false;
                 handled = true;
+                OwningGrid.NotifyColumnHeaderDragCompleted(canceled: false);
             }
         }
 
@@ -1048,6 +1059,12 @@ internal
         /// </summary>
         private void OnLostMouseCapture()
         {
+            ResetDragState();
+            OwningGrid?.NotifyColumnHeaderDragCompleted(canceled: true);
+        }
+
+        private void ResetDragState()
+        {
             // When we stop interacting with the column headers, we need to reset the drag mode
             // and close any popups if they are open.
 
@@ -1122,6 +1139,11 @@ internal
             };
             OwningGrid.OnColumnReordering(columnReorderingEventArgs);
             if (columnReorderingEventArgs.Cancel)
+            {
+                return;
+            }
+
+            if (!OwningGrid.NotifyColumnHeaderDragStarted(OwningColumn, DataGridColumnHeaderDragMode.Reorder))
             {
                 return;
             }

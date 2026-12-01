@@ -210,11 +210,35 @@ internal
             }
         }
 
-        internal int Level
+        /// <summary>
+        /// Gets the zero-based grouping nesting level of this header.
+        /// </summary>
+        public int Level
         {
             get;
-            set;
+            internal set;
         }
+
+        /// <summary>
+        /// Gets the collection view group represented by this header, or <see langword="null"/> if detached or recycled.
+        /// </summary>
+        public DataGridCollectionViewGroup Group => RowGroupInfo?.CollectionViewGroup;
+
+        /// <summary>
+        /// Gets the slot index currently occupied by this row group header, or -1 if unassigned or recycled.
+        /// </summary>
+        public int Slot => RowGroupInfo?.Slot ?? -1;
+
+        /// <summary>
+        /// Gets a value indicating whether the group represented by this header is currently expanded.
+        /// </summary>
+        public bool IsExpanded => RowGroupInfo?.IsVisible ?? false;
+
+        /// <summary>
+        /// Gets an immutable snapshot of this row group header's slot metadata, or <see langword="null"/> if unassigned.
+        /// </summary>
+        public DataGridRowGroupSlotInfo? GroupInfo =>
+            RowGroupInfo != null ? DataGridRowGroupSlotInfo.FromInternal(RowGroupInfo, isFooter: false) : null;
 
         internal DataGridRowGroupInfo RowGroupInfo
         {

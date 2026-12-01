@@ -501,6 +501,7 @@ internal
         // Defer rows presenter cleanup to avoid visual-tree mutations during detach.
         private bool _deferRecycledChildrenRemoval;
         private bool _recycledChildrenCleanupPending;
+        private bool _hasRowGroupSpacerCellTheme;
         private int _recycledChildrenCleanupToken;
 
         // An approximation of the sum of the heights in pixels of the scrolling rows preceding
@@ -624,6 +625,7 @@ internal
             Visual.IsVisibleProperty.Changed.AddClassHandler<DataGrid>((x, e) => x.OnIsVisibleChanged(e));
             AreRowGroupHeadersFrozenProperty.Changed.AddClassHandler<DataGrid>((x, e) => x.OnAreRowGroupHeadersFrozenChanged(e));
             RowGroupSublevelIndentProperty.Changed.AddClassHandler<DataGrid>((x, e) => x.OnRowGroupSublevelIndentChanged(e));
+            RowGroupSpacerCellThemeProperty.Changed.AddClassHandler<DataGrid>((x, e) => x.OnRowGroupSpacerCellThemeChanged(e));
             RowDetailsTemplateProperty.Changed.AddClassHandler<DataGrid>((x, e) => x.OnRowDetailsTemplateChanged(e));
             RowDetailsVisibilityModeProperty.Changed.AddClassHandler<DataGrid>((x, e) => x.OnRowDetailsVisibilityModeChanged(e));
             AutoGenerateColumnsProperty.Changed.AddClassHandler<DataGrid>((x, e) => x.OnAutoGenerateColumnsChanged(e));
@@ -1144,15 +1146,16 @@ internal
 
         internal static double HorizontalGridLinesThickness => DATAGRID_horizontalGridLinesThickness;
 
-        // the sum of the widths in pixels of the scrolling columns preceding
-        // the first displayed scrolling column
-        internal double HorizontalOffset
+        /// <summary>
+        /// Gets the current horizontal scroll offset in device-independent pixels.
+        /// </summary>
+        public double HorizontalOffset
         {
             get
             {
                 return _horizontalOffset;
             }
-            set
+            internal set
             {
                 if (value < 0)
                 {
@@ -1921,7 +1924,10 @@ internal
             private set;
         }
 
-        internal int SlotCount
+        /// <summary>
+        /// Gets the total number of slots in the grid, including data rows, row group headers, and row group footers.
+        /// </summary>
+        public int SlotCount
         {
             get;
             private set;
@@ -1954,10 +1960,13 @@ internal
         /// </remarks>
         internal ScrollViewer ScrollViewer => _scrollViewer;
 
-        internal int VisibleSlotCount
+        /// <summary>
+        /// Gets the number of non-collapsed slots currently in the grid.
+        /// </summary>
+        public int VisibleSlotCount
         {
             get;
-            set;
+            internal set;
         }
 
         private int FirstDisplayedNonFillerColumnIndex

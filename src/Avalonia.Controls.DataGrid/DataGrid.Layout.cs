@@ -300,6 +300,10 @@ internal
             {
                 newCell.OwningColumn = column;
                 newCell.IsVisible = column.IsVisible;
+                if (ReferenceEquals(column, ColumnsInternal.RowGroupSpacerColumn))
+                {
+                    newCell.Classes.Add("row-group-spacer");
+                }
                 if (column.ResolveCellTheme(row.OwningGrid) is {} cellTheme)
                 {
                     newCell.SetValue(ThemeProperty, cellTheme, BindingPriority.Template);
