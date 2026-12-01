@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Public Slot, Group, Selection Batching, and Header Drag APIs | ProDataGrid for Avalonia </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Public Slot, Group, Selection Batching, and Header Drag APIs | ProDataGrid for Avalonia ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/wieslawsoltes/ProDataGrid/blob/master/docfx/articles/slots-and-drag-api.md/#L1">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../images/logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="">
+<h1 id="public-slot-group-selection-batching-and-header-drag-apis">Public Slot, Group, Selection Batching, and Header Drag APIs</h1>
+
+<p>ProDataGrid exposes a public API for slot-level navigation and scrolling, immutable group slot inspection, row group spacer styling, current-cell/selection batching, and column header drag lifecycle tracking without requiring reflection against internals.</p>
+<h2 id="read-only-slot--group-snapshot-api">Read-Only Slot &amp; Group Snapshot API</h2>
+<ul>
+<li><strong>Properties on <code>DataGrid</code></strong>: <code>SlotCount</code>, <code>VisibleSlotCount</code>, <code>CurrentSlot</code>, <code>VerticalOffset</code>, <code>HorizontalOffset</code>, <code>FirstDisplayedSlot</code>, <code>LastDisplayedSlot</code>, <code>RowGroupSpacerWidth</code>.</li>
+<li><strong>Properties on <code>DataGridRow</code> / <code>DataGridRowGroupHeader</code></strong>: <code>DataGridRow.Slot</code>, <code>DataGridRowGroupHeader.Group</code>, <code>Slot</code>, <code>Level</code>, <code>IsExpanded</code>, and <code>GroupInfo</code>.</li>
+<li><strong>Slot navigation &amp; mapping</strong>: <code>GetFirstVisibleSlot()</code>, <code>GetLastVisibleSlot()</code>, <code>TryGetNextVisibleSlot(int, out int)</code>, <code>TryGetPreviousVisibleSlot(int, out int)</code>, <code>GetSlotFromRowIndex(int)</code>, <code>GetRowIndexFromSlot(int)</code>, <code>IsSlotCollapsed(int)</code>, <code>IsSlotDisplayed(int)</code>, <code>IsRowGroupSlot(int)</code>, <code>IsRowGroupHeaderSlot(int)</code>, <code>IsRowGroupFooterSlot(int)</code>, <code>GetItemForSlot(int)</code>, <code>TryGetRealizedElementForSlot(int, out Control)</code>.</li>
+<li><strong>Immutable group snapshots (<code>DataGridRowGroupSlotInfo</code>)</strong>: <code>TryGetGroupInfoForSlot(int, out DataGridRowGroupSlotInfo)</code>, <code>TryGetEnclosingGroupInfo(int, out DataGridRowGroupSlotInfo)</code> (for sticky group headers), and <code>GetRowGroupSlotInfos()</code>.</li>
+</ul>
+<h2 id="slot-level-scrolling">Slot-Level Scrolling</h2>
+<ul>
+<li><code>ScrollToSlot(int slot, double offsetWithinSlot = 0, bool expandCollapsedGroups = false)</code> positions a specific slot at the top of the viewport with an optional sub-slot pixel offset.</li>
+<li><code>ScrollByVerticalOffset(double deltaY)</code> scrolls by a relative pixel distance without re-anchoring to whole rows.</li>
+<li><code>ScrollSlotIntoView(int slot)</code> and <code>TryScrollSlotIntoView(int slot, bool expandCollapsedGroups = true)</code> scroll a slot into view while honoring collapsed group guards.</li>
+</ul>
+<h2 id="row-group-spacer-styling">Row Group Spacer Styling</h2>
+<ul>
+<li>Style spacer cells using the <code>.row-group-spacer</code> style class (<code>DataGridCell.row-group-spacer</code>) or assign a dedicated <code>ControlTheme</code> via <code>DataGrid.RowGroupSpacerCellTheme</code>.</li>
+<li>Read the active spacer width via <code>DataGrid.RowGroupSpacerWidth</code> and customize per-level indent with <code>DataGrid.RowGroupSublevelIndent</code>.</li>
+</ul>
+<h2 id="current-cell--selection-update-batching">Current Cell &amp; Selection Update Batching</h2>
+<ul>
+<li><code>SetCurrentCell(int rowIndex, int columnIndex, bool updateSelection = false, bool scrollIntoView = false)</code> and <code>SetCurrentCell(int rowIndex, DataGridColumn column, ...)</code> move currency using user <code>Columns</code> indices (independent of the row group spacer column) without unintentionally modifying selection.</li>
+<li><code>SetCurrentSlot(int slot, int columnIndex = -1, bool updateSelection = false, bool scrollIntoView = false)</code> supports focusing row group header slots as well as data rows.</li>
+<li><code>BeginSelectionUpdate()</code> returns a nestable, idempotent <code>IDisposable</code> scope that coalesces <code>SelectionChanged</code> notifications until the outermost scope is disposed.</li>
+</ul>
+<h2 id="column-header-drag-lifecycle">Column Header Drag Lifecycle</h2>
+<ul>
+<li>Inspect active per-grid drag state via <code>DataGrid.ColumnHeaderDragMode</code> (<code>None</code>, <code>Reorder</code>, <code>Resize</code>) and <code>DataGrid.DraggingColumn</code>.</li>
+<li>Handle <code>ColumnHeaderDragStarted</code> (cancelable via <code>e.Cancel = true</code>) and <code>ColumnHeaderDragCompleted</code> (with <code>OriginalWidth</code>, <code>FinalWidth</code>, <code>OriginalDisplayIndex</code>, <code>FinalDisplayIndex</code>, and <code>Canceled</code> for capture-loss cancellation).</li>
+</ul>
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/docfx/articles/slots-and-drag-api.md/#L1" class="edit-link">Edit this page</a>
+        </div>
+
+        <div class="next-article d-print-none border-top" id="nextArticle"></div>
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

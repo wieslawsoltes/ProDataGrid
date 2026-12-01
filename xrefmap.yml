@@ -2620,6 +2620,32 @@ references:
   fullName.vb: Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.New
   nameWithType: DataGridCellAutomationPeer.DataGridCellAutomationPeer
   nameWithType.vb: DataGridCellAutomationPeer.New
+- uid: Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.ColumnIndex
+  name: ColumnIndex
+  href: api/Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.html#Avalonia_Controls_Automation_Peers_DataGridCellAutomationPeer_ColumnIndex
+  commentId: P:Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.ColumnIndex
+  fullName: Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.ColumnIndex
+  nameWithType: DataGridCellAutomationPeer.ColumnIndex
+- uid: Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.ColumnIndex*
+  name: ColumnIndex
+  href: api/Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.html#Avalonia_Controls_Automation_Peers_DataGridCellAutomationPeer_ColumnIndex_
+  commentId: Overload:Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.ColumnIndex
+  isSpec: "True"
+  fullName: Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.ColumnIndex
+  nameWithType: DataGridCellAutomationPeer.ColumnIndex
+- uid: Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.ColumnSpan
+  name: ColumnSpan
+  href: api/Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.html#Avalonia_Controls_Automation_Peers_DataGridCellAutomationPeer_ColumnSpan
+  commentId: P:Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.ColumnSpan
+  fullName: Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.ColumnSpan
+  nameWithType: DataGridCellAutomationPeer.ColumnSpan
+- uid: Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.ColumnSpan*
+  name: ColumnSpan
+  href: api/Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.html#Avalonia_Controls_Automation_Peers_DataGridCellAutomationPeer_ColumnSpan_
+  commentId: Overload:Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.ColumnSpan
+  isSpec: "True"
+  fullName: Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.ColumnSpan
+  nameWithType: DataGridCellAutomationPeer.ColumnSpan
 - uid: Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.GetAutomationControlTypeCore
   name: GetAutomationControlTypeCore()
   href: api/Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.html#Avalonia_Controls_Automation_Peers_DataGridCellAutomationPeer_GetAutomationControlTypeCore
@@ -2633,6 +2659,19 @@ references:
   isSpec: "True"
   fullName: Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.GetAutomationControlTypeCore
   nameWithType: DataGridCellAutomationPeer.GetAutomationControlTypeCore
+- uid: Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.GetItemStatusCore
+  name: GetItemStatusCore()
+  href: api/Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.html#Avalonia_Controls_Automation_Peers_DataGridCellAutomationPeer_GetItemStatusCore
+  commentId: M:Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.GetItemStatusCore
+  fullName: Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.GetItemStatusCore()
+  nameWithType: DataGridCellAutomationPeer.GetItemStatusCore()
+- uid: Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.GetItemStatusCore*
+  name: GetItemStatusCore
+  href: api/Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.html#Avalonia_Controls_Automation_Peers_DataGridCellAutomationPeer_GetItemStatusCore_
+  commentId: Overload:Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.GetItemStatusCore
+  isSpec: "True"
+  fullName: Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.GetItemStatusCore
+  nameWithType: DataGridCellAutomationPeer.GetItemStatusCore
 - uid: Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.GetNameCore
   name: GetNameCore()
   href: api/Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.html#Avalonia_Controls_Automation_Peers_DataGridCellAutomationPeer_GetNameCore
@@ -2685,6 +2724,32 @@ references:
   isSpec: "True"
   fullName: Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.Owner
   nameWithType: DataGridCellAutomationPeer.Owner
+- uid: Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.RowIndex
+  name: RowIndex
+  href: api/Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.html#Avalonia_Controls_Automation_Peers_DataGridCellAutomationPeer_RowIndex
+  commentId: P:Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.RowIndex
+  fullName: Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.RowIndex
+  nameWithType: DataGridCellAutomationPeer.RowIndex
+- uid: Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.RowIndex*
+  name: RowIndex
+  href: api/Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.html#Avalonia_Controls_Automation_Peers_DataGridCellAutomationPeer_RowIndex_
+  commentId: Overload:Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.RowIndex
+  isSpec: "True"
+  fullName: Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.RowIndex
+  nameWithType: DataGridCellAutomationPeer.RowIndex
+- uid: Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.RowSpan
+  name: RowSpan
+  href: api/Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.html#Avalonia_Controls_Automation_Peers_DataGridCellAutomationPeer_RowSpan
+  commentId: P:Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.RowSpan
+  fullName: Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.RowSpan
+  nameWithType: DataGridCellAutomationPeer.RowSpan
+- uid: Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.RowSpan*
+  name: RowSpan
+  href: api/Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.html#Avalonia_Controls_Automation_Peers_DataGridCellAutomationPeer_RowSpan_
+  commentId: Overload:Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.RowSpan
+  isSpec: "True"
+  fullName: Avalonia.Controls.Automation.Peers.DataGridCellAutomationPeer.RowSpan
+  nameWithType: DataGridCellAutomationPeer.RowSpan
 - uid: Avalonia.Controls.Automation.Peers.DataGridColumnHeaderAutomationPeer
   name: DataGridColumnHeaderAutomationPeer
   href: api/Avalonia.Controls.Automation.Peers.DataGridColumnHeaderAutomationPeer.html
@@ -3743,6 +3808,19 @@ references:
   isSpec: "True"
   fullName: Avalonia.Controls.DataGrid.BeginEdit
   nameWithType: DataGrid.BeginEdit
+- uid: Avalonia.Controls.DataGrid.BeginSelectionUpdate
+  name: BeginSelectionUpdate()
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_BeginSelectionUpdate
+  commentId: M:Avalonia.Controls.DataGrid.BeginSelectionUpdate
+  fullName: Avalonia.Controls.DataGrid.BeginSelectionUpdate()
+  nameWithType: DataGrid.BeginSelectionUpdate()
+- uid: Avalonia.Controls.DataGrid.BeginSelectionUpdate*
+  name: BeginSelectionUpdate
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_BeginSelectionUpdate_
+  commentId: Overload:Avalonia.Controls.DataGrid.BeginSelectionUpdate
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.BeginSelectionUpdate
+  nameWithType: DataGrid.BeginSelectionUpdate
 - uid: Avalonia.Controls.DataGrid.BeginningEdit
   name: BeginningEdit
   href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_BeginningEdit
@@ -4143,6 +4221,82 @@ references:
   commentId: F:Avalonia.Controls.DataGrid.CellEditEndingEvent
   fullName: Avalonia.Controls.DataGrid.CellEditEndingEvent
   nameWithType: DataGrid.CellEditEndingEvent
+- uid: Avalonia.Controls.DataGrid.CellMergeComparer
+  name: CellMergeComparer
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_CellMergeComparer
+  commentId: P:Avalonia.Controls.DataGrid.CellMergeComparer
+  fullName: Avalonia.Controls.DataGrid.CellMergeComparer
+  nameWithType: DataGrid.CellMergeComparer
+- uid: Avalonia.Controls.DataGrid.CellMergeComparer*
+  name: CellMergeComparer
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_CellMergeComparer_
+  commentId: Overload:Avalonia.Controls.DataGrid.CellMergeComparer
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.CellMergeComparer
+  nameWithType: DataGrid.CellMergeComparer
+- uid: Avalonia.Controls.DataGrid.CellMergeComparerProperty
+  name: CellMergeComparerProperty
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_CellMergeComparerProperty
+  commentId: F:Avalonia.Controls.DataGrid.CellMergeComparerProperty
+  fullName: Avalonia.Controls.DataGrid.CellMergeComparerProperty
+  nameWithType: DataGrid.CellMergeComparerProperty
+- uid: Avalonia.Controls.DataGrid.CellMergeDirection
+  name: CellMergeDirection
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_CellMergeDirection
+  commentId: P:Avalonia.Controls.DataGrid.CellMergeDirection
+  fullName: Avalonia.Controls.DataGrid.CellMergeDirection
+  nameWithType: DataGrid.CellMergeDirection
+- uid: Avalonia.Controls.DataGrid.CellMergeDirection*
+  name: CellMergeDirection
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_CellMergeDirection_
+  commentId: Overload:Avalonia.Controls.DataGrid.CellMergeDirection
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.CellMergeDirection
+  nameWithType: DataGrid.CellMergeDirection
+- uid: Avalonia.Controls.DataGrid.CellMergeDirectionProperty
+  name: CellMergeDirectionProperty
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_CellMergeDirectionProperty
+  commentId: F:Avalonia.Controls.DataGrid.CellMergeDirectionProperty
+  fullName: Avalonia.Controls.DataGrid.CellMergeDirectionProperty
+  nameWithType: DataGrid.CellMergeDirectionProperty
+- uid: Avalonia.Controls.DataGrid.CellMergeMode
+  name: CellMergeMode
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_CellMergeMode
+  commentId: P:Avalonia.Controls.DataGrid.CellMergeMode
+  fullName: Avalonia.Controls.DataGrid.CellMergeMode
+  nameWithType: DataGrid.CellMergeMode
+- uid: Avalonia.Controls.DataGrid.CellMergeMode*
+  name: CellMergeMode
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_CellMergeMode_
+  commentId: Overload:Avalonia.Controls.DataGrid.CellMergeMode
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.CellMergeMode
+  nameWithType: DataGrid.CellMergeMode
+- uid: Avalonia.Controls.DataGrid.CellMergeModeProperty
+  name: CellMergeModeProperty
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_CellMergeModeProperty
+  commentId: F:Avalonia.Controls.DataGrid.CellMergeModeProperty
+  fullName: Avalonia.Controls.DataGrid.CellMergeModeProperty
+  nameWithType: DataGrid.CellMergeModeProperty
+- uid: Avalonia.Controls.DataGrid.CellMergeProvider
+  name: CellMergeProvider
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_CellMergeProvider
+  commentId: P:Avalonia.Controls.DataGrid.CellMergeProvider
+  fullName: Avalonia.Controls.DataGrid.CellMergeProvider
+  nameWithType: DataGrid.CellMergeProvider
+- uid: Avalonia.Controls.DataGrid.CellMergeProvider*
+  name: CellMergeProvider
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_CellMergeProvider_
+  commentId: Overload:Avalonia.Controls.DataGrid.CellMergeProvider
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.CellMergeProvider
+  nameWithType: DataGrid.CellMergeProvider
+- uid: Avalonia.Controls.DataGrid.CellMergeProviderProperty
+  name: CellMergeProviderProperty
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_CellMergeProviderProperty
+  commentId: F:Avalonia.Controls.DataGrid.CellMergeProviderProperty
+  fullName: Avalonia.Controls.DataGrid.CellMergeProviderProperty
+  nameWithType: DataGrid.CellMergeProviderProperty
 - uid: Avalonia.Controls.DataGrid.CellPointerPressed
   name: CellPointerPressed
   href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_CellPointerPressed
@@ -4507,6 +4661,43 @@ references:
   commentId: F:Avalonia.Controls.DataGrid.ColumnHeaderContextMenuProperty
   fullName: Avalonia.Controls.DataGrid.ColumnHeaderContextMenuProperty
   nameWithType: DataGrid.ColumnHeaderContextMenuProperty
+- uid: Avalonia.Controls.DataGrid.ColumnHeaderDragCompleted
+  name: ColumnHeaderDragCompleted
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_ColumnHeaderDragCompleted
+  commentId: E:Avalonia.Controls.DataGrid.ColumnHeaderDragCompleted
+  fullName: Avalonia.Controls.DataGrid.ColumnHeaderDragCompleted
+  nameWithType: DataGrid.ColumnHeaderDragCompleted
+- uid: Avalonia.Controls.DataGrid.ColumnHeaderDragCompletedEvent
+  name: ColumnHeaderDragCompletedEvent
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_ColumnHeaderDragCompletedEvent
+  commentId: F:Avalonia.Controls.DataGrid.ColumnHeaderDragCompletedEvent
+  fullName: Avalonia.Controls.DataGrid.ColumnHeaderDragCompletedEvent
+  nameWithType: DataGrid.ColumnHeaderDragCompletedEvent
+- uid: Avalonia.Controls.DataGrid.ColumnHeaderDragMode
+  name: ColumnHeaderDragMode
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_ColumnHeaderDragMode
+  commentId: P:Avalonia.Controls.DataGrid.ColumnHeaderDragMode
+  fullName: Avalonia.Controls.DataGrid.ColumnHeaderDragMode
+  nameWithType: DataGrid.ColumnHeaderDragMode
+- uid: Avalonia.Controls.DataGrid.ColumnHeaderDragMode*
+  name: ColumnHeaderDragMode
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_ColumnHeaderDragMode_
+  commentId: Overload:Avalonia.Controls.DataGrid.ColumnHeaderDragMode
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.ColumnHeaderDragMode
+  nameWithType: DataGrid.ColumnHeaderDragMode
+- uid: Avalonia.Controls.DataGrid.ColumnHeaderDragStarted
+  name: ColumnHeaderDragStarted
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_ColumnHeaderDragStarted
+  commentId: E:Avalonia.Controls.DataGrid.ColumnHeaderDragStarted
+  fullName: Avalonia.Controls.DataGrid.ColumnHeaderDragStarted
+  nameWithType: DataGrid.ColumnHeaderDragStarted
+- uid: Avalonia.Controls.DataGrid.ColumnHeaderDragStartedEvent
+  name: ColumnHeaderDragStartedEvent
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_ColumnHeaderDragStartedEvent
+  commentId: F:Avalonia.Controls.DataGrid.ColumnHeaderDragStartedEvent
+  fullName: Avalonia.Controls.DataGrid.ColumnHeaderDragStartedEvent
+  nameWithType: DataGrid.ColumnHeaderDragStartedEvent
 - uid: Avalonia.Controls.DataGrid.ColumnHeaderFilterTheme
   name: ColumnHeaderFilterTheme
   href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_ColumnHeaderFilterTheme
@@ -5087,12 +5278,38 @@ references:
   isSpec: "True"
   fullName: Avalonia.Controls.DataGrid.CurrentItem
   nameWithType: DataGrid.CurrentItem
+- uid: Avalonia.Controls.DataGrid.CurrentSlot
+  name: CurrentSlot
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_CurrentSlot
+  commentId: P:Avalonia.Controls.DataGrid.CurrentSlot
+  fullName: Avalonia.Controls.DataGrid.CurrentSlot
+  nameWithType: DataGrid.CurrentSlot
+- uid: Avalonia.Controls.DataGrid.CurrentSlot*
+  name: CurrentSlot
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_CurrentSlot_
+  commentId: Overload:Avalonia.Controls.DataGrid.CurrentSlot
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.CurrentSlot
+  nameWithType: DataGrid.CurrentSlot
 - uid: Avalonia.Controls.DataGrid.DisplayIndexComparer
   name: DataGrid.DisplayIndexComparer
   href: api/Avalonia.Controls.DataGrid.DisplayIndexComparer.html
   commentId: T:Avalonia.Controls.DataGrid.DisplayIndexComparer
   fullName: Avalonia.Controls.DataGrid.DisplayIndexComparer
   nameWithType: DataGrid.DisplayIndexComparer
+- uid: Avalonia.Controls.DataGrid.DraggingColumn
+  name: DraggingColumn
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_DraggingColumn
+  commentId: P:Avalonia.Controls.DataGrid.DraggingColumn
+  fullName: Avalonia.Controls.DataGrid.DraggingColumn
+  nameWithType: DataGrid.DraggingColumn
+- uid: Avalonia.Controls.DataGrid.DraggingColumn*
+  name: DraggingColumn
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_DraggingColumn_
+  commentId: Overload:Avalonia.Controls.DataGrid.DraggingColumn
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.DraggingColumn
+  nameWithType: DataGrid.DraggingColumn
 - uid: Avalonia.Controls.DataGrid.DropLocationIndicatorTemplate
   name: DropLocationIndicatorTemplate
   href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_DropLocationIndicatorTemplate
@@ -5307,6 +5524,19 @@ references:
   commentId: F:Avalonia.Controls.DataGrid.FilteringModelProperty
   fullName: Avalonia.Controls.DataGrid.FilteringModelProperty
   nameWithType: DataGrid.FilteringModelProperty
+- uid: Avalonia.Controls.DataGrid.FirstDisplayedSlot
+  name: FirstDisplayedSlot
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_FirstDisplayedSlot
+  commentId: P:Avalonia.Controls.DataGrid.FirstDisplayedSlot
+  fullName: Avalonia.Controls.DataGrid.FirstDisplayedSlot
+  nameWithType: DataGrid.FirstDisplayedSlot
+- uid: Avalonia.Controls.DataGrid.FirstDisplayedSlot*
+  name: FirstDisplayedSlot
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_FirstDisplayedSlot_
+  commentId: Overload:Avalonia.Controls.DataGrid.FirstDisplayedSlot
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.FirstDisplayedSlot
+  nameWithType: DataGrid.FirstDisplayedSlot
 - uid: Avalonia.Controls.DataGrid.FormulaModel
   name: FormulaModel
   href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_FormulaModel
@@ -5364,6 +5594,19 @@ references:
   commentId: F:Avalonia.Controls.DataGrid.FrozenColumnCountRightProperty
   fullName: Avalonia.Controls.DataGrid.FrozenColumnCountRightProperty
   nameWithType: DataGrid.FrozenColumnCountRightProperty
+- uid: Avalonia.Controls.DataGrid.GetFirstVisibleSlot
+  name: GetFirstVisibleSlot()
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_GetFirstVisibleSlot
+  commentId: M:Avalonia.Controls.DataGrid.GetFirstVisibleSlot
+  fullName: Avalonia.Controls.DataGrid.GetFirstVisibleSlot()
+  nameWithType: DataGrid.GetFirstVisibleSlot()
+- uid: Avalonia.Controls.DataGrid.GetFirstVisibleSlot*
+  name: GetFirstVisibleSlot
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_GetFirstVisibleSlot_
+  commentId: Overload:Avalonia.Controls.DataGrid.GetFirstVisibleSlot
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.GetFirstVisibleSlot
+  nameWithType: DataGrid.GetFirstVisibleSlot
 - uid: Avalonia.Controls.DataGrid.GetGroupFromItem(System.Object,System.Int32)
   name: GetGroupFromItem(object, int)
   href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_GetGroupFromItem_System_Object_System_Int32_
@@ -5380,6 +5623,96 @@ references:
   isSpec: "True"
   fullName: Avalonia.Controls.DataGrid.GetGroupFromItem
   nameWithType: DataGrid.GetGroupFromItem
+- uid: Avalonia.Controls.DataGrid.GetItemForSlot(System.Int32)
+  name: GetItemForSlot(int)
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_GetItemForSlot_System_Int32_
+  commentId: M:Avalonia.Controls.DataGrid.GetItemForSlot(System.Int32)
+  name.vb: GetItemForSlot(Integer)
+  fullName: Avalonia.Controls.DataGrid.GetItemForSlot(int)
+  fullName.vb: Avalonia.Controls.DataGrid.GetItemForSlot(Integer)
+  nameWithType: DataGrid.GetItemForSlot(int)
+  nameWithType.vb: DataGrid.GetItemForSlot(Integer)
+- uid: Avalonia.Controls.DataGrid.GetItemForSlot*
+  name: GetItemForSlot
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_GetItemForSlot_
+  commentId: Overload:Avalonia.Controls.DataGrid.GetItemForSlot
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.GetItemForSlot
+  nameWithType: DataGrid.GetItemForSlot
+- uid: Avalonia.Controls.DataGrid.GetLastVisibleSlot
+  name: GetLastVisibleSlot()
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_GetLastVisibleSlot
+  commentId: M:Avalonia.Controls.DataGrid.GetLastVisibleSlot
+  fullName: Avalonia.Controls.DataGrid.GetLastVisibleSlot()
+  nameWithType: DataGrid.GetLastVisibleSlot()
+- uid: Avalonia.Controls.DataGrid.GetLastVisibleSlot*
+  name: GetLastVisibleSlot
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_GetLastVisibleSlot_
+  commentId: Overload:Avalonia.Controls.DataGrid.GetLastVisibleSlot
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.GetLastVisibleSlot
+  nameWithType: DataGrid.GetLastVisibleSlot
+- uid: Avalonia.Controls.DataGrid.GetMergedCellSpan(System.Int32,System.Int32)
+  name: GetMergedCellSpan(int, int)
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_GetMergedCellSpan_System_Int32_System_Int32_
+  commentId: M:Avalonia.Controls.DataGrid.GetMergedCellSpan(System.Int32,System.Int32)
+  name.vb: GetMergedCellSpan(Integer, Integer)
+  fullName: Avalonia.Controls.DataGrid.GetMergedCellSpan(int, int)
+  fullName.vb: Avalonia.Controls.DataGrid.GetMergedCellSpan(Integer, Integer)
+  nameWithType: DataGrid.GetMergedCellSpan(int, int)
+  nameWithType.vb: DataGrid.GetMergedCellSpan(Integer, Integer)
+- uid: Avalonia.Controls.DataGrid.GetMergedCellSpan*
+  name: GetMergedCellSpan
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_GetMergedCellSpan_
+  commentId: Overload:Avalonia.Controls.DataGrid.GetMergedCellSpan
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.GetMergedCellSpan
+  nameWithType: DataGrid.GetMergedCellSpan
+- uid: Avalonia.Controls.DataGrid.GetRowGroupSlotInfos
+  name: GetRowGroupSlotInfos()
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_GetRowGroupSlotInfos
+  commentId: M:Avalonia.Controls.DataGrid.GetRowGroupSlotInfos
+  fullName: Avalonia.Controls.DataGrid.GetRowGroupSlotInfos()
+  nameWithType: DataGrid.GetRowGroupSlotInfos()
+- uid: Avalonia.Controls.DataGrid.GetRowGroupSlotInfos*
+  name: GetRowGroupSlotInfos
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_GetRowGroupSlotInfos_
+  commentId: Overload:Avalonia.Controls.DataGrid.GetRowGroupSlotInfos
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.GetRowGroupSlotInfos
+  nameWithType: DataGrid.GetRowGroupSlotInfos
+- uid: Avalonia.Controls.DataGrid.GetRowIndexFromSlot(System.Int32)
+  name: GetRowIndexFromSlot(int)
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_GetRowIndexFromSlot_System_Int32_
+  commentId: M:Avalonia.Controls.DataGrid.GetRowIndexFromSlot(System.Int32)
+  name.vb: GetRowIndexFromSlot(Integer)
+  fullName: Avalonia.Controls.DataGrid.GetRowIndexFromSlot(int)
+  fullName.vb: Avalonia.Controls.DataGrid.GetRowIndexFromSlot(Integer)
+  nameWithType: DataGrid.GetRowIndexFromSlot(int)
+  nameWithType.vb: DataGrid.GetRowIndexFromSlot(Integer)
+- uid: Avalonia.Controls.DataGrid.GetRowIndexFromSlot*
+  name: GetRowIndexFromSlot
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_GetRowIndexFromSlot_
+  commentId: Overload:Avalonia.Controls.DataGrid.GetRowIndexFromSlot
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.GetRowIndexFromSlot
+  nameWithType: DataGrid.GetRowIndexFromSlot
+- uid: Avalonia.Controls.DataGrid.GetSlotFromRowIndex(System.Int32)
+  name: GetSlotFromRowIndex(int)
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_GetSlotFromRowIndex_System_Int32_
+  commentId: M:Avalonia.Controls.DataGrid.GetSlotFromRowIndex(System.Int32)
+  name.vb: GetSlotFromRowIndex(Integer)
+  fullName: Avalonia.Controls.DataGrid.GetSlotFromRowIndex(int)
+  fullName.vb: Avalonia.Controls.DataGrid.GetSlotFromRowIndex(Integer)
+  nameWithType: DataGrid.GetSlotFromRowIndex(int)
+  nameWithType.vb: DataGrid.GetSlotFromRowIndex(Integer)
+- uid: Avalonia.Controls.DataGrid.GetSlotFromRowIndex*
+  name: GetSlotFromRowIndex
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_GetSlotFromRowIndex_
+  commentId: Overload:Avalonia.Controls.DataGrid.GetSlotFromRowIndex
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.GetSlotFromRowIndex
+  nameWithType: DataGrid.GetSlotFromRowIndex
 - uid: Avalonia.Controls.DataGrid.GetSummaryValue(Avalonia.Controls.DataGridColumn,Avalonia.Controls.DataGridSummaryDescription,Avalonia.Controls.DataGridSummaryScope,Avalonia.Collections.DataGridCollectionViewGroup)
   name: GetSummaryValue(DataGridColumn, DataGridSummaryDescription, DataGridSummaryScope, DataGridCollectionViewGroup)
   href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_GetSummaryValue_Avalonia_Controls_DataGridColumn_Avalonia_Controls_DataGridSummaryDescription_Avalonia_Controls_DataGridSummaryScope_Avalonia_Collections_DataGridCollectionViewGroup_
@@ -5527,6 +5860,19 @@ references:
   commentId: F:Avalonia.Controls.DataGrid.HorizontalGridLinesBrushProperty
   fullName: Avalonia.Controls.DataGrid.HorizontalGridLinesBrushProperty
   nameWithType: DataGrid.HorizontalGridLinesBrushProperty
+- uid: Avalonia.Controls.DataGrid.HorizontalOffset
+  name: HorizontalOffset
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_HorizontalOffset
+  commentId: P:Avalonia.Controls.DataGrid.HorizontalOffset
+  fullName: Avalonia.Controls.DataGrid.HorizontalOffset
+  nameWithType: DataGrid.HorizontalOffset
+- uid: Avalonia.Controls.DataGrid.HorizontalOffset*
+  name: HorizontalOffset
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_HorizontalOffset_
+  commentId: Overload:Avalonia.Controls.DataGrid.HorizontalOffset
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.HorizontalOffset
+  nameWithType: DataGrid.HorizontalOffset
 - uid: Avalonia.Controls.DataGrid.HorizontalScroll
   name: HorizontalScroll
   href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_HorizontalScroll
@@ -5558,6 +5904,19 @@ references:
   commentId: F:Avalonia.Controls.DataGrid.HorizontalScrollEvent
   fullName: Avalonia.Controls.DataGrid.HorizontalScrollEvent
   nameWithType: DataGrid.HorizontalScrollEvent
+- uid: Avalonia.Controls.DataGrid.InvalidateCellMerges
+  name: InvalidateCellMerges()
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_InvalidateCellMerges
+  commentId: M:Avalonia.Controls.DataGrid.InvalidateCellMerges
+  fullName: Avalonia.Controls.DataGrid.InvalidateCellMerges()
+  nameWithType: DataGrid.InvalidateCellMerges()
+- uid: Avalonia.Controls.DataGrid.InvalidateCellMerges*
+  name: InvalidateCellMerges
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_InvalidateCellMerges_
+  commentId: Overload:Avalonia.Controls.DataGrid.InvalidateCellMerges
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.InvalidateCellMerges
+  nameWithType: DataGrid.InvalidateCellMerges
 - uid: Avalonia.Controls.DataGrid.InvalidateSummaries
   name: InvalidateSummaries()
   href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_InvalidateSummaries
@@ -5619,6 +5978,54 @@ references:
   commentId: F:Avalonia.Controls.DataGrid.IsReadOnlyProperty
   fullName: Avalonia.Controls.DataGrid.IsReadOnlyProperty
   nameWithType: DataGrid.IsReadOnlyProperty
+- uid: Avalonia.Controls.DataGrid.IsRowGroupFooterSlot(System.Int32)
+  name: IsRowGroupFooterSlot(int)
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_IsRowGroupFooterSlot_System_Int32_
+  commentId: M:Avalonia.Controls.DataGrid.IsRowGroupFooterSlot(System.Int32)
+  name.vb: IsRowGroupFooterSlot(Integer)
+  fullName: Avalonia.Controls.DataGrid.IsRowGroupFooterSlot(int)
+  fullName.vb: Avalonia.Controls.DataGrid.IsRowGroupFooterSlot(Integer)
+  nameWithType: DataGrid.IsRowGroupFooterSlot(int)
+  nameWithType.vb: DataGrid.IsRowGroupFooterSlot(Integer)
+- uid: Avalonia.Controls.DataGrid.IsRowGroupFooterSlot*
+  name: IsRowGroupFooterSlot
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_IsRowGroupFooterSlot_
+  commentId: Overload:Avalonia.Controls.DataGrid.IsRowGroupFooterSlot
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.IsRowGroupFooterSlot
+  nameWithType: DataGrid.IsRowGroupFooterSlot
+- uid: Avalonia.Controls.DataGrid.IsRowGroupHeaderSlot(System.Int32)
+  name: IsRowGroupHeaderSlot(int)
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_IsRowGroupHeaderSlot_System_Int32_
+  commentId: M:Avalonia.Controls.DataGrid.IsRowGroupHeaderSlot(System.Int32)
+  name.vb: IsRowGroupHeaderSlot(Integer)
+  fullName: Avalonia.Controls.DataGrid.IsRowGroupHeaderSlot(int)
+  fullName.vb: Avalonia.Controls.DataGrid.IsRowGroupHeaderSlot(Integer)
+  nameWithType: DataGrid.IsRowGroupHeaderSlot(int)
+  nameWithType.vb: DataGrid.IsRowGroupHeaderSlot(Integer)
+- uid: Avalonia.Controls.DataGrid.IsRowGroupHeaderSlot*
+  name: IsRowGroupHeaderSlot
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_IsRowGroupHeaderSlot_
+  commentId: Overload:Avalonia.Controls.DataGrid.IsRowGroupHeaderSlot
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.IsRowGroupHeaderSlot
+  nameWithType: DataGrid.IsRowGroupHeaderSlot
+- uid: Avalonia.Controls.DataGrid.IsRowGroupSlot(System.Int32)
+  name: IsRowGroupSlot(int)
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_IsRowGroupSlot_System_Int32_
+  commentId: M:Avalonia.Controls.DataGrid.IsRowGroupSlot(System.Int32)
+  name.vb: IsRowGroupSlot(Integer)
+  fullName: Avalonia.Controls.DataGrid.IsRowGroupSlot(int)
+  fullName.vb: Avalonia.Controls.DataGrid.IsRowGroupSlot(Integer)
+  nameWithType: DataGrid.IsRowGroupSlot(int)
+  nameWithType.vb: DataGrid.IsRowGroupSlot(Integer)
+- uid: Avalonia.Controls.DataGrid.IsRowGroupSlot*
+  name: IsRowGroupSlot
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_IsRowGroupSlot_
+  commentId: Overload:Avalonia.Controls.DataGrid.IsRowGroupSlot
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.IsRowGroupSlot
+  nameWithType: DataGrid.IsRowGroupSlot
 - uid: Avalonia.Controls.DataGrid.IsScrollInertiaEnabled
   name: IsScrollInertiaEnabled
   href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_IsScrollInertiaEnabled
@@ -5638,6 +6045,38 @@ references:
   commentId: F:Avalonia.Controls.DataGrid.IsScrollInertiaEnabledProperty
   fullName: Avalonia.Controls.DataGrid.IsScrollInertiaEnabledProperty
   nameWithType: DataGrid.IsScrollInertiaEnabledProperty
+- uid: Avalonia.Controls.DataGrid.IsSlotCollapsed(System.Int32)
+  name: IsSlotCollapsed(int)
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_IsSlotCollapsed_System_Int32_
+  commentId: M:Avalonia.Controls.DataGrid.IsSlotCollapsed(System.Int32)
+  name.vb: IsSlotCollapsed(Integer)
+  fullName: Avalonia.Controls.DataGrid.IsSlotCollapsed(int)
+  fullName.vb: Avalonia.Controls.DataGrid.IsSlotCollapsed(Integer)
+  nameWithType: DataGrid.IsSlotCollapsed(int)
+  nameWithType.vb: DataGrid.IsSlotCollapsed(Integer)
+- uid: Avalonia.Controls.DataGrid.IsSlotCollapsed*
+  name: IsSlotCollapsed
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_IsSlotCollapsed_
+  commentId: Overload:Avalonia.Controls.DataGrid.IsSlotCollapsed
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.IsSlotCollapsed
+  nameWithType: DataGrid.IsSlotCollapsed
+- uid: Avalonia.Controls.DataGrid.IsSlotDisplayed(System.Int32)
+  name: IsSlotDisplayed(int)
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_IsSlotDisplayed_System_Int32_
+  commentId: M:Avalonia.Controls.DataGrid.IsSlotDisplayed(System.Int32)
+  name.vb: IsSlotDisplayed(Integer)
+  fullName: Avalonia.Controls.DataGrid.IsSlotDisplayed(int)
+  fullName.vb: Avalonia.Controls.DataGrid.IsSlotDisplayed(Integer)
+  nameWithType: DataGrid.IsSlotDisplayed(int)
+  nameWithType.vb: DataGrid.IsSlotDisplayed(Integer)
+- uid: Avalonia.Controls.DataGrid.IsSlotDisplayed*
+  name: IsSlotDisplayed
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_IsSlotDisplayed_
+  commentId: Overload:Avalonia.Controls.DataGrid.IsSlotDisplayed
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.IsSlotDisplayed
+  nameWithType: DataGrid.IsSlotDisplayed
 - uid: Avalonia.Controls.DataGrid.IsValid
   name: IsValid
   href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_IsValid
@@ -5714,6 +6153,19 @@ references:
   commentId: F:Avalonia.Controls.DataGrid.KeyboardGestureOverridesProperty
   fullName: Avalonia.Controls.DataGrid.KeyboardGestureOverridesProperty
   nameWithType: DataGrid.KeyboardGestureOverridesProperty
+- uid: Avalonia.Controls.DataGrid.LastDisplayedSlot
+  name: LastDisplayedSlot
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_LastDisplayedSlot
+  commentId: P:Avalonia.Controls.DataGrid.LastDisplayedSlot
+  fullName: Avalonia.Controls.DataGrid.LastDisplayedSlot
+  nameWithType: DataGrid.LastDisplayedSlot
+- uid: Avalonia.Controls.DataGrid.LastDisplayedSlot*
+  name: LastDisplayedSlot
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_LastDisplayedSlot_
+  commentId: Overload:Avalonia.Controls.DataGrid.LastDisplayedSlot
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.LastDisplayedSlot
+  nameWithType: DataGrid.LastDisplayedSlot
 - uid: Avalonia.Controls.DataGrid.LoadingRow
   name: LoadingRow
   href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_LoadingRow
@@ -5905,6 +6357,32 @@ references:
   isSpec: "True"
   fullName: Avalonia.Controls.DataGrid.OnColumnDisplayIndexChanged
   nameWithType: DataGrid.OnColumnDisplayIndexChanged
+- uid: Avalonia.Controls.DataGrid.OnColumnHeaderDragCompleted(Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs)
+  name: OnColumnHeaderDragCompleted(DataGridColumnHeaderDragCompletedEventArgs)
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_OnColumnHeaderDragCompleted_Avalonia_Controls_DataGridColumnHeaderDragCompletedEventArgs_
+  commentId: M:Avalonia.Controls.DataGrid.OnColumnHeaderDragCompleted(Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs)
+  fullName: Avalonia.Controls.DataGrid.OnColumnHeaderDragCompleted(Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs)
+  nameWithType: DataGrid.OnColumnHeaderDragCompleted(DataGridColumnHeaderDragCompletedEventArgs)
+- uid: Avalonia.Controls.DataGrid.OnColumnHeaderDragCompleted*
+  name: OnColumnHeaderDragCompleted
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_OnColumnHeaderDragCompleted_
+  commentId: Overload:Avalonia.Controls.DataGrid.OnColumnHeaderDragCompleted
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.OnColumnHeaderDragCompleted
+  nameWithType: DataGrid.OnColumnHeaderDragCompleted
+- uid: Avalonia.Controls.DataGrid.OnColumnHeaderDragStarted(Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs)
+  name: OnColumnHeaderDragStarted(DataGridColumnHeaderDragStartedEventArgs)
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_OnColumnHeaderDragStarted_Avalonia_Controls_DataGridColumnHeaderDragStartedEventArgs_
+  commentId: M:Avalonia.Controls.DataGrid.OnColumnHeaderDragStarted(Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs)
+  fullName: Avalonia.Controls.DataGrid.OnColumnHeaderDragStarted(Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs)
+  nameWithType: DataGrid.OnColumnHeaderDragStarted(DataGridColumnHeaderDragStartedEventArgs)
+- uid: Avalonia.Controls.DataGrid.OnColumnHeaderDragStarted*
+  name: OnColumnHeaderDragStarted
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_OnColumnHeaderDragStarted_
+  commentId: Overload:Avalonia.Controls.DataGrid.OnColumnHeaderDragStarted
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.OnColumnHeaderDragStarted
+  nameWithType: DataGrid.OnColumnHeaderDragStarted
 - uid: Avalonia.Controls.DataGrid.OnColumnReordered(Avalonia.Controls.DataGridColumnEventArgs)
   name: OnColumnReordered(DataGridColumnEventArgs)
   href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_OnColumnReordered_Avalonia_Controls_DataGridColumnEventArgs_
@@ -6802,6 +7280,38 @@ references:
   commentId: F:Avalonia.Controls.DataGrid.RowEditEndingEvent
   fullName: Avalonia.Controls.DataGrid.RowEditEndingEvent
   nameWithType: DataGrid.RowEditEndingEvent
+- uid: Avalonia.Controls.DataGrid.RowGroupSpacerCellTheme
+  name: RowGroupSpacerCellTheme
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_RowGroupSpacerCellTheme
+  commentId: P:Avalonia.Controls.DataGrid.RowGroupSpacerCellTheme
+  fullName: Avalonia.Controls.DataGrid.RowGroupSpacerCellTheme
+  nameWithType: DataGrid.RowGroupSpacerCellTheme
+- uid: Avalonia.Controls.DataGrid.RowGroupSpacerCellTheme*
+  name: RowGroupSpacerCellTheme
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_RowGroupSpacerCellTheme_
+  commentId: Overload:Avalonia.Controls.DataGrid.RowGroupSpacerCellTheme
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.RowGroupSpacerCellTheme
+  nameWithType: DataGrid.RowGroupSpacerCellTheme
+- uid: Avalonia.Controls.DataGrid.RowGroupSpacerCellThemeProperty
+  name: RowGroupSpacerCellThemeProperty
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_RowGroupSpacerCellThemeProperty
+  commentId: F:Avalonia.Controls.DataGrid.RowGroupSpacerCellThemeProperty
+  fullName: Avalonia.Controls.DataGrid.RowGroupSpacerCellThemeProperty
+  nameWithType: DataGrid.RowGroupSpacerCellThemeProperty
+- uid: Avalonia.Controls.DataGrid.RowGroupSpacerWidth
+  name: RowGroupSpacerWidth
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_RowGroupSpacerWidth
+  commentId: P:Avalonia.Controls.DataGrid.RowGroupSpacerWidth
+  fullName: Avalonia.Controls.DataGrid.RowGroupSpacerWidth
+  nameWithType: DataGrid.RowGroupSpacerWidth
+- uid: Avalonia.Controls.DataGrid.RowGroupSpacerWidth*
+  name: RowGroupSpacerWidth
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_RowGroupSpacerWidth_
+  commentId: Overload:Avalonia.Controls.DataGrid.RowGroupSpacerWidth
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.RowGroupSpacerWidth
+  nameWithType: DataGrid.RowGroupSpacerWidth
 - uid: Avalonia.Controls.DataGrid.RowGroupSublevelIndent
   name: RowGroupSublevelIndent
   href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_RowGroupSublevelIndent
@@ -6929,6 +7439,22 @@ references:
   isSpec: "True"
   fullName: Avalonia.Controls.DataGrid.SaveLayout
   nameWithType: DataGrid.SaveLayout
+- uid: Avalonia.Controls.DataGrid.ScrollByVerticalOffset(System.Double)
+  name: ScrollByVerticalOffset(double)
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_ScrollByVerticalOffset_System_Double_
+  commentId: M:Avalonia.Controls.DataGrid.ScrollByVerticalOffset(System.Double)
+  name.vb: ScrollByVerticalOffset(Double)
+  fullName: Avalonia.Controls.DataGrid.ScrollByVerticalOffset(double)
+  fullName.vb: Avalonia.Controls.DataGrid.ScrollByVerticalOffset(Double)
+  nameWithType: DataGrid.ScrollByVerticalOffset(double)
+  nameWithType.vb: DataGrid.ScrollByVerticalOffset(Double)
+- uid: Avalonia.Controls.DataGrid.ScrollByVerticalOffset*
+  name: ScrollByVerticalOffset
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_ScrollByVerticalOffset_
+  commentId: Overload:Avalonia.Controls.DataGrid.ScrollByVerticalOffset
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.ScrollByVerticalOffset
+  nameWithType: DataGrid.ScrollByVerticalOffset
 - uid: Avalonia.Controls.DataGrid.ScrollIntoView(System.Object,Avalonia.Controls.DataGridColumn)
   name: ScrollIntoView(object, DataGridColumn)
   href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_ScrollIntoView_System_Object_Avalonia_Controls_DataGridColumn_
@@ -6945,6 +7471,38 @@ references:
   isSpec: "True"
   fullName: Avalonia.Controls.DataGrid.ScrollIntoView
   nameWithType: DataGrid.ScrollIntoView
+- uid: Avalonia.Controls.DataGrid.ScrollSlotIntoView(System.Int32)
+  name: ScrollSlotIntoView(int)
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_ScrollSlotIntoView_System_Int32_
+  commentId: M:Avalonia.Controls.DataGrid.ScrollSlotIntoView(System.Int32)
+  name.vb: ScrollSlotIntoView(Integer)
+  fullName: Avalonia.Controls.DataGrid.ScrollSlotIntoView(int)
+  fullName.vb: Avalonia.Controls.DataGrid.ScrollSlotIntoView(Integer)
+  nameWithType: DataGrid.ScrollSlotIntoView(int)
+  nameWithType.vb: DataGrid.ScrollSlotIntoView(Integer)
+- uid: Avalonia.Controls.DataGrid.ScrollSlotIntoView*
+  name: ScrollSlotIntoView
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_ScrollSlotIntoView_
+  commentId: Overload:Avalonia.Controls.DataGrid.ScrollSlotIntoView
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.ScrollSlotIntoView
+  nameWithType: DataGrid.ScrollSlotIntoView
+- uid: Avalonia.Controls.DataGrid.ScrollToSlot(System.Int32,System.Double,System.Boolean)
+  name: ScrollToSlot(int, double, bool)
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_ScrollToSlot_System_Int32_System_Double_System_Boolean_
+  commentId: M:Avalonia.Controls.DataGrid.ScrollToSlot(System.Int32,System.Double,System.Boolean)
+  name.vb: ScrollToSlot(Integer, Double, Boolean)
+  fullName: Avalonia.Controls.DataGrid.ScrollToSlot(int, double, bool)
+  fullName.vb: Avalonia.Controls.DataGrid.ScrollToSlot(Integer, Double, Boolean)
+  nameWithType: DataGrid.ScrollToSlot(int, double, bool)
+  nameWithType.vb: DataGrid.ScrollToSlot(Integer, Double, Boolean)
+- uid: Avalonia.Controls.DataGrid.ScrollToSlot*
+  name: ScrollToSlot
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_ScrollToSlot_
+  commentId: Overload:Avalonia.Controls.DataGrid.ScrollToSlot
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.ScrollToSlot
+  nameWithType: DataGrid.ScrollToSlot
 - uid: Avalonia.Controls.DataGrid.SearchAdapterFactory
   name: SearchAdapterFactory
   href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_SearchAdapterFactory
@@ -7227,6 +7785,47 @@ references:
   commentId: F:Avalonia.Controls.DataGrid.SelectionUnitProperty
   fullName: Avalonia.Controls.DataGrid.SelectionUnitProperty
   nameWithType: DataGrid.SelectionUnitProperty
+- uid: Avalonia.Controls.DataGrid.SetCurrentCell(System.Int32,Avalonia.Controls.DataGridColumn,System.Boolean,System.Boolean)
+  name: SetCurrentCell(int, DataGridColumn, bool, bool)
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_SetCurrentCell_System_Int32_Avalonia_Controls_DataGridColumn_System_Boolean_System_Boolean_
+  commentId: M:Avalonia.Controls.DataGrid.SetCurrentCell(System.Int32,Avalonia.Controls.DataGridColumn,System.Boolean,System.Boolean)
+  name.vb: SetCurrentCell(Integer, DataGridColumn, Boolean, Boolean)
+  fullName: Avalonia.Controls.DataGrid.SetCurrentCell(int, Avalonia.Controls.DataGridColumn, bool, bool)
+  fullName.vb: Avalonia.Controls.DataGrid.SetCurrentCell(Integer, Avalonia.Controls.DataGridColumn, Boolean, Boolean)
+  nameWithType: DataGrid.SetCurrentCell(int, DataGridColumn, bool, bool)
+  nameWithType.vb: DataGrid.SetCurrentCell(Integer, DataGridColumn, Boolean, Boolean)
+- uid: Avalonia.Controls.DataGrid.SetCurrentCell(System.Int32,System.Int32,System.Boolean,System.Boolean)
+  name: SetCurrentCell(int, int, bool, bool)
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_SetCurrentCell_System_Int32_System_Int32_System_Boolean_System_Boolean_
+  commentId: M:Avalonia.Controls.DataGrid.SetCurrentCell(System.Int32,System.Int32,System.Boolean,System.Boolean)
+  name.vb: SetCurrentCell(Integer, Integer, Boolean, Boolean)
+  fullName: Avalonia.Controls.DataGrid.SetCurrentCell(int, int, bool, bool)
+  fullName.vb: Avalonia.Controls.DataGrid.SetCurrentCell(Integer, Integer, Boolean, Boolean)
+  nameWithType: DataGrid.SetCurrentCell(int, int, bool, bool)
+  nameWithType.vb: DataGrid.SetCurrentCell(Integer, Integer, Boolean, Boolean)
+- uid: Avalonia.Controls.DataGrid.SetCurrentCell*
+  name: SetCurrentCell
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_SetCurrentCell_
+  commentId: Overload:Avalonia.Controls.DataGrid.SetCurrentCell
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.SetCurrentCell
+  nameWithType: DataGrid.SetCurrentCell
+- uid: Avalonia.Controls.DataGrid.SetCurrentSlot(System.Int32,System.Int32,System.Boolean,System.Boolean)
+  name: SetCurrentSlot(int, int, bool, bool)
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_SetCurrentSlot_System_Int32_System_Int32_System_Boolean_System_Boolean_
+  commentId: M:Avalonia.Controls.DataGrid.SetCurrentSlot(System.Int32,System.Int32,System.Boolean,System.Boolean)
+  name.vb: SetCurrentSlot(Integer, Integer, Boolean, Boolean)
+  fullName: Avalonia.Controls.DataGrid.SetCurrentSlot(int, int, bool, bool)
+  fullName.vb: Avalonia.Controls.DataGrid.SetCurrentSlot(Integer, Integer, Boolean, Boolean)
+  nameWithType: DataGrid.SetCurrentSlot(int, int, bool, bool)
+  nameWithType.vb: DataGrid.SetCurrentSlot(Integer, Integer, Boolean, Boolean)
+- uid: Avalonia.Controls.DataGrid.SetCurrentSlot*
+  name: SetCurrentSlot
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_SetCurrentSlot_
+  commentId: Overload:Avalonia.Controls.DataGrid.SetCurrentSlot
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.SetCurrentSlot
+  nameWithType: DataGrid.SetCurrentSlot
 - uid: Avalonia.Controls.DataGrid.ShowGroupSummary
   name: ShowGroupSummary
   href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_ShowGroupSummary
@@ -7284,6 +7883,19 @@ references:
   commentId: F:Avalonia.Controls.DataGrid.ShowTotalSummaryProperty
   fullName: Avalonia.Controls.DataGrid.ShowTotalSummaryProperty
   nameWithType: DataGrid.ShowTotalSummaryProperty
+- uid: Avalonia.Controls.DataGrid.SlotCount
+  name: SlotCount
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_SlotCount
+  commentId: P:Avalonia.Controls.DataGrid.SlotCount
+  fullName: Avalonia.Controls.DataGrid.SlotCount
+  nameWithType: DataGrid.SlotCount
+- uid: Avalonia.Controls.DataGrid.SlotCount*
+  name: SlotCount
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_SlotCount_
+  commentId: Overload:Avalonia.Controls.DataGrid.SlotCount
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.SlotCount
+  nameWithType: DataGrid.SlotCount
 - uid: Avalonia.Controls.DataGrid.SlotFromSelectionIndex(System.Int32)
   name: SlotFromSelectionIndex(int)
   href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_SlotFromSelectionIndex_System_Int32_
@@ -7560,6 +8172,102 @@ references:
   commentId: F:Avalonia.Controls.DataGrid.TrimRecycledContainersProperty
   fullName: Avalonia.Controls.DataGrid.TrimRecycledContainersProperty
   nameWithType: DataGrid.TrimRecycledContainersProperty
+- uid: Avalonia.Controls.DataGrid.TryGetEnclosingGroupInfo(System.Int32,Avalonia.Controls.DataGridRowGroupSlotInfo@)
+  name: TryGetEnclosingGroupInfo(int, out DataGridRowGroupSlotInfo)
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_TryGetEnclosingGroupInfo_System_Int32_Avalonia_Controls_DataGridRowGroupSlotInfo__
+  commentId: M:Avalonia.Controls.DataGrid.TryGetEnclosingGroupInfo(System.Int32,Avalonia.Controls.DataGridRowGroupSlotInfo@)
+  name.vb: TryGetEnclosingGroupInfo(Integer, DataGridRowGroupSlotInfo)
+  fullName: Avalonia.Controls.DataGrid.TryGetEnclosingGroupInfo(int, out Avalonia.Controls.DataGridRowGroupSlotInfo)
+  fullName.vb: Avalonia.Controls.DataGrid.TryGetEnclosingGroupInfo(Integer, Avalonia.Controls.DataGridRowGroupSlotInfo)
+  nameWithType: DataGrid.TryGetEnclosingGroupInfo(int, out DataGridRowGroupSlotInfo)
+  nameWithType.vb: DataGrid.TryGetEnclosingGroupInfo(Integer, DataGridRowGroupSlotInfo)
+- uid: Avalonia.Controls.DataGrid.TryGetEnclosingGroupInfo*
+  name: TryGetEnclosingGroupInfo
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_TryGetEnclosingGroupInfo_
+  commentId: Overload:Avalonia.Controls.DataGrid.TryGetEnclosingGroupInfo
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.TryGetEnclosingGroupInfo
+  nameWithType: DataGrid.TryGetEnclosingGroupInfo
+- uid: Avalonia.Controls.DataGrid.TryGetGroupInfoForSlot(System.Int32,Avalonia.Controls.DataGridRowGroupSlotInfo@)
+  name: TryGetGroupInfoForSlot(int, out DataGridRowGroupSlotInfo)
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_TryGetGroupInfoForSlot_System_Int32_Avalonia_Controls_DataGridRowGroupSlotInfo__
+  commentId: M:Avalonia.Controls.DataGrid.TryGetGroupInfoForSlot(System.Int32,Avalonia.Controls.DataGridRowGroupSlotInfo@)
+  name.vb: TryGetGroupInfoForSlot(Integer, DataGridRowGroupSlotInfo)
+  fullName: Avalonia.Controls.DataGrid.TryGetGroupInfoForSlot(int, out Avalonia.Controls.DataGridRowGroupSlotInfo)
+  fullName.vb: Avalonia.Controls.DataGrid.TryGetGroupInfoForSlot(Integer, Avalonia.Controls.DataGridRowGroupSlotInfo)
+  nameWithType: DataGrid.TryGetGroupInfoForSlot(int, out DataGridRowGroupSlotInfo)
+  nameWithType.vb: DataGrid.TryGetGroupInfoForSlot(Integer, DataGridRowGroupSlotInfo)
+- uid: Avalonia.Controls.DataGrid.TryGetGroupInfoForSlot*
+  name: TryGetGroupInfoForSlot
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_TryGetGroupInfoForSlot_
+  commentId: Overload:Avalonia.Controls.DataGrid.TryGetGroupInfoForSlot
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.TryGetGroupInfoForSlot
+  nameWithType: DataGrid.TryGetGroupInfoForSlot
+- uid: Avalonia.Controls.DataGrid.TryGetMergedCellSpan(System.Int32,System.Int32,Avalonia.Controls.DataGridCellSpan@)
+  name: TryGetMergedCellSpan(int, int, out DataGridCellSpan)
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_TryGetMergedCellSpan_System_Int32_System_Int32_Avalonia_Controls_DataGridCellSpan__
+  commentId: M:Avalonia.Controls.DataGrid.TryGetMergedCellSpan(System.Int32,System.Int32,Avalonia.Controls.DataGridCellSpan@)
+  name.vb: TryGetMergedCellSpan(Integer, Integer, DataGridCellSpan)
+  fullName: Avalonia.Controls.DataGrid.TryGetMergedCellSpan(int, int, out Avalonia.Controls.DataGridCellSpan)
+  fullName.vb: Avalonia.Controls.DataGrid.TryGetMergedCellSpan(Integer, Integer, Avalonia.Controls.DataGridCellSpan)
+  nameWithType: DataGrid.TryGetMergedCellSpan(int, int, out DataGridCellSpan)
+  nameWithType.vb: DataGrid.TryGetMergedCellSpan(Integer, Integer, DataGridCellSpan)
+- uid: Avalonia.Controls.DataGrid.TryGetMergedCellSpan*
+  name: TryGetMergedCellSpan
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_TryGetMergedCellSpan_
+  commentId: Overload:Avalonia.Controls.DataGrid.TryGetMergedCellSpan
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.TryGetMergedCellSpan
+  nameWithType: DataGrid.TryGetMergedCellSpan
+- uid: Avalonia.Controls.DataGrid.TryGetNextVisibleSlot(System.Int32,System.Int32@)
+  name: TryGetNextVisibleSlot(int, out int)
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_TryGetNextVisibleSlot_System_Int32_System_Int32__
+  commentId: M:Avalonia.Controls.DataGrid.TryGetNextVisibleSlot(System.Int32,System.Int32@)
+  name.vb: TryGetNextVisibleSlot(Integer, Integer)
+  fullName: Avalonia.Controls.DataGrid.TryGetNextVisibleSlot(int, out int)
+  fullName.vb: Avalonia.Controls.DataGrid.TryGetNextVisibleSlot(Integer, Integer)
+  nameWithType: DataGrid.TryGetNextVisibleSlot(int, out int)
+  nameWithType.vb: DataGrid.TryGetNextVisibleSlot(Integer, Integer)
+- uid: Avalonia.Controls.DataGrid.TryGetNextVisibleSlot*
+  name: TryGetNextVisibleSlot
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_TryGetNextVisibleSlot_
+  commentId: Overload:Avalonia.Controls.DataGrid.TryGetNextVisibleSlot
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.TryGetNextVisibleSlot
+  nameWithType: DataGrid.TryGetNextVisibleSlot
+- uid: Avalonia.Controls.DataGrid.TryGetPreviousVisibleSlot(System.Int32,System.Int32@)
+  name: TryGetPreviousVisibleSlot(int, out int)
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_TryGetPreviousVisibleSlot_System_Int32_System_Int32__
+  commentId: M:Avalonia.Controls.DataGrid.TryGetPreviousVisibleSlot(System.Int32,System.Int32@)
+  name.vb: TryGetPreviousVisibleSlot(Integer, Integer)
+  fullName: Avalonia.Controls.DataGrid.TryGetPreviousVisibleSlot(int, out int)
+  fullName.vb: Avalonia.Controls.DataGrid.TryGetPreviousVisibleSlot(Integer, Integer)
+  nameWithType: DataGrid.TryGetPreviousVisibleSlot(int, out int)
+  nameWithType.vb: DataGrid.TryGetPreviousVisibleSlot(Integer, Integer)
+- uid: Avalonia.Controls.DataGrid.TryGetPreviousVisibleSlot*
+  name: TryGetPreviousVisibleSlot
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_TryGetPreviousVisibleSlot_
+  commentId: Overload:Avalonia.Controls.DataGrid.TryGetPreviousVisibleSlot
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.TryGetPreviousVisibleSlot
+  nameWithType: DataGrid.TryGetPreviousVisibleSlot
+- uid: Avalonia.Controls.DataGrid.TryGetRealizedElementForSlot(System.Int32,Avalonia.Controls.Control@)
+  name: TryGetRealizedElementForSlot(int, out Control)
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_TryGetRealizedElementForSlot_System_Int32_Avalonia_Controls_Control__
+  commentId: M:Avalonia.Controls.DataGrid.TryGetRealizedElementForSlot(System.Int32,Avalonia.Controls.Control@)
+  name.vb: TryGetRealizedElementForSlot(Integer, Control)
+  fullName: Avalonia.Controls.DataGrid.TryGetRealizedElementForSlot(int, out Avalonia.Controls.Control)
+  fullName.vb: Avalonia.Controls.DataGrid.TryGetRealizedElementForSlot(Integer, Avalonia.Controls.Control)
+  nameWithType: DataGrid.TryGetRealizedElementForSlot(int, out Control)
+  nameWithType.vb: DataGrid.TryGetRealizedElementForSlot(Integer, Control)
+- uid: Avalonia.Controls.DataGrid.TryGetRealizedElementForSlot*
+  name: TryGetRealizedElementForSlot
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_TryGetRealizedElementForSlot_
+  commentId: Overload:Avalonia.Controls.DataGrid.TryGetRealizedElementForSlot
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.TryGetRealizedElementForSlot
+  nameWithType: DataGrid.TryGetRealizedElementForSlot
 - uid: Avalonia.Controls.DataGrid.TryRestoreScrollState(Avalonia.Controls.DataGridScrollState,Avalonia.Controls.DataGridStateOptions)
   name: TryRestoreScrollState(DataGridScrollState, DataGridStateOptions)
   href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_TryRestoreScrollState_Avalonia_Controls_DataGridScrollState_Avalonia_Controls_DataGridStateOptions_
@@ -7573,6 +8281,22 @@ references:
   isSpec: "True"
   fullName: Avalonia.Controls.DataGrid.TryRestoreScrollState
   nameWithType: DataGrid.TryRestoreScrollState
+- uid: Avalonia.Controls.DataGrid.TryScrollSlotIntoView(System.Int32,System.Boolean)
+  name: TryScrollSlotIntoView(int, bool)
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_TryScrollSlotIntoView_System_Int32_System_Boolean_
+  commentId: M:Avalonia.Controls.DataGrid.TryScrollSlotIntoView(System.Int32,System.Boolean)
+  name.vb: TryScrollSlotIntoView(Integer, Boolean)
+  fullName: Avalonia.Controls.DataGrid.TryScrollSlotIntoView(int, bool)
+  fullName.vb: Avalonia.Controls.DataGrid.TryScrollSlotIntoView(Integer, Boolean)
+  nameWithType: DataGrid.TryScrollSlotIntoView(int, bool)
+  nameWithType.vb: DataGrid.TryScrollSlotIntoView(Integer, Boolean)
+- uid: Avalonia.Controls.DataGrid.TryScrollSlotIntoView*
+  name: TryScrollSlotIntoView
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_TryScrollSlotIntoView_
+  commentId: Overload:Avalonia.Controls.DataGrid.TryScrollSlotIntoView
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.TryScrollSlotIntoView
+  nameWithType: DataGrid.TryScrollSlotIntoView
 - uid: Avalonia.Controls.DataGrid.TrySetCurrentCell(Avalonia.Controls.DataGridCellInfo,System.Boolean)
   name: TrySetCurrentCell(DataGridCellInfo, bool)
   href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_TrySetCurrentCell_Avalonia_Controls_DataGridCellInfo_System_Boolean_
@@ -7711,6 +8435,19 @@ references:
   commentId: F:Avalonia.Controls.DataGrid.VerticalGridLinesBrushProperty
   fullName: Avalonia.Controls.DataGrid.VerticalGridLinesBrushProperty
   nameWithType: DataGrid.VerticalGridLinesBrushProperty
+- uid: Avalonia.Controls.DataGrid.VerticalOffset
+  name: VerticalOffset
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_VerticalOffset
+  commentId: P:Avalonia.Controls.DataGrid.VerticalOffset
+  fullName: Avalonia.Controls.DataGrid.VerticalOffset
+  nameWithType: DataGrid.VerticalOffset
+- uid: Avalonia.Controls.DataGrid.VerticalOffset*
+  name: VerticalOffset
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_VerticalOffset_
+  commentId: Overload:Avalonia.Controls.DataGrid.VerticalOffset
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.VerticalOffset
+  nameWithType: DataGrid.VerticalOffset
 - uid: Avalonia.Controls.DataGrid.VerticalScroll
   name: VerticalScroll
   href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_VerticalScroll
@@ -7742,6 +8479,19 @@ references:
   commentId: F:Avalonia.Controls.DataGrid.VerticalScrollEvent
   fullName: Avalonia.Controls.DataGrid.VerticalScrollEvent
   nameWithType: DataGrid.VerticalScrollEvent
+- uid: Avalonia.Controls.DataGrid.VisibleSlotCount
+  name: VisibleSlotCount
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_VisibleSlotCount
+  commentId: P:Avalonia.Controls.DataGrid.VisibleSlotCount
+  fullName: Avalonia.Controls.DataGrid.VisibleSlotCount
+  nameWithType: DataGrid.VisibleSlotCount
+- uid: Avalonia.Controls.DataGrid.VisibleSlotCount*
+  name: VisibleSlotCount
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_VisibleSlotCount_
+  commentId: Overload:Avalonia.Controls.DataGrid.VisibleSlotCount
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.VisibleSlotCount
+  nameWithType: DataGrid.VisibleSlotCount
 - uid: Avalonia.Controls.DataGrid.VisualLayoutMode
   name: VisualLayoutMode
   href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_VisualLayoutMode
@@ -9645,6 +10395,45 @@ references:
   isSpec: "True"
   fullName: Avalonia.Controls.DataGridCell.ArrangeOverride
   nameWithType: DataGridCell.ArrangeOverride
+- uid: Avalonia.Controls.DataGridCell.ColumnSpan
+  name: ColumnSpan
+  href: api/Avalonia.Controls.DataGridCell.html#Avalonia_Controls_DataGridCell_ColumnSpan
+  commentId: P:Avalonia.Controls.DataGridCell.ColumnSpan
+  fullName: Avalonia.Controls.DataGridCell.ColumnSpan
+  nameWithType: DataGridCell.ColumnSpan
+- uid: Avalonia.Controls.DataGridCell.ColumnSpan*
+  name: ColumnSpan
+  href: api/Avalonia.Controls.DataGridCell.html#Avalonia_Controls_DataGridCell_ColumnSpan_
+  commentId: Overload:Avalonia.Controls.DataGridCell.ColumnSpan
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridCell.ColumnSpan
+  nameWithType: DataGridCell.ColumnSpan
+- uid: Avalonia.Controls.DataGridCell.IsMergedCell
+  name: IsMergedCell
+  href: api/Avalonia.Controls.DataGridCell.html#Avalonia_Controls_DataGridCell_IsMergedCell
+  commentId: P:Avalonia.Controls.DataGridCell.IsMergedCell
+  fullName: Avalonia.Controls.DataGridCell.IsMergedCell
+  nameWithType: DataGridCell.IsMergedCell
+- uid: Avalonia.Controls.DataGridCell.IsMergedCell*
+  name: IsMergedCell
+  href: api/Avalonia.Controls.DataGridCell.html#Avalonia_Controls_DataGridCell_IsMergedCell_
+  commentId: Overload:Avalonia.Controls.DataGridCell.IsMergedCell
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridCell.IsMergedCell
+  nameWithType: DataGridCell.IsMergedCell
+- uid: Avalonia.Controls.DataGridCell.IsMergedCoveredCell
+  name: IsMergedCoveredCell
+  href: api/Avalonia.Controls.DataGridCell.html#Avalonia_Controls_DataGridCell_IsMergedCoveredCell
+  commentId: P:Avalonia.Controls.DataGridCell.IsMergedCoveredCell
+  fullName: Avalonia.Controls.DataGridCell.IsMergedCoveredCell
+  nameWithType: DataGridCell.IsMergedCoveredCell
+- uid: Avalonia.Controls.DataGridCell.IsMergedCoveredCell*
+  name: IsMergedCoveredCell
+  href: api/Avalonia.Controls.DataGridCell.html#Avalonia_Controls_DataGridCell_IsMergedCoveredCell_
+  commentId: Overload:Avalonia.Controls.DataGridCell.IsMergedCoveredCell
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridCell.IsMergedCoveredCell
+  nameWithType: DataGridCell.IsMergedCoveredCell
 - uid: Avalonia.Controls.DataGridCell.IsValid
   name: IsValid
   href: api/Avalonia.Controls.DataGridCell.html#Avalonia_Controls_DataGridCell_IsValid
@@ -9677,6 +10466,32 @@ references:
   isSpec: "True"
   fullName: Avalonia.Controls.DataGridCell.MeasureOverride
   nameWithType: DataGridCell.MeasureOverride
+- uid: Avalonia.Controls.DataGridCell.MergedAnchorColumnIndex
+  name: MergedAnchorColumnIndex
+  href: api/Avalonia.Controls.DataGridCell.html#Avalonia_Controls_DataGridCell_MergedAnchorColumnIndex
+  commentId: P:Avalonia.Controls.DataGridCell.MergedAnchorColumnIndex
+  fullName: Avalonia.Controls.DataGridCell.MergedAnchorColumnIndex
+  nameWithType: DataGridCell.MergedAnchorColumnIndex
+- uid: Avalonia.Controls.DataGridCell.MergedAnchorColumnIndex*
+  name: MergedAnchorColumnIndex
+  href: api/Avalonia.Controls.DataGridCell.html#Avalonia_Controls_DataGridCell_MergedAnchorColumnIndex_
+  commentId: Overload:Avalonia.Controls.DataGridCell.MergedAnchorColumnIndex
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridCell.MergedAnchorColumnIndex
+  nameWithType: DataGridCell.MergedAnchorColumnIndex
+- uid: Avalonia.Controls.DataGridCell.MergedAnchorRowIndex
+  name: MergedAnchorRowIndex
+  href: api/Avalonia.Controls.DataGridCell.html#Avalonia_Controls_DataGridCell_MergedAnchorRowIndex
+  commentId: P:Avalonia.Controls.DataGridCell.MergedAnchorRowIndex
+  fullName: Avalonia.Controls.DataGridCell.MergedAnchorRowIndex
+  nameWithType: DataGridCell.MergedAnchorRowIndex
+- uid: Avalonia.Controls.DataGridCell.MergedAnchorRowIndex*
+  name: MergedAnchorRowIndex
+  href: api/Avalonia.Controls.DataGridCell.html#Avalonia_Controls_DataGridCell_MergedAnchorRowIndex_
+  commentId: Overload:Avalonia.Controls.DataGridCell.MergedAnchorRowIndex
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridCell.MergedAnchorRowIndex
+  nameWithType: DataGridCell.MergedAnchorRowIndex
 - uid: Avalonia.Controls.DataGridCell.OnApplyTemplate(Avalonia.Controls.Primitives.TemplateAppliedEventArgs)
   name: OnApplyTemplate(TemplateAppliedEventArgs)
   href: api/Avalonia.Controls.DataGridCell.html#Avalonia_Controls_DataGridCell_OnApplyTemplate_Avalonia_Controls_Primitives_TemplateAppliedEventArgs_
@@ -9819,6 +10634,19 @@ references:
   isSpec: "True"
   fullName: Avalonia.Controls.DataGridCell.Render
   nameWithType: DataGridCell.Render
+- uid: Avalonia.Controls.DataGridCell.RowSpan
+  name: RowSpan
+  href: api/Avalonia.Controls.DataGridCell.html#Avalonia_Controls_DataGridCell_RowSpan
+  commentId: P:Avalonia.Controls.DataGridCell.RowSpan
+  fullName: Avalonia.Controls.DataGridCell.RowSpan
+  nameWithType: DataGridCell.RowSpan
+- uid: Avalonia.Controls.DataGridCell.RowSpan*
+  name: RowSpan
+  href: api/Avalonia.Controls.DataGridCell.html#Avalonia_Controls_DataGridCell_RowSpan_
+  commentId: Overload:Avalonia.Controls.DataGridCell.RowSpan
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridCell.RowSpan
+  nameWithType: DataGridCell.RowSpan
 - uid: Avalonia.Controls.DataGridCell.UseDirectChrome
   name: UseDirectChrome
   href: api/Avalonia.Controls.DataGridCell.html#Avalonia_Controls_DataGridCell_UseDirectChrome
@@ -10951,6 +11779,165 @@ references:
   isSpec: "True"
   fullName: Avalonia.Controls.DataGridCellLifecycleEventArgs.RowDataContext
   nameWithType: DataGridCellLifecycleEventArgs.RowDataContext
+- uid: Avalonia.Controls.DataGridCellMergeDirection
+  name: DataGridCellMergeDirection
+  href: api/Avalonia.Controls.DataGridCellMergeDirection.html
+  commentId: T:Avalonia.Controls.DataGridCellMergeDirection
+  fullName: Avalonia.Controls.DataGridCellMergeDirection
+  nameWithType: DataGridCellMergeDirection
+- uid: Avalonia.Controls.DataGridCellMergeDirection.Both
+  name: Both
+  href: api/Avalonia.Controls.DataGridCellMergeDirection.html#Avalonia_Controls_DataGridCellMergeDirection_Both
+  commentId: F:Avalonia.Controls.DataGridCellMergeDirection.Both
+  fullName: Avalonia.Controls.DataGridCellMergeDirection.Both
+  nameWithType: DataGridCellMergeDirection.Both
+- uid: Avalonia.Controls.DataGridCellMergeDirection.Horizontal
+  name: Horizontal
+  href: api/Avalonia.Controls.DataGridCellMergeDirection.html#Avalonia_Controls_DataGridCellMergeDirection_Horizontal
+  commentId: F:Avalonia.Controls.DataGridCellMergeDirection.Horizontal
+  fullName: Avalonia.Controls.DataGridCellMergeDirection.Horizontal
+  nameWithType: DataGridCellMergeDirection.Horizontal
+- uid: Avalonia.Controls.DataGridCellMergeDirection.None
+  name: None
+  href: api/Avalonia.Controls.DataGridCellMergeDirection.html#Avalonia_Controls_DataGridCellMergeDirection_None
+  commentId: F:Avalonia.Controls.DataGridCellMergeDirection.None
+  fullName: Avalonia.Controls.DataGridCellMergeDirection.None
+  nameWithType: DataGridCellMergeDirection.None
+- uid: Avalonia.Controls.DataGridCellMergeDirection.Vertical
+  name: Vertical
+  href: api/Avalonia.Controls.DataGridCellMergeDirection.html#Avalonia_Controls_DataGridCellMergeDirection_Vertical
+  commentId: F:Avalonia.Controls.DataGridCellMergeDirection.Vertical
+  fullName: Avalonia.Controls.DataGridCellMergeDirection.Vertical
+  nameWithType: DataGridCellMergeDirection.Vertical
+- uid: Avalonia.Controls.DataGridCellMergeMode
+  name: DataGridCellMergeMode
+  href: api/Avalonia.Controls.DataGridCellMergeMode.html
+  commentId: T:Avalonia.Controls.DataGridCellMergeMode
+  fullName: Avalonia.Controls.DataGridCellMergeMode
+  nameWithType: DataGridCellMergeMode
+- uid: Avalonia.Controls.DataGridCellMergeMode.AdjacentEqualValues
+  name: AdjacentEqualValues
+  href: api/Avalonia.Controls.DataGridCellMergeMode.html#Avalonia_Controls_DataGridCellMergeMode_AdjacentEqualValues
+  commentId: F:Avalonia.Controls.DataGridCellMergeMode.AdjacentEqualValues
+  fullName: Avalonia.Controls.DataGridCellMergeMode.AdjacentEqualValues
+  nameWithType: DataGridCellMergeMode.AdjacentEqualValues
+- uid: Avalonia.Controls.DataGridCellMergeMode.Explicit
+  name: Explicit
+  href: api/Avalonia.Controls.DataGridCellMergeMode.html#Avalonia_Controls_DataGridCellMergeMode_Explicit
+  commentId: F:Avalonia.Controls.DataGridCellMergeMode.Explicit
+  fullName: Avalonia.Controls.DataGridCellMergeMode.Explicit
+  nameWithType: DataGridCellMergeMode.Explicit
+- uid: Avalonia.Controls.DataGridCellMergeMode.None
+  name: None
+  href: api/Avalonia.Controls.DataGridCellMergeMode.html#Avalonia_Controls_DataGridCellMergeMode_None
+  commentId: F:Avalonia.Controls.DataGridCellMergeMode.None
+  fullName: Avalonia.Controls.DataGridCellMergeMode.None
+  nameWithType: DataGridCellMergeMode.None
+- uid: Avalonia.Controls.DataGridCellMergeModel
+  name: DataGridCellMergeModel
+  href: api/Avalonia.Controls.DataGridCellMergeModel.html
+  commentId: T:Avalonia.Controls.DataGridCellMergeModel
+  fullName: Avalonia.Controls.DataGridCellMergeModel
+  nameWithType: DataGridCellMergeModel
+- uid: Avalonia.Controls.DataGridCellMergeModel.AddSpan(Avalonia.Controls.DataGridCellSpan)
+  name: AddSpan(DataGridCellSpan)
+  href: api/Avalonia.Controls.DataGridCellMergeModel.html#Avalonia_Controls_DataGridCellMergeModel_AddSpan_Avalonia_Controls_DataGridCellSpan_
+  commentId: M:Avalonia.Controls.DataGridCellMergeModel.AddSpan(Avalonia.Controls.DataGridCellSpan)
+  fullName: Avalonia.Controls.DataGridCellMergeModel.AddSpan(Avalonia.Controls.DataGridCellSpan)
+  nameWithType: DataGridCellMergeModel.AddSpan(DataGridCellSpan)
+- uid: Avalonia.Controls.DataGridCellMergeModel.AddSpan(System.Int32,System.Int32,System.Int32,System.Int32)
+  name: AddSpan(int, int, int, int)
+  href: api/Avalonia.Controls.DataGridCellMergeModel.html#Avalonia_Controls_DataGridCellMergeModel_AddSpan_System_Int32_System_Int32_System_Int32_System_Int32_
+  commentId: M:Avalonia.Controls.DataGridCellMergeModel.AddSpan(System.Int32,System.Int32,System.Int32,System.Int32)
+  name.vb: AddSpan(Integer, Integer, Integer, Integer)
+  fullName: Avalonia.Controls.DataGridCellMergeModel.AddSpan(int, int, int, int)
+  fullName.vb: Avalonia.Controls.DataGridCellMergeModel.AddSpan(Integer, Integer, Integer, Integer)
+  nameWithType: DataGridCellMergeModel.AddSpan(int, int, int, int)
+  nameWithType.vb: DataGridCellMergeModel.AddSpan(Integer, Integer, Integer, Integer)
+- uid: Avalonia.Controls.DataGridCellMergeModel.AddSpan*
+  name: AddSpan
+  href: api/Avalonia.Controls.DataGridCellMergeModel.html#Avalonia_Controls_DataGridCellMergeModel_AddSpan_
+  commentId: Overload:Avalonia.Controls.DataGridCellMergeModel.AddSpan
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridCellMergeModel.AddSpan
+  nameWithType: DataGridCellMergeModel.AddSpan
+- uid: Avalonia.Controls.DataGridCellMergeModel.CellMergesChanged
+  name: CellMergesChanged
+  href: api/Avalonia.Controls.DataGridCellMergeModel.html#Avalonia_Controls_DataGridCellMergeModel_CellMergesChanged
+  commentId: E:Avalonia.Controls.DataGridCellMergeModel.CellMergesChanged
+  fullName: Avalonia.Controls.DataGridCellMergeModel.CellMergesChanged
+  nameWithType: DataGridCellMergeModel.CellMergesChanged
+- uid: Avalonia.Controls.DataGridCellMergeModel.Clear
+  name: Clear()
+  href: api/Avalonia.Controls.DataGridCellMergeModel.html#Avalonia_Controls_DataGridCellMergeModel_Clear
+  commentId: M:Avalonia.Controls.DataGridCellMergeModel.Clear
+  fullName: Avalonia.Controls.DataGridCellMergeModel.Clear()
+  nameWithType: DataGridCellMergeModel.Clear()
+- uid: Avalonia.Controls.DataGridCellMergeModel.Clear*
+  name: Clear
+  href: api/Avalonia.Controls.DataGridCellMergeModel.html#Avalonia_Controls_DataGridCellMergeModel_Clear_
+  commentId: Overload:Avalonia.Controls.DataGridCellMergeModel.Clear
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridCellMergeModel.Clear
+  nameWithType: DataGridCellMergeModel.Clear
+- uid: Avalonia.Controls.DataGridCellMergeModel.RemoveSpan(Avalonia.Controls.DataGridCellSpan)
+  name: RemoveSpan(DataGridCellSpan)
+  href: api/Avalonia.Controls.DataGridCellMergeModel.html#Avalonia_Controls_DataGridCellMergeModel_RemoveSpan_Avalonia_Controls_DataGridCellSpan_
+  commentId: M:Avalonia.Controls.DataGridCellMergeModel.RemoveSpan(Avalonia.Controls.DataGridCellSpan)
+  fullName: Avalonia.Controls.DataGridCellMergeModel.RemoveSpan(Avalonia.Controls.DataGridCellSpan)
+  nameWithType: DataGridCellMergeModel.RemoveSpan(DataGridCellSpan)
+- uid: Avalonia.Controls.DataGridCellMergeModel.RemoveSpan*
+  name: RemoveSpan
+  href: api/Avalonia.Controls.DataGridCellMergeModel.html#Avalonia_Controls_DataGridCellMergeModel_RemoveSpan_
+  commentId: Overload:Avalonia.Controls.DataGridCellMergeModel.RemoveSpan
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridCellMergeModel.RemoveSpan
+  nameWithType: DataGridCellMergeModel.RemoveSpan
+- uid: Avalonia.Controls.DataGridCellMergeModel.RemoveSpanAt(System.Int32,System.Int32)
+  name: RemoveSpanAt(int, int)
+  href: api/Avalonia.Controls.DataGridCellMergeModel.html#Avalonia_Controls_DataGridCellMergeModel_RemoveSpanAt_System_Int32_System_Int32_
+  commentId: M:Avalonia.Controls.DataGridCellMergeModel.RemoveSpanAt(System.Int32,System.Int32)
+  name.vb: RemoveSpanAt(Integer, Integer)
+  fullName: Avalonia.Controls.DataGridCellMergeModel.RemoveSpanAt(int, int)
+  fullName.vb: Avalonia.Controls.DataGridCellMergeModel.RemoveSpanAt(Integer, Integer)
+  nameWithType: DataGridCellMergeModel.RemoveSpanAt(int, int)
+  nameWithType.vb: DataGridCellMergeModel.RemoveSpanAt(Integer, Integer)
+- uid: Avalonia.Controls.DataGridCellMergeModel.RemoveSpanAt*
+  name: RemoveSpanAt
+  href: api/Avalonia.Controls.DataGridCellMergeModel.html#Avalonia_Controls_DataGridCellMergeModel_RemoveSpanAt_
+  commentId: Overload:Avalonia.Controls.DataGridCellMergeModel.RemoveSpanAt
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridCellMergeModel.RemoveSpanAt
+  nameWithType: DataGridCellMergeModel.RemoveSpanAt
+- uid: Avalonia.Controls.DataGridCellMergeModel.Spans
+  name: Spans
+  href: api/Avalonia.Controls.DataGridCellMergeModel.html#Avalonia_Controls_DataGridCellMergeModel_Spans
+  commentId: P:Avalonia.Controls.DataGridCellMergeModel.Spans
+  fullName: Avalonia.Controls.DataGridCellMergeModel.Spans
+  nameWithType: DataGridCellMergeModel.Spans
+- uid: Avalonia.Controls.DataGridCellMergeModel.Spans*
+  name: Spans
+  href: api/Avalonia.Controls.DataGridCellMergeModel.html#Avalonia_Controls_DataGridCellMergeModel_Spans_
+  commentId: Overload:Avalonia.Controls.DataGridCellMergeModel.Spans
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridCellMergeModel.Spans
+  nameWithType: DataGridCellMergeModel.Spans
+- uid: Avalonia.Controls.DataGridCellMergeModel.TryGetCellSpan(Avalonia.Controls.DataGrid,System.Int32,System.Int32,Avalonia.Controls.DataGridCellSpan@)
+  name: TryGetCellSpan(DataGrid, int, int, out DataGridCellSpan)
+  href: api/Avalonia.Controls.DataGridCellMergeModel.html#Avalonia_Controls_DataGridCellMergeModel_TryGetCellSpan_Avalonia_Controls_DataGrid_System_Int32_System_Int32_Avalonia_Controls_DataGridCellSpan__
+  commentId: M:Avalonia.Controls.DataGridCellMergeModel.TryGetCellSpan(Avalonia.Controls.DataGrid,System.Int32,System.Int32,Avalonia.Controls.DataGridCellSpan@)
+  name.vb: TryGetCellSpan(DataGrid, Integer, Integer, DataGridCellSpan)
+  fullName: Avalonia.Controls.DataGridCellMergeModel.TryGetCellSpan(Avalonia.Controls.DataGrid, int, int, out Avalonia.Controls.DataGridCellSpan)
+  fullName.vb: Avalonia.Controls.DataGridCellMergeModel.TryGetCellSpan(Avalonia.Controls.DataGrid, Integer, Integer, Avalonia.Controls.DataGridCellSpan)
+  nameWithType: DataGridCellMergeModel.TryGetCellSpan(DataGrid, int, int, out DataGridCellSpan)
+  nameWithType.vb: DataGridCellMergeModel.TryGetCellSpan(DataGrid, Integer, Integer, DataGridCellSpan)
+- uid: Avalonia.Controls.DataGridCellMergeModel.TryGetCellSpan*
+  name: TryGetCellSpan
+  href: api/Avalonia.Controls.DataGridCellMergeModel.html#Avalonia_Controls_DataGridCellMergeModel_TryGetCellSpan_
+  commentId: Overload:Avalonia.Controls.DataGridCellMergeModel.TryGetCellSpan
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridCellMergeModel.TryGetCellSpan
+  nameWithType: DataGridCellMergeModel.TryGetCellSpan
 - uid: Avalonia.Controls.DataGridCellPointerPressedEventArgs
   name: DataGridCellPointerPressedEventArgs
   href: api/Avalonia.Controls.DataGridCellPointerPressedEventArgs.html
@@ -11330,6 +12317,253 @@ references:
   isSpec: "True"
   fullName: Avalonia.Controls.DataGridCellRealizationContext.RowIndex
   nameWithType: DataGridCellRealizationContext.RowIndex
+- uid: Avalonia.Controls.DataGridCellSpan
+  name: DataGridCellSpan
+  href: api/Avalonia.Controls.DataGridCellSpan.html
+  commentId: T:Avalonia.Controls.DataGridCellSpan
+  fullName: Avalonia.Controls.DataGridCellSpan
+  nameWithType: DataGridCellSpan
+- uid: Avalonia.Controls.DataGridCellSpan.#ctor(System.Int32,System.Int32,System.Int32,System.Int32)
+  name: DataGridCellSpan(int, int, int, int)
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan__ctor_System_Int32_System_Int32_System_Int32_System_Int32_
+  commentId: M:Avalonia.Controls.DataGridCellSpan.#ctor(System.Int32,System.Int32,System.Int32,System.Int32)
+  name.vb: New(Integer, Integer, Integer, Integer)
+  fullName: Avalonia.Controls.DataGridCellSpan.DataGridCellSpan(int, int, int, int)
+  fullName.vb: Avalonia.Controls.DataGridCellSpan.New(Integer, Integer, Integer, Integer)
+  nameWithType: DataGridCellSpan.DataGridCellSpan(int, int, int, int)
+  nameWithType.vb: DataGridCellSpan.New(Integer, Integer, Integer, Integer)
+- uid: Avalonia.Controls.DataGridCellSpan.#ctor*
+  name: DataGridCellSpan
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan__ctor_
+  commentId: Overload:Avalonia.Controls.DataGridCellSpan.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: Avalonia.Controls.DataGridCellSpan.DataGridCellSpan
+  fullName.vb: Avalonia.Controls.DataGridCellSpan.New
+  nameWithType: DataGridCellSpan.DataGridCellSpan
+  nameWithType.vb: DataGridCellSpan.New
+- uid: Avalonia.Controls.DataGridCellSpan.ColumnSpan
+  name: ColumnSpan
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_ColumnSpan
+  commentId: P:Avalonia.Controls.DataGridCellSpan.ColumnSpan
+  fullName: Avalonia.Controls.DataGridCellSpan.ColumnSpan
+  nameWithType: DataGridCellSpan.ColumnSpan
+- uid: Avalonia.Controls.DataGridCellSpan.ColumnSpan*
+  name: ColumnSpan
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_ColumnSpan_
+  commentId: Overload:Avalonia.Controls.DataGridCellSpan.ColumnSpan
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridCellSpan.ColumnSpan
+  nameWithType: DataGridCellSpan.ColumnSpan
+- uid: Avalonia.Controls.DataGridCellSpan.Contains(System.Int32,System.Int32)
+  name: Contains(int, int)
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_Contains_System_Int32_System_Int32_
+  commentId: M:Avalonia.Controls.DataGridCellSpan.Contains(System.Int32,System.Int32)
+  name.vb: Contains(Integer, Integer)
+  fullName: Avalonia.Controls.DataGridCellSpan.Contains(int, int)
+  fullName.vb: Avalonia.Controls.DataGridCellSpan.Contains(Integer, Integer)
+  nameWithType: DataGridCellSpan.Contains(int, int)
+  nameWithType.vb: DataGridCellSpan.Contains(Integer, Integer)
+- uid: Avalonia.Controls.DataGridCellSpan.Contains*
+  name: Contains
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_Contains_
+  commentId: Overload:Avalonia.Controls.DataGridCellSpan.Contains
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridCellSpan.Contains
+  nameWithType: DataGridCellSpan.Contains
+- uid: Avalonia.Controls.DataGridCellSpan.EndColumnIndex
+  name: EndColumnIndex
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_EndColumnIndex
+  commentId: P:Avalonia.Controls.DataGridCellSpan.EndColumnIndex
+  fullName: Avalonia.Controls.DataGridCellSpan.EndColumnIndex
+  nameWithType: DataGridCellSpan.EndColumnIndex
+- uid: Avalonia.Controls.DataGridCellSpan.EndColumnIndex*
+  name: EndColumnIndex
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_EndColumnIndex_
+  commentId: Overload:Avalonia.Controls.DataGridCellSpan.EndColumnIndex
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridCellSpan.EndColumnIndex
+  nameWithType: DataGridCellSpan.EndColumnIndex
+- uid: Avalonia.Controls.DataGridCellSpan.EndRowIndex
+  name: EndRowIndex
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_EndRowIndex
+  commentId: P:Avalonia.Controls.DataGridCellSpan.EndRowIndex
+  fullName: Avalonia.Controls.DataGridCellSpan.EndRowIndex
+  nameWithType: DataGridCellSpan.EndRowIndex
+- uid: Avalonia.Controls.DataGridCellSpan.EndRowIndex*
+  name: EndRowIndex
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_EndRowIndex_
+  commentId: Overload:Avalonia.Controls.DataGridCellSpan.EndRowIndex
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridCellSpan.EndRowIndex
+  nameWithType: DataGridCellSpan.EndRowIndex
+- uid: Avalonia.Controls.DataGridCellSpan.Equals(Avalonia.Controls.DataGridCellSpan)
+  name: Equals(DataGridCellSpan)
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_Equals_Avalonia_Controls_DataGridCellSpan_
+  commentId: M:Avalonia.Controls.DataGridCellSpan.Equals(Avalonia.Controls.DataGridCellSpan)
+  fullName: Avalonia.Controls.DataGridCellSpan.Equals(Avalonia.Controls.DataGridCellSpan)
+  nameWithType: DataGridCellSpan.Equals(DataGridCellSpan)
+- uid: Avalonia.Controls.DataGridCellSpan.Equals(System.Object)
+  name: Equals(object?)
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_Equals_System_Object_
+  commentId: M:Avalonia.Controls.DataGridCellSpan.Equals(System.Object)
+  name.vb: Equals(Object)
+  fullName: Avalonia.Controls.DataGridCellSpan.Equals(object?)
+  fullName.vb: Avalonia.Controls.DataGridCellSpan.Equals(Object)
+  nameWithType: DataGridCellSpan.Equals(object?)
+  nameWithType.vb: DataGridCellSpan.Equals(Object)
+- uid: Avalonia.Controls.DataGridCellSpan.Equals*
+  name: Equals
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_Equals_
+  commentId: Overload:Avalonia.Controls.DataGridCellSpan.Equals
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridCellSpan.Equals
+  nameWithType: DataGridCellSpan.Equals
+- uid: Avalonia.Controls.DataGridCellSpan.GetHashCode
+  name: GetHashCode()
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_GetHashCode
+  commentId: M:Avalonia.Controls.DataGridCellSpan.GetHashCode
+  fullName: Avalonia.Controls.DataGridCellSpan.GetHashCode()
+  nameWithType: DataGridCellSpan.GetHashCode()
+- uid: Avalonia.Controls.DataGridCellSpan.GetHashCode*
+  name: GetHashCode
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_GetHashCode_
+  commentId: Overload:Avalonia.Controls.DataGridCellSpan.GetHashCode
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridCellSpan.GetHashCode
+  nameWithType: DataGridCellSpan.GetHashCode
+- uid: Avalonia.Controls.DataGridCellSpan.Intersects(Avalonia.Controls.DataGridCellSpan)
+  name: Intersects(DataGridCellSpan)
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_Intersects_Avalonia_Controls_DataGridCellSpan_
+  commentId: M:Avalonia.Controls.DataGridCellSpan.Intersects(Avalonia.Controls.DataGridCellSpan)
+  fullName: Avalonia.Controls.DataGridCellSpan.Intersects(Avalonia.Controls.DataGridCellSpan)
+  nameWithType: DataGridCellSpan.Intersects(DataGridCellSpan)
+- uid: Avalonia.Controls.DataGridCellSpan.Intersects*
+  name: Intersects
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_Intersects_
+  commentId: Overload:Avalonia.Controls.DataGridCellSpan.Intersects
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridCellSpan.Intersects
+  nameWithType: DataGridCellSpan.Intersects
+- uid: Avalonia.Controls.DataGridCellSpan.IsAnchor(System.Int32,System.Int32)
+  name: IsAnchor(int, int)
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_IsAnchor_System_Int32_System_Int32_
+  commentId: M:Avalonia.Controls.DataGridCellSpan.IsAnchor(System.Int32,System.Int32)
+  name.vb: IsAnchor(Integer, Integer)
+  fullName: Avalonia.Controls.DataGridCellSpan.IsAnchor(int, int)
+  fullName.vb: Avalonia.Controls.DataGridCellSpan.IsAnchor(Integer, Integer)
+  nameWithType: DataGridCellSpan.IsAnchor(int, int)
+  nameWithType.vb: DataGridCellSpan.IsAnchor(Integer, Integer)
+- uid: Avalonia.Controls.DataGridCellSpan.IsAnchor*
+  name: IsAnchor
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_IsAnchor_
+  commentId: Overload:Avalonia.Controls.DataGridCellSpan.IsAnchor
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridCellSpan.IsAnchor
+  nameWithType: DataGridCellSpan.IsAnchor
+- uid: Avalonia.Controls.DataGridCellSpan.IsMerged
+  name: IsMerged
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_IsMerged
+  commentId: P:Avalonia.Controls.DataGridCellSpan.IsMerged
+  fullName: Avalonia.Controls.DataGridCellSpan.IsMerged
+  nameWithType: DataGridCellSpan.IsMerged
+- uid: Avalonia.Controls.DataGridCellSpan.IsMerged*
+  name: IsMerged
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_IsMerged_
+  commentId: Overload:Avalonia.Controls.DataGridCellSpan.IsMerged
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridCellSpan.IsMerged
+  nameWithType: DataGridCellSpan.IsMerged
+- uid: Avalonia.Controls.DataGridCellSpan.RowSpan
+  name: RowSpan
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_RowSpan
+  commentId: P:Avalonia.Controls.DataGridCellSpan.RowSpan
+  fullName: Avalonia.Controls.DataGridCellSpan.RowSpan
+  nameWithType: DataGridCellSpan.RowSpan
+- uid: Avalonia.Controls.DataGridCellSpan.RowSpan*
+  name: RowSpan
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_RowSpan_
+  commentId: Overload:Avalonia.Controls.DataGridCellSpan.RowSpan
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridCellSpan.RowSpan
+  nameWithType: DataGridCellSpan.RowSpan
+- uid: Avalonia.Controls.DataGridCellSpan.StartColumnIndex
+  name: StartColumnIndex
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_StartColumnIndex
+  commentId: P:Avalonia.Controls.DataGridCellSpan.StartColumnIndex
+  fullName: Avalonia.Controls.DataGridCellSpan.StartColumnIndex
+  nameWithType: DataGridCellSpan.StartColumnIndex
+- uid: Avalonia.Controls.DataGridCellSpan.StartColumnIndex*
+  name: StartColumnIndex
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_StartColumnIndex_
+  commentId: Overload:Avalonia.Controls.DataGridCellSpan.StartColumnIndex
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridCellSpan.StartColumnIndex
+  nameWithType: DataGridCellSpan.StartColumnIndex
+- uid: Avalonia.Controls.DataGridCellSpan.StartRowIndex
+  name: StartRowIndex
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_StartRowIndex
+  commentId: P:Avalonia.Controls.DataGridCellSpan.StartRowIndex
+  fullName: Avalonia.Controls.DataGridCellSpan.StartRowIndex
+  nameWithType: DataGridCellSpan.StartRowIndex
+- uid: Avalonia.Controls.DataGridCellSpan.StartRowIndex*
+  name: StartRowIndex
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_StartRowIndex_
+  commentId: Overload:Avalonia.Controls.DataGridCellSpan.StartRowIndex
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridCellSpan.StartRowIndex
+  nameWithType: DataGridCellSpan.StartRowIndex
+- uid: Avalonia.Controls.DataGridCellSpan.ToString
+  name: ToString()
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_ToString
+  commentId: M:Avalonia.Controls.DataGridCellSpan.ToString
+  fullName: Avalonia.Controls.DataGridCellSpan.ToString()
+  nameWithType: DataGridCellSpan.ToString()
+- uid: Avalonia.Controls.DataGridCellSpan.ToString*
+  name: ToString
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_ToString_
+  commentId: Overload:Avalonia.Controls.DataGridCellSpan.ToString
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridCellSpan.ToString
+  nameWithType: DataGridCellSpan.ToString
+- uid: Avalonia.Controls.DataGridCellSpan.op_Equality(Avalonia.Controls.DataGridCellSpan,Avalonia.Controls.DataGridCellSpan)
+  name: operator ==(DataGridCellSpan, DataGridCellSpan)
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_op_Equality_Avalonia_Controls_DataGridCellSpan_Avalonia_Controls_DataGridCellSpan_
+  commentId: M:Avalonia.Controls.DataGridCellSpan.op_Equality(Avalonia.Controls.DataGridCellSpan,Avalonia.Controls.DataGridCellSpan)
+  name.vb: =(DataGridCellSpan, DataGridCellSpan)
+  fullName: Avalonia.Controls.DataGridCellSpan.operator ==(Avalonia.Controls.DataGridCellSpan, Avalonia.Controls.DataGridCellSpan)
+  fullName.vb: Avalonia.Controls.DataGridCellSpan.=(Avalonia.Controls.DataGridCellSpan, Avalonia.Controls.DataGridCellSpan)
+  nameWithType: DataGridCellSpan.operator ==(DataGridCellSpan, DataGridCellSpan)
+  nameWithType.vb: DataGridCellSpan.=(DataGridCellSpan, DataGridCellSpan)
+- uid: Avalonia.Controls.DataGridCellSpan.op_Equality*
+  name: operator ==
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_op_Equality_
+  commentId: Overload:Avalonia.Controls.DataGridCellSpan.op_Equality
+  isSpec: "True"
+  name.vb: =
+  fullName: Avalonia.Controls.DataGridCellSpan.operator ==
+  fullName.vb: Avalonia.Controls.DataGridCellSpan.=
+  nameWithType: DataGridCellSpan.operator ==
+  nameWithType.vb: DataGridCellSpan.=
+- uid: Avalonia.Controls.DataGridCellSpan.op_Inequality(Avalonia.Controls.DataGridCellSpan,Avalonia.Controls.DataGridCellSpan)
+  name: operator !=(DataGridCellSpan, DataGridCellSpan)
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_op_Inequality_Avalonia_Controls_DataGridCellSpan_Avalonia_Controls_DataGridCellSpan_
+  commentId: M:Avalonia.Controls.DataGridCellSpan.op_Inequality(Avalonia.Controls.DataGridCellSpan,Avalonia.Controls.DataGridCellSpan)
+  name.vb: <>(DataGridCellSpan, DataGridCellSpan)
+  fullName: Avalonia.Controls.DataGridCellSpan.operator !=(Avalonia.Controls.DataGridCellSpan, Avalonia.Controls.DataGridCellSpan)
+  fullName.vb: Avalonia.Controls.DataGridCellSpan.<>(Avalonia.Controls.DataGridCellSpan, Avalonia.Controls.DataGridCellSpan)
+  nameWithType: DataGridCellSpan.operator !=(DataGridCellSpan, DataGridCellSpan)
+  nameWithType.vb: DataGridCellSpan.<>(DataGridCellSpan, DataGridCellSpan)
+- uid: Avalonia.Controls.DataGridCellSpan.op_Inequality*
+  name: operator !=
+  href: api/Avalonia.Controls.DataGridCellSpan.html#Avalonia_Controls_DataGridCellSpan_op_Inequality_
+  commentId: Overload:Avalonia.Controls.DataGridCellSpan.op_Inequality
+  isSpec: "True"
+  name.vb: <>
+  fullName: Avalonia.Controls.DataGridCellSpan.operator !=
+  fullName.vb: Avalonia.Controls.DataGridCellSpan.<>
+  nameWithType: DataGridCellSpan.operator !=
+  nameWithType.vb: DataGridCellSpan.<>
 - uid: Avalonia.Controls.DataGridCellState
   name: DataGridCellState
   href: api/Avalonia.Controls.DataGridCellState.html
@@ -12455,6 +13689,25 @@ references:
   isSpec: "True"
   fullName: Avalonia.Controls.DataGridColumn.ActualWidth
   nameWithType: DataGridColumn.ActualWidth
+- uid: Avalonia.Controls.DataGridColumn.CanMergeCells
+  name: CanMergeCells
+  href: api/Avalonia.Controls.DataGridColumn.html#Avalonia_Controls_DataGridColumn_CanMergeCells
+  commentId: P:Avalonia.Controls.DataGridColumn.CanMergeCells
+  fullName: Avalonia.Controls.DataGridColumn.CanMergeCells
+  nameWithType: DataGridColumn.CanMergeCells
+- uid: Avalonia.Controls.DataGridColumn.CanMergeCells*
+  name: CanMergeCells
+  href: api/Avalonia.Controls.DataGridColumn.html#Avalonia_Controls_DataGridColumn_CanMergeCells_
+  commentId: Overload:Avalonia.Controls.DataGridColumn.CanMergeCells
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridColumn.CanMergeCells
+  nameWithType: DataGridColumn.CanMergeCells
+- uid: Avalonia.Controls.DataGridColumn.CanMergeCellsProperty
+  name: CanMergeCellsProperty
+  href: api/Avalonia.Controls.DataGridColumn.html#Avalonia_Controls_DataGridColumn_CanMergeCellsProperty
+  commentId: F:Avalonia.Controls.DataGridColumn.CanMergeCellsProperty
+  fullName: Avalonia.Controls.DataGridColumn.CanMergeCellsProperty
+  nameWithType: DataGridColumn.CanMergeCellsProperty
 - uid: Avalonia.Controls.DataGridColumn.CanUserHide
   name: CanUserHide
   href: api/Avalonia.Controls.DataGridColumn.html#Avalonia_Controls_DataGridColumn_CanUserHide
@@ -15493,6 +16746,236 @@ references:
   isSpec: "True"
   fullName: Avalonia.Controls.DataGridColumnHeaderClickEventArgs.KeyModifiers
   nameWithType: DataGridColumnHeaderClickEventArgs.KeyModifiers
+- uid: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs
+  name: DataGridColumnHeaderDragCompletedEventArgs
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.html
+  commentId: T:Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs
+  nameWithType: DataGridColumnHeaderDragCompletedEventArgs
+- uid: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.#ctor(Avalonia.Controls.DataGridColumn,Avalonia.Controls.DataGridColumnHeaderDragMode,System.Boolean,System.Double,System.Double,System.Int32,System.Int32,Avalonia.Interactivity.RoutedEvent,System.Object)
+  name: DataGridColumnHeaderDragCompletedEventArgs(DataGridColumn, DataGridColumnHeaderDragMode, bool, double, double, int, int, RoutedEvent?, object?)
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragCompletedEventArgs__ctor_Avalonia_Controls_DataGridColumn_Avalonia_Controls_DataGridColumnHeaderDragMode_System_Boolean_System_Double_System_Double_System_Int32_System_Int32_Avalonia_Interactivity_RoutedEvent_System_Object_
+  commentId: M:Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.#ctor(Avalonia.Controls.DataGridColumn,Avalonia.Controls.DataGridColumnHeaderDragMode,System.Boolean,System.Double,System.Double,System.Int32,System.Int32,Avalonia.Interactivity.RoutedEvent,System.Object)
+  name.vb: New(DataGridColumn, DataGridColumnHeaderDragMode, Boolean, Double, Double, Integer, Integer, RoutedEvent, Object)
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.DataGridColumnHeaderDragCompletedEventArgs(Avalonia.Controls.DataGridColumn, Avalonia.Controls.DataGridColumnHeaderDragMode, bool, double, double, int, int, Avalonia.Interactivity.RoutedEvent?, object?)
+  fullName.vb: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.New(Avalonia.Controls.DataGridColumn, Avalonia.Controls.DataGridColumnHeaderDragMode, Boolean, Double, Double, Integer, Integer, Avalonia.Interactivity.RoutedEvent, Object)
+  nameWithType: DataGridColumnHeaderDragCompletedEventArgs.DataGridColumnHeaderDragCompletedEventArgs(DataGridColumn, DataGridColumnHeaderDragMode, bool, double, double, int, int, RoutedEvent?, object?)
+  nameWithType.vb: DataGridColumnHeaderDragCompletedEventArgs.New(DataGridColumn, DataGridColumnHeaderDragMode, Boolean, Double, Double, Integer, Integer, RoutedEvent, Object)
+- uid: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.#ctor*
+  name: DataGridColumnHeaderDragCompletedEventArgs
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragCompletedEventArgs__ctor_
+  commentId: Overload:Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.DataGridColumnHeaderDragCompletedEventArgs
+  fullName.vb: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.New
+  nameWithType: DataGridColumnHeaderDragCompletedEventArgs.DataGridColumnHeaderDragCompletedEventArgs
+  nameWithType.vb: DataGridColumnHeaderDragCompletedEventArgs.New
+- uid: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.Canceled
+  name: Canceled
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragCompletedEventArgs_Canceled
+  commentId: P:Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.Canceled
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.Canceled
+  nameWithType: DataGridColumnHeaderDragCompletedEventArgs.Canceled
+- uid: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.Canceled*
+  name: Canceled
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragCompletedEventArgs_Canceled_
+  commentId: Overload:Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.Canceled
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.Canceled
+  nameWithType: DataGridColumnHeaderDragCompletedEventArgs.Canceled
+- uid: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.Column
+  name: Column
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragCompletedEventArgs_Column
+  commentId: P:Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.Column
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.Column
+  nameWithType: DataGridColumnHeaderDragCompletedEventArgs.Column
+- uid: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.Column*
+  name: Column
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragCompletedEventArgs_Column_
+  commentId: Overload:Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.Column
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.Column
+  nameWithType: DataGridColumnHeaderDragCompletedEventArgs.Column
+- uid: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.DragMode
+  name: DragMode
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragCompletedEventArgs_DragMode
+  commentId: P:Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.DragMode
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.DragMode
+  nameWithType: DataGridColumnHeaderDragCompletedEventArgs.DragMode
+- uid: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.DragMode*
+  name: DragMode
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragCompletedEventArgs_DragMode_
+  commentId: Overload:Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.DragMode
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.DragMode
+  nameWithType: DataGridColumnHeaderDragCompletedEventArgs.DragMode
+- uid: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.FinalDisplayIndex
+  name: FinalDisplayIndex
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragCompletedEventArgs_FinalDisplayIndex
+  commentId: P:Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.FinalDisplayIndex
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.FinalDisplayIndex
+  nameWithType: DataGridColumnHeaderDragCompletedEventArgs.FinalDisplayIndex
+- uid: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.FinalDisplayIndex*
+  name: FinalDisplayIndex
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragCompletedEventArgs_FinalDisplayIndex_
+  commentId: Overload:Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.FinalDisplayIndex
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.FinalDisplayIndex
+  nameWithType: DataGridColumnHeaderDragCompletedEventArgs.FinalDisplayIndex
+- uid: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.FinalWidth
+  name: FinalWidth
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragCompletedEventArgs_FinalWidth
+  commentId: P:Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.FinalWidth
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.FinalWidth
+  nameWithType: DataGridColumnHeaderDragCompletedEventArgs.FinalWidth
+- uid: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.FinalWidth*
+  name: FinalWidth
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragCompletedEventArgs_FinalWidth_
+  commentId: Overload:Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.FinalWidth
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.FinalWidth
+  nameWithType: DataGridColumnHeaderDragCompletedEventArgs.FinalWidth
+- uid: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.OriginalDisplayIndex
+  name: OriginalDisplayIndex
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragCompletedEventArgs_OriginalDisplayIndex
+  commentId: P:Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.OriginalDisplayIndex
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.OriginalDisplayIndex
+  nameWithType: DataGridColumnHeaderDragCompletedEventArgs.OriginalDisplayIndex
+- uid: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.OriginalDisplayIndex*
+  name: OriginalDisplayIndex
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragCompletedEventArgs_OriginalDisplayIndex_
+  commentId: Overload:Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.OriginalDisplayIndex
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.OriginalDisplayIndex
+  nameWithType: DataGridColumnHeaderDragCompletedEventArgs.OriginalDisplayIndex
+- uid: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.OriginalWidth
+  name: OriginalWidth
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragCompletedEventArgs_OriginalWidth
+  commentId: P:Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.OriginalWidth
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.OriginalWidth
+  nameWithType: DataGridColumnHeaderDragCompletedEventArgs.OriginalWidth
+- uid: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.OriginalWidth*
+  name: OriginalWidth
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragCompletedEventArgs_OriginalWidth_
+  commentId: Overload:Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.OriginalWidth
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.OriginalWidth
+  nameWithType: DataGridColumnHeaderDragCompletedEventArgs.OriginalWidth
+- uid: Avalonia.Controls.DataGridColumnHeaderDragMode
+  name: DataGridColumnHeaderDragMode
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragMode.html
+  commentId: T:Avalonia.Controls.DataGridColumnHeaderDragMode
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragMode
+  nameWithType: DataGridColumnHeaderDragMode
+- uid: Avalonia.Controls.DataGridColumnHeaderDragMode.None
+  name: None
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragMode.html#Avalonia_Controls_DataGridColumnHeaderDragMode_None
+  commentId: F:Avalonia.Controls.DataGridColumnHeaderDragMode.None
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragMode.None
+  nameWithType: DataGridColumnHeaderDragMode.None
+- uid: Avalonia.Controls.DataGridColumnHeaderDragMode.Reorder
+  name: Reorder
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragMode.html#Avalonia_Controls_DataGridColumnHeaderDragMode_Reorder
+  commentId: F:Avalonia.Controls.DataGridColumnHeaderDragMode.Reorder
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragMode.Reorder
+  nameWithType: DataGridColumnHeaderDragMode.Reorder
+- uid: Avalonia.Controls.DataGridColumnHeaderDragMode.Resize
+  name: Resize
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragMode.html#Avalonia_Controls_DataGridColumnHeaderDragMode_Resize
+  commentId: F:Avalonia.Controls.DataGridColumnHeaderDragMode.Resize
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragMode.Resize
+  nameWithType: DataGridColumnHeaderDragMode.Resize
+- uid: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs
+  name: DataGridColumnHeaderDragStartedEventArgs
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.html
+  commentId: T:Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs
+  nameWithType: DataGridColumnHeaderDragStartedEventArgs
+- uid: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.#ctor(Avalonia.Controls.DataGridColumn,Avalonia.Controls.DataGridColumnHeaderDragMode,System.Double,System.Int32,Avalonia.Interactivity.RoutedEvent,System.Object)
+  name: DataGridColumnHeaderDragStartedEventArgs(DataGridColumn, DataGridColumnHeaderDragMode, double, int, RoutedEvent?, object?)
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragStartedEventArgs__ctor_Avalonia_Controls_DataGridColumn_Avalonia_Controls_DataGridColumnHeaderDragMode_System_Double_System_Int32_Avalonia_Interactivity_RoutedEvent_System_Object_
+  commentId: M:Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.#ctor(Avalonia.Controls.DataGridColumn,Avalonia.Controls.DataGridColumnHeaderDragMode,System.Double,System.Int32,Avalonia.Interactivity.RoutedEvent,System.Object)
+  name.vb: New(DataGridColumn, DataGridColumnHeaderDragMode, Double, Integer, RoutedEvent, Object)
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.DataGridColumnHeaderDragStartedEventArgs(Avalonia.Controls.DataGridColumn, Avalonia.Controls.DataGridColumnHeaderDragMode, double, int, Avalonia.Interactivity.RoutedEvent?, object?)
+  fullName.vb: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.New(Avalonia.Controls.DataGridColumn, Avalonia.Controls.DataGridColumnHeaderDragMode, Double, Integer, Avalonia.Interactivity.RoutedEvent, Object)
+  nameWithType: DataGridColumnHeaderDragStartedEventArgs.DataGridColumnHeaderDragStartedEventArgs(DataGridColumn, DataGridColumnHeaderDragMode, double, int, RoutedEvent?, object?)
+  nameWithType.vb: DataGridColumnHeaderDragStartedEventArgs.New(DataGridColumn, DataGridColumnHeaderDragMode, Double, Integer, RoutedEvent, Object)
+- uid: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.#ctor*
+  name: DataGridColumnHeaderDragStartedEventArgs
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragStartedEventArgs__ctor_
+  commentId: Overload:Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.DataGridColumnHeaderDragStartedEventArgs
+  fullName.vb: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.New
+  nameWithType: DataGridColumnHeaderDragStartedEventArgs.DataGridColumnHeaderDragStartedEventArgs
+  nameWithType.vb: DataGridColumnHeaderDragStartedEventArgs.New
+- uid: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.Cancel
+  name: Cancel
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragStartedEventArgs_Cancel
+  commentId: P:Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.Cancel
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.Cancel
+  nameWithType: DataGridColumnHeaderDragStartedEventArgs.Cancel
+- uid: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.Cancel*
+  name: Cancel
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragStartedEventArgs_Cancel_
+  commentId: Overload:Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.Cancel
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.Cancel
+  nameWithType: DataGridColumnHeaderDragStartedEventArgs.Cancel
+- uid: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.Column
+  name: Column
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragStartedEventArgs_Column
+  commentId: P:Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.Column
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.Column
+  nameWithType: DataGridColumnHeaderDragStartedEventArgs.Column
+- uid: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.Column*
+  name: Column
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragStartedEventArgs_Column_
+  commentId: Overload:Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.Column
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.Column
+  nameWithType: DataGridColumnHeaderDragStartedEventArgs.Column
+- uid: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.DragMode
+  name: DragMode
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragStartedEventArgs_DragMode
+  commentId: P:Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.DragMode
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.DragMode
+  nameWithType: DataGridColumnHeaderDragStartedEventArgs.DragMode
+- uid: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.DragMode*
+  name: DragMode
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragStartedEventArgs_DragMode_
+  commentId: Overload:Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.DragMode
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.DragMode
+  nameWithType: DataGridColumnHeaderDragStartedEventArgs.DragMode
+- uid: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.OriginalDisplayIndex
+  name: OriginalDisplayIndex
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragStartedEventArgs_OriginalDisplayIndex
+  commentId: P:Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.OriginalDisplayIndex
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.OriginalDisplayIndex
+  nameWithType: DataGridColumnHeaderDragStartedEventArgs.OriginalDisplayIndex
+- uid: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.OriginalDisplayIndex*
+  name: OriginalDisplayIndex
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragStartedEventArgs_OriginalDisplayIndex_
+  commentId: Overload:Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.OriginalDisplayIndex
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.OriginalDisplayIndex
+  nameWithType: DataGridColumnHeaderDragStartedEventArgs.OriginalDisplayIndex
+- uid: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.OriginalWidth
+  name: OriginalWidth
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragStartedEventArgs_OriginalWidth
+  commentId: P:Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.OriginalWidth
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.OriginalWidth
+  nameWithType: DataGridColumnHeaderDragStartedEventArgs.OriginalWidth
+- uid: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.OriginalWidth*
+  name: OriginalWidth
+  href: api/Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.html#Avalonia_Controls_DataGridColumnHeaderDragStartedEventArgs_OriginalWidth_
+  commentId: Overload:Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.OriginalWidth
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.OriginalWidth
+  nameWithType: DataGridColumnHeaderDragStartedEventArgs.OriginalWidth
 - uid: Avalonia.Controls.DataGridColumnHeaderRealizationContext
   name: DataGridColumnHeaderRealizationContext
   href: api/Avalonia.Controls.DataGridColumnHeaderRealizationContext.html
@@ -54839,6 +56322,19 @@ references:
   isSpec: "True"
   fullName: Avalonia.Controls.DataGridRow.Render
   nameWithType: DataGridRow.Render
+- uid: Avalonia.Controls.DataGridRow.Slot
+  name: Slot
+  href: api/Avalonia.Controls.DataGridRow.html#Avalonia_Controls_DataGridRow_Slot
+  commentId: P:Avalonia.Controls.DataGridRow.Slot
+  fullName: Avalonia.Controls.DataGridRow.Slot
+  nameWithType: DataGridRow.Slot
+- uid: Avalonia.Controls.DataGridRow.Slot*
+  name: Slot
+  href: api/Avalonia.Controls.DataGridRow.html#Avalonia_Controls_DataGridRow_Slot_
+  commentId: Overload:Avalonia.Controls.DataGridRow.Slot
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridRow.Slot
+  nameWithType: DataGridRow.Slot
 - uid: Avalonia.Controls.DataGridRow.ValidationSeverity
   name: ValidationSeverity
   href: api/Avalonia.Controls.DataGridRow.html#Avalonia_Controls_DataGridRow_ValidationSeverity
@@ -55590,6 +57086,45 @@ references:
   commentId: F:Avalonia.Controls.DataGridRowGroupHeader.ContentVerticalAlignmentProperty
   fullName: Avalonia.Controls.DataGridRowGroupHeader.ContentVerticalAlignmentProperty
   nameWithType: DataGridRowGroupHeader.ContentVerticalAlignmentProperty
+- uid: Avalonia.Controls.DataGridRowGroupHeader.Group
+  name: Group
+  href: api/Avalonia.Controls.DataGridRowGroupHeader.html#Avalonia_Controls_DataGridRowGroupHeader_Group
+  commentId: P:Avalonia.Controls.DataGridRowGroupHeader.Group
+  fullName: Avalonia.Controls.DataGridRowGroupHeader.Group
+  nameWithType: DataGridRowGroupHeader.Group
+- uid: Avalonia.Controls.DataGridRowGroupHeader.Group*
+  name: Group
+  href: api/Avalonia.Controls.DataGridRowGroupHeader.html#Avalonia_Controls_DataGridRowGroupHeader_Group_
+  commentId: Overload:Avalonia.Controls.DataGridRowGroupHeader.Group
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridRowGroupHeader.Group
+  nameWithType: DataGridRowGroupHeader.Group
+- uid: Avalonia.Controls.DataGridRowGroupHeader.GroupInfo
+  name: GroupInfo
+  href: api/Avalonia.Controls.DataGridRowGroupHeader.html#Avalonia_Controls_DataGridRowGroupHeader_GroupInfo
+  commentId: P:Avalonia.Controls.DataGridRowGroupHeader.GroupInfo
+  fullName: Avalonia.Controls.DataGridRowGroupHeader.GroupInfo
+  nameWithType: DataGridRowGroupHeader.GroupInfo
+- uid: Avalonia.Controls.DataGridRowGroupHeader.GroupInfo*
+  name: GroupInfo
+  href: api/Avalonia.Controls.DataGridRowGroupHeader.html#Avalonia_Controls_DataGridRowGroupHeader_GroupInfo_
+  commentId: Overload:Avalonia.Controls.DataGridRowGroupHeader.GroupInfo
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridRowGroupHeader.GroupInfo
+  nameWithType: DataGridRowGroupHeader.GroupInfo
+- uid: Avalonia.Controls.DataGridRowGroupHeader.IsExpanded
+  name: IsExpanded
+  href: api/Avalonia.Controls.DataGridRowGroupHeader.html#Avalonia_Controls_DataGridRowGroupHeader_IsExpanded
+  commentId: P:Avalonia.Controls.DataGridRowGroupHeader.IsExpanded
+  fullName: Avalonia.Controls.DataGridRowGroupHeader.IsExpanded
+  nameWithType: DataGridRowGroupHeader.IsExpanded
+- uid: Avalonia.Controls.DataGridRowGroupHeader.IsExpanded*
+  name: IsExpanded
+  href: api/Avalonia.Controls.DataGridRowGroupHeader.html#Avalonia_Controls_DataGridRowGroupHeader_IsExpanded_
+  commentId: Overload:Avalonia.Controls.DataGridRowGroupHeader.IsExpanded
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridRowGroupHeader.IsExpanded
+  nameWithType: DataGridRowGroupHeader.IsExpanded
 - uid: Avalonia.Controls.DataGridRowGroupHeader.IsItemCountVisible
   name: IsItemCountVisible
   href: api/Avalonia.Controls.DataGridRowGroupHeader.html#Avalonia_Controls_DataGridRowGroupHeader_IsItemCountVisible
@@ -55647,6 +57182,19 @@ references:
   commentId: F:Avalonia.Controls.DataGridRowGroupHeader.ItemCountFormatProperty
   fullName: Avalonia.Controls.DataGridRowGroupHeader.ItemCountFormatProperty
   nameWithType: DataGridRowGroupHeader.ItemCountFormatProperty
+- uid: Avalonia.Controls.DataGridRowGroupHeader.Level
+  name: Level
+  href: api/Avalonia.Controls.DataGridRowGroupHeader.html#Avalonia_Controls_DataGridRowGroupHeader_Level
+  commentId: P:Avalonia.Controls.DataGridRowGroupHeader.Level
+  fullName: Avalonia.Controls.DataGridRowGroupHeader.Level
+  nameWithType: DataGridRowGroupHeader.Level
+- uid: Avalonia.Controls.DataGridRowGroupHeader.Level*
+  name: Level
+  href: api/Avalonia.Controls.DataGridRowGroupHeader.html#Avalonia_Controls_DataGridRowGroupHeader_Level_
+  commentId: Overload:Avalonia.Controls.DataGridRowGroupHeader.Level
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridRowGroupHeader.Level
+  nameWithType: DataGridRowGroupHeader.Level
 - uid: Avalonia.Controls.DataGridRowGroupHeader.OnApplyTemplate(Avalonia.Controls.Primitives.TemplateAppliedEventArgs)
   name: OnApplyTemplate(TemplateAppliedEventArgs)
   href: api/Avalonia.Controls.DataGridRowGroupHeader.html#Avalonia_Controls_DataGridRowGroupHeader_OnApplyTemplate_Avalonia_Controls_Primitives_TemplateAppliedEventArgs_
@@ -55750,6 +57298,19 @@ references:
   commentId: F:Avalonia.Controls.DataGridRowGroupHeader.PropertyNameProperty
   fullName: Avalonia.Controls.DataGridRowGroupHeader.PropertyNameProperty
   nameWithType: DataGridRowGroupHeader.PropertyNameProperty
+- uid: Avalonia.Controls.DataGridRowGroupHeader.Slot
+  name: Slot
+  href: api/Avalonia.Controls.DataGridRowGroupHeader.html#Avalonia_Controls_DataGridRowGroupHeader_Slot
+  commentId: P:Avalonia.Controls.DataGridRowGroupHeader.Slot
+  fullName: Avalonia.Controls.DataGridRowGroupHeader.Slot
+  nameWithType: DataGridRowGroupHeader.Slot
+- uid: Avalonia.Controls.DataGridRowGroupHeader.Slot*
+  name: Slot
+  href: api/Avalonia.Controls.DataGridRowGroupHeader.html#Avalonia_Controls_DataGridRowGroupHeader_Slot_
+  commentId: Overload:Avalonia.Controls.DataGridRowGroupHeader.Slot
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridRowGroupHeader.Slot
+  nameWithType: DataGridRowGroupHeader.Slot
 - uid: Avalonia.Controls.DataGridRowGroupHeader.SublevelIndent
   name: SublevelIndent
   href: api/Avalonia.Controls.DataGridRowGroupHeader.html#Avalonia_Controls_DataGridRowGroupHeader_SublevelIndent
@@ -55807,6 +57368,208 @@ references:
   isSpec: "True"
   fullName: Avalonia.Controls.DataGridRowGroupHeaderEventArgs.RowGroupHeader
   nameWithType: DataGridRowGroupHeaderEventArgs.RowGroupHeader
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo
+  name: DataGridRowGroupSlotInfo
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html
+  commentId: T:Avalonia.Controls.DataGridRowGroupSlotInfo
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo
+  nameWithType: DataGridRowGroupSlotInfo
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo.#ctor(Avalonia.Collections.DataGridCollectionViewGroup,System.Int32,System.Int32,System.Int32,System.Boolean,System.Boolean)
+  name: DataGridRowGroupSlotInfo(DataGridCollectionViewGroup?, int, int, int, bool, bool)
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html#Avalonia_Controls_DataGridRowGroupSlotInfo__ctor_Avalonia_Collections_DataGridCollectionViewGroup_System_Int32_System_Int32_System_Int32_System_Boolean_System_Boolean_
+  commentId: M:Avalonia.Controls.DataGridRowGroupSlotInfo.#ctor(Avalonia.Collections.DataGridCollectionViewGroup,System.Int32,System.Int32,System.Int32,System.Boolean,System.Boolean)
+  name.vb: New(DataGridCollectionViewGroup, Integer, Integer, Integer, Boolean, Boolean)
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo.DataGridRowGroupSlotInfo(Avalonia.Collections.DataGridCollectionViewGroup?, int, int, int, bool, bool)
+  fullName.vb: Avalonia.Controls.DataGridRowGroupSlotInfo.New(Avalonia.Collections.DataGridCollectionViewGroup, Integer, Integer, Integer, Boolean, Boolean)
+  nameWithType: DataGridRowGroupSlotInfo.DataGridRowGroupSlotInfo(DataGridCollectionViewGroup?, int, int, int, bool, bool)
+  nameWithType.vb: DataGridRowGroupSlotInfo.New(DataGridCollectionViewGroup, Integer, Integer, Integer, Boolean, Boolean)
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo.#ctor*
+  name: DataGridRowGroupSlotInfo
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html#Avalonia_Controls_DataGridRowGroupSlotInfo__ctor_
+  commentId: Overload:Avalonia.Controls.DataGridRowGroupSlotInfo.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo.DataGridRowGroupSlotInfo
+  fullName.vb: Avalonia.Controls.DataGridRowGroupSlotInfo.New
+  nameWithType: DataGridRowGroupSlotInfo.DataGridRowGroupSlotInfo
+  nameWithType.vb: DataGridRowGroupSlotInfo.New
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo.Equals(Avalonia.Controls.DataGridRowGroupSlotInfo)
+  name: Equals(DataGridRowGroupSlotInfo)
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html#Avalonia_Controls_DataGridRowGroupSlotInfo_Equals_Avalonia_Controls_DataGridRowGroupSlotInfo_
+  commentId: M:Avalonia.Controls.DataGridRowGroupSlotInfo.Equals(Avalonia.Controls.DataGridRowGroupSlotInfo)
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo.Equals(Avalonia.Controls.DataGridRowGroupSlotInfo)
+  nameWithType: DataGridRowGroupSlotInfo.Equals(DataGridRowGroupSlotInfo)
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo.Equals(System.Object)
+  name: Equals(object?)
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html#Avalonia_Controls_DataGridRowGroupSlotInfo_Equals_System_Object_
+  commentId: M:Avalonia.Controls.DataGridRowGroupSlotInfo.Equals(System.Object)
+  name.vb: Equals(Object)
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo.Equals(object?)
+  fullName.vb: Avalonia.Controls.DataGridRowGroupSlotInfo.Equals(Object)
+  nameWithType: DataGridRowGroupSlotInfo.Equals(object?)
+  nameWithType.vb: DataGridRowGroupSlotInfo.Equals(Object)
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo.Equals*
+  name: Equals
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html#Avalonia_Controls_DataGridRowGroupSlotInfo_Equals_
+  commentId: Overload:Avalonia.Controls.DataGridRowGroupSlotInfo.Equals
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo.Equals
+  nameWithType: DataGridRowGroupSlotInfo.Equals
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo.GetHashCode
+  name: GetHashCode()
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html#Avalonia_Controls_DataGridRowGroupSlotInfo_GetHashCode
+  commentId: M:Avalonia.Controls.DataGridRowGroupSlotInfo.GetHashCode
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo.GetHashCode()
+  nameWithType: DataGridRowGroupSlotInfo.GetHashCode()
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo.GetHashCode*
+  name: GetHashCode
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html#Avalonia_Controls_DataGridRowGroupSlotInfo_GetHashCode_
+  commentId: Overload:Avalonia.Controls.DataGridRowGroupSlotInfo.GetHashCode
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo.GetHashCode
+  nameWithType: DataGridRowGroupSlotInfo.GetHashCode
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo.Group
+  name: Group
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html#Avalonia_Controls_DataGridRowGroupSlotInfo_Group
+  commentId: P:Avalonia.Controls.DataGridRowGroupSlotInfo.Group
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo.Group
+  nameWithType: DataGridRowGroupSlotInfo.Group
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo.Group*
+  name: Group
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html#Avalonia_Controls_DataGridRowGroupSlotInfo_Group_
+  commentId: Overload:Avalonia.Controls.DataGridRowGroupSlotInfo.Group
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo.Group
+  nameWithType: DataGridRowGroupSlotInfo.Group
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo.IsExpanded
+  name: IsExpanded
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html#Avalonia_Controls_DataGridRowGroupSlotInfo_IsExpanded
+  commentId: P:Avalonia.Controls.DataGridRowGroupSlotInfo.IsExpanded
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo.IsExpanded
+  nameWithType: DataGridRowGroupSlotInfo.IsExpanded
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo.IsExpanded*
+  name: IsExpanded
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html#Avalonia_Controls_DataGridRowGroupSlotInfo_IsExpanded_
+  commentId: Overload:Avalonia.Controls.DataGridRowGroupSlotInfo.IsExpanded
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo.IsExpanded
+  nameWithType: DataGridRowGroupSlotInfo.IsExpanded
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo.IsFooter
+  name: IsFooter
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html#Avalonia_Controls_DataGridRowGroupSlotInfo_IsFooter
+  commentId: P:Avalonia.Controls.DataGridRowGroupSlotInfo.IsFooter
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo.IsFooter
+  nameWithType: DataGridRowGroupSlotInfo.IsFooter
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo.IsFooter*
+  name: IsFooter
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html#Avalonia_Controls_DataGridRowGroupSlotInfo_IsFooter_
+  commentId: Overload:Avalonia.Controls.DataGridRowGroupSlotInfo.IsFooter
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo.IsFooter
+  nameWithType: DataGridRowGroupSlotInfo.IsFooter
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo.IsValid
+  name: IsValid
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html#Avalonia_Controls_DataGridRowGroupSlotInfo_IsValid
+  commentId: P:Avalonia.Controls.DataGridRowGroupSlotInfo.IsValid
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo.IsValid
+  nameWithType: DataGridRowGroupSlotInfo.IsValid
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo.IsValid*
+  name: IsValid
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html#Avalonia_Controls_DataGridRowGroupSlotInfo_IsValid_
+  commentId: Overload:Avalonia.Controls.DataGridRowGroupSlotInfo.IsValid
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo.IsValid
+  nameWithType: DataGridRowGroupSlotInfo.IsValid
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo.LastSubItemSlot
+  name: LastSubItemSlot
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html#Avalonia_Controls_DataGridRowGroupSlotInfo_LastSubItemSlot
+  commentId: P:Avalonia.Controls.DataGridRowGroupSlotInfo.LastSubItemSlot
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo.LastSubItemSlot
+  nameWithType: DataGridRowGroupSlotInfo.LastSubItemSlot
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo.LastSubItemSlot*
+  name: LastSubItemSlot
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html#Avalonia_Controls_DataGridRowGroupSlotInfo_LastSubItemSlot_
+  commentId: Overload:Avalonia.Controls.DataGridRowGroupSlotInfo.LastSubItemSlot
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo.LastSubItemSlot
+  nameWithType: DataGridRowGroupSlotInfo.LastSubItemSlot
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo.Level
+  name: Level
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html#Avalonia_Controls_DataGridRowGroupSlotInfo_Level
+  commentId: P:Avalonia.Controls.DataGridRowGroupSlotInfo.Level
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo.Level
+  nameWithType: DataGridRowGroupSlotInfo.Level
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo.Level*
+  name: Level
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html#Avalonia_Controls_DataGridRowGroupSlotInfo_Level_
+  commentId: Overload:Avalonia.Controls.DataGridRowGroupSlotInfo.Level
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo.Level
+  nameWithType: DataGridRowGroupSlotInfo.Level
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo.Slot
+  name: Slot
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html#Avalonia_Controls_DataGridRowGroupSlotInfo_Slot
+  commentId: P:Avalonia.Controls.DataGridRowGroupSlotInfo.Slot
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo.Slot
+  nameWithType: DataGridRowGroupSlotInfo.Slot
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo.Slot*
+  name: Slot
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html#Avalonia_Controls_DataGridRowGroupSlotInfo_Slot_
+  commentId: Overload:Avalonia.Controls.DataGridRowGroupSlotInfo.Slot
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo.Slot
+  nameWithType: DataGridRowGroupSlotInfo.Slot
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo.Unset
+  name: Unset
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html#Avalonia_Controls_DataGridRowGroupSlotInfo_Unset
+  commentId: P:Avalonia.Controls.DataGridRowGroupSlotInfo.Unset
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo.Unset
+  nameWithType: DataGridRowGroupSlotInfo.Unset
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo.Unset*
+  name: Unset
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html#Avalonia_Controls_DataGridRowGroupSlotInfo_Unset_
+  commentId: Overload:Avalonia.Controls.DataGridRowGroupSlotInfo.Unset
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo.Unset
+  nameWithType: DataGridRowGroupSlotInfo.Unset
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo.op_Equality(Avalonia.Controls.DataGridRowGroupSlotInfo,Avalonia.Controls.DataGridRowGroupSlotInfo)
+  name: operator ==(DataGridRowGroupSlotInfo, DataGridRowGroupSlotInfo)
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html#Avalonia_Controls_DataGridRowGroupSlotInfo_op_Equality_Avalonia_Controls_DataGridRowGroupSlotInfo_Avalonia_Controls_DataGridRowGroupSlotInfo_
+  commentId: M:Avalonia.Controls.DataGridRowGroupSlotInfo.op_Equality(Avalonia.Controls.DataGridRowGroupSlotInfo,Avalonia.Controls.DataGridRowGroupSlotInfo)
+  name.vb: =(DataGridRowGroupSlotInfo, DataGridRowGroupSlotInfo)
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo.operator ==(Avalonia.Controls.DataGridRowGroupSlotInfo, Avalonia.Controls.DataGridRowGroupSlotInfo)
+  fullName.vb: Avalonia.Controls.DataGridRowGroupSlotInfo.=(Avalonia.Controls.DataGridRowGroupSlotInfo, Avalonia.Controls.DataGridRowGroupSlotInfo)
+  nameWithType: DataGridRowGroupSlotInfo.operator ==(DataGridRowGroupSlotInfo, DataGridRowGroupSlotInfo)
+  nameWithType.vb: DataGridRowGroupSlotInfo.=(DataGridRowGroupSlotInfo, DataGridRowGroupSlotInfo)
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo.op_Equality*
+  name: operator ==
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html#Avalonia_Controls_DataGridRowGroupSlotInfo_op_Equality_
+  commentId: Overload:Avalonia.Controls.DataGridRowGroupSlotInfo.op_Equality
+  isSpec: "True"
+  name.vb: =
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo.operator ==
+  fullName.vb: Avalonia.Controls.DataGridRowGroupSlotInfo.=
+  nameWithType: DataGridRowGroupSlotInfo.operator ==
+  nameWithType.vb: DataGridRowGroupSlotInfo.=
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo.op_Inequality(Avalonia.Controls.DataGridRowGroupSlotInfo,Avalonia.Controls.DataGridRowGroupSlotInfo)
+  name: operator !=(DataGridRowGroupSlotInfo, DataGridRowGroupSlotInfo)
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html#Avalonia_Controls_DataGridRowGroupSlotInfo_op_Inequality_Avalonia_Controls_DataGridRowGroupSlotInfo_Avalonia_Controls_DataGridRowGroupSlotInfo_
+  commentId: M:Avalonia.Controls.DataGridRowGroupSlotInfo.op_Inequality(Avalonia.Controls.DataGridRowGroupSlotInfo,Avalonia.Controls.DataGridRowGroupSlotInfo)
+  name.vb: <>(DataGridRowGroupSlotInfo, DataGridRowGroupSlotInfo)
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo.operator !=(Avalonia.Controls.DataGridRowGroupSlotInfo, Avalonia.Controls.DataGridRowGroupSlotInfo)
+  fullName.vb: Avalonia.Controls.DataGridRowGroupSlotInfo.<>(Avalonia.Controls.DataGridRowGroupSlotInfo, Avalonia.Controls.DataGridRowGroupSlotInfo)
+  nameWithType: DataGridRowGroupSlotInfo.operator !=(DataGridRowGroupSlotInfo, DataGridRowGroupSlotInfo)
+  nameWithType.vb: DataGridRowGroupSlotInfo.<>(DataGridRowGroupSlotInfo, DataGridRowGroupSlotInfo)
+- uid: Avalonia.Controls.DataGridRowGroupSlotInfo.op_Inequality*
+  name: operator !=
+  href: api/Avalonia.Controls.DataGridRowGroupSlotInfo.html#Avalonia_Controls_DataGridRowGroupSlotInfo_op_Inequality_
+  commentId: Overload:Avalonia.Controls.DataGridRowGroupSlotInfo.op_Inequality
+  isSpec: "True"
+  name.vb: <>
+  fullName: Avalonia.Controls.DataGridRowGroupSlotInfo.operator !=
+  fullName.vb: Avalonia.Controls.DataGridRowGroupSlotInfo.<>
+  nameWithType: DataGridRowGroupSlotInfo.operator !=
+  nameWithType.vb: DataGridRowGroupSlotInfo.<>
 - uid: Avalonia.Controls.DataGridRowRealizationContext
   name: DataGridRowRealizationContext
   href: api/Avalonia.Controls.DataGridRowRealizationContext.html
@@ -65388,6 +67151,28 @@ references:
   isSpec: "True"
   fullName: Avalonia.Controls.IDataGridCellDrawOperationMeasureProvider.TryMeasure
   nameWithType: IDataGridCellDrawOperationMeasureProvider.TryMeasure
+- uid: Avalonia.Controls.IDataGridCellMergeProvider
+  name: IDataGridCellMergeProvider
+  href: api/Avalonia.Controls.IDataGridCellMergeProvider.html
+  commentId: T:Avalonia.Controls.IDataGridCellMergeProvider
+  fullName: Avalonia.Controls.IDataGridCellMergeProvider
+  nameWithType: IDataGridCellMergeProvider
+- uid: Avalonia.Controls.IDataGridCellMergeProvider.TryGetCellSpan(Avalonia.Controls.DataGrid,System.Int32,System.Int32,Avalonia.Controls.DataGridCellSpan@)
+  name: TryGetCellSpan(DataGrid, int, int, out DataGridCellSpan)
+  href: api/Avalonia.Controls.IDataGridCellMergeProvider.html#Avalonia_Controls_IDataGridCellMergeProvider_TryGetCellSpan_Avalonia_Controls_DataGrid_System_Int32_System_Int32_Avalonia_Controls_DataGridCellSpan__
+  commentId: M:Avalonia.Controls.IDataGridCellMergeProvider.TryGetCellSpan(Avalonia.Controls.DataGrid,System.Int32,System.Int32,Avalonia.Controls.DataGridCellSpan@)
+  name.vb: TryGetCellSpan(DataGrid, Integer, Integer, DataGridCellSpan)
+  fullName: Avalonia.Controls.IDataGridCellMergeProvider.TryGetCellSpan(Avalonia.Controls.DataGrid, int, int, out Avalonia.Controls.DataGridCellSpan)
+  fullName.vb: Avalonia.Controls.IDataGridCellMergeProvider.TryGetCellSpan(Avalonia.Controls.DataGrid, Integer, Integer, Avalonia.Controls.DataGridCellSpan)
+  nameWithType: IDataGridCellMergeProvider.TryGetCellSpan(DataGrid, int, int, out DataGridCellSpan)
+  nameWithType.vb: IDataGridCellMergeProvider.TryGetCellSpan(DataGrid, Integer, Integer, DataGridCellSpan)
+- uid: Avalonia.Controls.IDataGridCellMergeProvider.TryGetCellSpan*
+  name: TryGetCellSpan
+  href: api/Avalonia.Controls.IDataGridCellMergeProvider.html#Avalonia_Controls_IDataGridCellMergeProvider_TryGetCellSpan_
+  commentId: Overload:Avalonia.Controls.IDataGridCellMergeProvider.TryGetCellSpan
+  isSpec: "True"
+  fullName: Avalonia.Controls.IDataGridCellMergeProvider.TryGetCellSpan
+  nameWithType: IDataGridCellMergeProvider.TryGetCellSpan
 - uid: Avalonia.Controls.IDataGridClipboardExporter
   name: IDataGridClipboardExporter
   href: api/Avalonia.Controls.IDataGridClipboardExporter.html
@@ -67818,6 +69603,18 @@ references:
   isSpec: "True"
   fullName: Avalonia.Controls.IDataGridSummaryState.Reset
   nameWithType: IDataGridSummaryState.Reset
+- uid: Avalonia.Controls.INotifyCellMergeChanged
+  name: INotifyCellMergeChanged
+  href: api/Avalonia.Controls.INotifyCellMergeChanged.html
+  commentId: T:Avalonia.Controls.INotifyCellMergeChanged
+  fullName: Avalonia.Controls.INotifyCellMergeChanged
+  nameWithType: INotifyCellMergeChanged
+- uid: Avalonia.Controls.INotifyCellMergeChanged.CellMergesChanged
+  name: CellMergesChanged
+  href: api/Avalonia.Controls.INotifyCellMergeChanged.html#Avalonia_Controls_INotifyCellMergeChanged_CellMergesChanged
+  commentId: E:Avalonia.Controls.INotifyCellMergeChanged.CellMergesChanged
+  fullName: Avalonia.Controls.INotifyCellMergeChanged.CellMergesChanged
+  nameWithType: INotifyCellMergeChanged.CellMergesChanged
 - uid: Avalonia.Controls.JsonClipboardExporter
   name: JsonClipboardExporter
   href: api/Avalonia.Controls.JsonClipboardExporter.html

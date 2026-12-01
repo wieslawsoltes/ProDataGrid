@@ -105,7 +105,7 @@ individual row heights for more accurate scrolling with variable height rows.</p
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Avalonia.Controls.DataGrid.html">DataGrid</a></dt>
-      <dd><p>Clipboard operations</p>
+      <dd><p>Cell merging / spanning support for <a class="xref" href="Avalonia.Controls.DataGrid.html">DataGrid</a>.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -199,6 +199,11 @@ for triggering actions (e.g., Delete, Edit, View) per row.</p>
 </dd>
     </dl>
     <dl class="jumplist">
+      <dt><a class="xref" href="Avalonia.Controls.DataGridCellMergeModel.html">DataGridCellMergeModel</a></dt>
+      <dd><p>Default mutable <a class="xref" href="Avalonia.Controls.IDataGridCellMergeProvider.html">IDataGridCellMergeProvider</a> storing disjoint rectangular cell spans.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
       <dt><a class="xref" href="Avalonia.Controls.DataGridCellPointerPressedEventArgs.html">DataGridCellPointerPressedEventArgs</a></dt>
       <dd><p>Provides information after the cell has been pressed.</p>
 </dd>
@@ -285,6 +290,16 @@ for triggering actions (e.g., Delete, Edit, View) per row.</p>
     <dl class="jumplist">
       <dt><a class="xref" href="Avalonia.Controls.DataGridColumnHeaderClickEventArgs.html">DataGridColumnHeaderClickEventArgs</a></dt>
       <dd><p>Provides data for DataGrid column header click events.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.html">DataGridColumnHeaderDragCompletedEventArgs</a></dt>
+      <dd><p>Provides data for the <a class="xref" href="Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_ColumnHeaderDragCompleted">ColumnHeaderDragCompleted</a> event.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.html">DataGridColumnHeaderDragStartedEventArgs</a></dt>
+      <dd><p>Provides data for the <a class="xref" href="Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_ColumnHeaderDragStarted">ColumnHeaderDragStarted</a> event.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -1251,6 +1266,13 @@ Structs
 </dd>
     </dl>
     <dl class="jumplist">
+      <dt><a class="xref" href="Avalonia.Controls.DataGridCellSpan.html">DataGridCellSpan</a></dt>
+      <dd><p>Represents a rectangular merged cell region in a <a class="xref" href="Avalonia.Controls.DataGrid.html">DataGrid</a>'s current view coordinates.
+Row indices refer to zero-based data row indices; column indices refer to zero-based indices
+in <a class="xref" href="Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_Columns">Columns</a> (or contiguous display-order offsets starting from the anchor column).</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
       <dt><a class="xref" href="Avalonia.Controls.DataGridClipboardCellContent.html">DataGridClipboardCellContent</a></dt>
       <dd><p>This structure encapsulate the cell information necessary when clipboard content is prepared.</p>
 </dd>
@@ -1366,6 +1388,11 @@ Structs
 </dd>
     </dl>
     <dl class="jumplist">
+      <dt><a class="xref" href="Avalonia.Controls.DataGridRowGroupSlotInfo.html">DataGridRowGroupSlotInfo</a></dt>
+      <dd><p>Represents a read-only snapshot of a row group's slot metadata in a <a class="xref" href="Avalonia.Controls.DataGrid.html">DataGrid</a>.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
       <dt><a class="xref" href="Avalonia.Controls.DataGridRowRealizationContext.html">DataGridRowRealizationContext</a></dt>
       <dd><p>Describes a row container realization request.</p>
 </dd>
@@ -1397,6 +1424,11 @@ Interfaces
     <dl class="jumplist">
       <dt><a class="xref" href="Avalonia.Controls.IDataGridCellDrawOperationMeasureProvider.html">IDataGridCellDrawOperationMeasureProvider</a></dt>
       <dd></dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Avalonia.Controls.IDataGridCellMergeProvider.html">IDataGridCellMergeProvider</a></dt>
+      <dd><p>Supplies merged cell span definitions for a <a class="xref" href="Avalonia.Controls.DataGrid.html">DataGrid</a> in its current view coordinates.</p>
+</dd>
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Avalonia.Controls.IDataGridClipboardExporter.html">IDataGridClipboardExporter</a></dt>
@@ -1610,6 +1642,12 @@ Implementations own any dynamic-shape inspection and must return explicit access
       <dd><p>State object for incremental summary calculations.</p>
 </dd>
     </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Avalonia.Controls.INotifyCellMergeChanged.html">INotifyCellMergeChanged</a></dt>
+      <dd><p>Optional change notification interface implemented by <a class="xref" href="Avalonia.Controls.IDataGridCellMergeProvider.html">IDataGridCellMergeProvider</a> instances
+that can mutate spans dynamically at runtime.</p>
+</dd>
+    </dl>
     <h3 id="enums">
 Enums
 </h3>
@@ -1631,6 +1669,17 @@ Enums
     <dl class="jumplist">
       <dt><a class="xref" href="Avalonia.Controls.DataGridAggregateType.html">DataGridAggregateType</a></dt>
       <dd><p>Specifies the type of aggregate function for a column summary.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Avalonia.Controls.DataGridCellMergeDirection.html">DataGridCellMergeDirection</a></dt>
+      <dd><p>Specifies the directions in which adjacent equal cell values are automatically merged
+when <a class="xref" href="Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_CellMergeMode">CellMergeMode</a> is <a class="xref" href="Avalonia.Controls.DataGridCellMergeMode.html#Avalonia_Controls_DataGridCellMergeMode_AdjacentEqualValues">AdjacentEqualValues</a>.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Avalonia.Controls.DataGridCellMergeMode.html">DataGridCellMergeMode</a></dt>
+      <dd><p>Controls how cells are merged (spanned across rows and/or columns) in a <a class="xref" href="Avalonia.Controls.DataGrid.html">DataGrid</a>.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -1657,6 +1706,11 @@ Enums
     <dl class="jumplist">
       <dt><a class="xref" href="Avalonia.Controls.DataGridColumnDragHandle.html">DataGridColumnDragHandle</a></dt>
       <dd></dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Avalonia.Controls.DataGridColumnHeaderDragMode.html">DataGridColumnHeaderDragMode</a></dt>
+      <dd><p>Identifies the kind of interactive drag currently active on a <a class="xref" href="Avalonia.Controls.DataGridColumnHeader.html">DataGridColumnHeader</a>.</p>
+</dd>
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Avalonia.Controls.DataGridCustomDrawingMode.html">DataGridCustomDrawingMode</a></dt>

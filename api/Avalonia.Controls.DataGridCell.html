@@ -99,7 +99,7 @@ Class DataGridCell  <a class="header-action link-secondary" title="View source" 
 
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">[TemplatePart(&quot;PART_RightGridLine&quot;, typeof(Rectangle))]
-[PseudoClasses(new string[] { &quot;:selected&quot;, &quot;:row-selected&quot;, &quot;:cell-selected&quot;, &quot;:current&quot;, &quot;:edited&quot;, &quot;:invalid&quot;, &quot;:warning&quot;, &quot;:info&quot;, &quot;:focus&quot;, &quot;:searchmatch&quot;, &quot;:searchcurrent&quot; })]
+[PseudoClasses(new string[] { &quot;:selected&quot;, &quot;:row-selected&quot;, &quot;:cell-selected&quot;, &quot;:current&quot;, &quot;:edited&quot;, &quot;:invalid&quot;, &quot;:warning&quot;, &quot;:info&quot;, &quot;:focus&quot;, &quot;:searchmatch&quot;, &quot;:searchcurrent&quot;, &quot;:merged&quot;, &quot;:merged-covered&quot; })]
 public class DataGridCell : ContentControl, INotifyPropertyChanged, IDataContextProvider, ILogical, IThemeVariantHost, IResourceHost, IResourceNode, IStyleHost, ISetLogicalParent, ISetInheritanceParent, ISupportInitialize, INamed, IInputElement, IDataTemplateHost, ISetterValue</code></pre>
   </div>
 
@@ -1463,6 +1463,102 @@ public class DataGridCell : ContentControl, INotifyPropertyChanged, IDataContext
 </h2>
 
 
+  <a id="Avalonia_Controls_DataGridCell_ColumnSpan_" data-uid="Avalonia.Controls.DataGridCell.ColumnSpan*"></a>
+
+  <h3 id="Avalonia_Controls_DataGridCell_ColumnSpan" data-uid="Avalonia.Controls.DataGridCell.ColumnSpan">
+  ColumnSpan
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridCell.CellMerging.cs/#L33"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the number of columns spanned by this cell (1 when not horizontally merged).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int ColumnSpan { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Avalonia_Controls_DataGridCell_IsMergedCell_" data-uid="Avalonia.Controls.DataGridCell.IsMergedCell*"></a>
+
+  <h3 id="Avalonia_Controls_DataGridCell_IsMergedCell" data-uid="Avalonia.Controls.DataGridCell.IsMergedCell">
+  IsMergedCell
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridCell.CellMerging.cs/#L38"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets a value indicating whether this cell is currently rendered as a merged cell spanning multiple rows or columns.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsMergedCell { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Avalonia_Controls_DataGridCell_IsMergedCoveredCell_" data-uid="Avalonia.Controls.DataGridCell.IsMergedCoveredCell*"></a>
+
+  <h3 id="Avalonia_Controls_DataGridCell_IsMergedCoveredCell" data-uid="Avalonia.Controls.DataGridCell.IsMergedCoveredCell">
+  IsMergedCoveredCell
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridCell.CellMerging.cs/#L46"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets a value indicating whether this cell is currently covered (hidden) by another merged cell's span.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsMergedCoveredCell { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
   <a id="Avalonia_Controls_DataGridCell_IsValid_" data-uid="Avalonia.Controls.DataGridCell.IsValid*"></a>
 
   <h3 id="Avalonia_Controls_DataGridCell_IsValid" data-uid="Avalonia.Controls.DataGridCell.IsValid">
@@ -1484,6 +1580,72 @@ public class DataGridCell : ContentControl, INotifyPropertyChanged, IDataContext
   <h4 class="section">Property Value</h4>
   <dl class="parameters">
     <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Avalonia_Controls_DataGridCell_MergedAnchorColumnIndex_" data-uid="Avalonia.Controls.DataGridCell.MergedAnchorColumnIndex*"></a>
+
+  <h3 id="Avalonia_Controls_DataGridCell_MergedAnchorColumnIndex" data-uid="Avalonia.Controls.DataGridCell.MergedAnchorColumnIndex">
+  MergedAnchorColumnIndex
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridCell.CellMerging.cs/#L62"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the zero-based anchor user column index of the merged span containing this cell,
+or this cell's own column index when not merged.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int MergedAnchorColumnIndex { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Avalonia_Controls_DataGridCell_MergedAnchorRowIndex_" data-uid="Avalonia.Controls.DataGridCell.MergedAnchorRowIndex*"></a>
+
+  <h3 id="Avalonia_Controls_DataGridCell_MergedAnchorRowIndex" data-uid="Avalonia.Controls.DataGridCell.MergedAnchorRowIndex">
+  MergedAnchorRowIndex
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridCell.CellMerging.cs/#L53"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the zero-based anchor data row index of the merged span containing this cell,
+or this cell's own row index when not merged.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int MergedAnchorRowIndex { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
     <dd></dd>
   </dl>
 
@@ -1548,6 +1710,38 @@ public class DataGridCell : ContentControl, INotifyPropertyChanged, IDataContext
   <h4 class="section">Property Value</h4>
   <dl class="parameters">
     <dt><a class="xref" href="Avalonia.Controls.DataGridRow.html">DataGridRow</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Avalonia_Controls_DataGridCell_RowSpan_" data-uid="Avalonia.Controls.DataGridCell.RowSpan*"></a>
+
+  <h3 id="Avalonia_Controls_DataGridCell_RowSpan" data-uid="Avalonia.Controls.DataGridCell.RowSpan">
+  RowSpan
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridCell.CellMerging.cs/#L28"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the number of rows spanned by this cell (1 when not vertically merged).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int RowSpan { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
     <dd></dd>
   </dl>
 

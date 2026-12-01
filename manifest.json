@@ -392,7 +392,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Avalonia.Controls.DataGrid",
-      "Summary": "<p sourcefile=\"api/Avalonia.Controls.DataGrid.yml\" sourcestartlinenumber=\"1\">Clipboard operations</p>\n"
+      "Summary": "<p sourcefile=\"api/Avalonia.Controls.DataGrid.yml\" sourcestartlinenumber=\"1\">Cell merging / spanning support for <xref href=\"Avalonia.Controls.DataGrid\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -774,6 +774,48 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/Avalonia.Controls.DataGridCellMergeDirection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Avalonia.Controls.DataGridCellMergeDirection.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Avalonia.Controls.DataGridCellMergeDirection",
+      "Summary": "<p sourcefile=\"api/Avalonia.Controls.DataGridCellMergeDirection.yml\" sourcestartlinenumber=\"1\">Specifies the directions in which adjacent equal cell values are automatically merged\nwhen <xref href=\"Avalonia.Controls.DataGrid.CellMergeMode\" data-throw-if-not-resolved=\"false\"></xref> is <xref href=\"Avalonia.Controls.DataGridCellMergeMode.AdjacentEqualValues\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Avalonia.Controls.DataGridCellMergeMode.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Avalonia.Controls.DataGridCellMergeMode.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Avalonia.Controls.DataGridCellMergeMode",
+      "Summary": "<p sourcefile=\"api/Avalonia.Controls.DataGridCellMergeMode.yml\" sourcestartlinenumber=\"1\">Controls how cells are merged (spanned across rows and/or columns) in a <xref href=\"Avalonia.Controls.DataGrid\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Avalonia.Controls.DataGridCellMergeModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Avalonia.Controls.DataGridCellMergeModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Avalonia.Controls.DataGridCellMergeModel",
+      "Summary": "<p sourcefile=\"api/Avalonia.Controls.DataGridCellMergeModel.yml\" sourcestartlinenumber=\"1\">Default mutable <xref href=\"Avalonia.Controls.IDataGridCellMergeProvider\" data-throw-if-not-resolved=\"false\"></xref> storing disjoint rectangular cell spans.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/Avalonia.Controls.DataGridCellPointerPressedEventArgs.yml",
       "output": {
         ".html": {
@@ -813,6 +855,20 @@
       "IsMRef": true,
       "Title": "Avalonia.Controls.DataGridCellRealizationContext",
       "Summary": "<p sourcefile=\"api/Avalonia.Controls.DataGridCellRealizationContext.yml\" sourcestartlinenumber=\"1\">Describes a cell container realization request.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Avalonia.Controls.DataGridCellSpan.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Avalonia.Controls.DataGridCellSpan.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Avalonia.Controls.DataGridCellSpan",
+      "Summary": "<p sourcefile=\"api/Avalonia.Controls.DataGridCellSpan.yml\" sourcestartlinenumber=\"1\">Represents a rectangular merged cell region in a <xref href=\"Avalonia.Controls.DataGrid\" data-throw-if-not-resolved=\"false\"></xref>'s current view coordinates.\nRow indices refer to zero-based data row indices; column indices refer to zero-based indices\nin <xref href=\"Avalonia.Controls.DataGrid.Columns\" data-throw-if-not-resolved=\"false\"></xref> (or contiguous display-order offsets starting from the anchor column).</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1233,6 +1289,48 @@
       "IsMRef": true,
       "Title": "Avalonia.Controls.DataGridColumnHeaderClickEventArgs",
       "Summary": "<p sourcefile=\"api/Avalonia.Controls.DataGridColumnHeaderClickEventArgs.yml\" sourcestartlinenumber=\"1\">Provides data for DataGrid column header click events.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs",
+      "Summary": "<p sourcefile=\"api/Avalonia.Controls.DataGridColumnHeaderDragCompletedEventArgs.yml\" sourcestartlinenumber=\"1\">Provides data for the <xref href=\"Avalonia.Controls.DataGrid.ColumnHeaderDragCompleted\" data-throw-if-not-resolved=\"false\"></xref> event.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Avalonia.Controls.DataGridColumnHeaderDragMode.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Avalonia.Controls.DataGridColumnHeaderDragMode.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Avalonia.Controls.DataGridColumnHeaderDragMode",
+      "Summary": "<p sourcefile=\"api/Avalonia.Controls.DataGridColumnHeaderDragMode.yml\" sourcestartlinenumber=\"1\">Identifies the kind of interactive drag currently active on a <xref href=\"Avalonia.Controls.DataGridColumnHeader\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs",
+      "Summary": "<p sourcefile=\"api/Avalonia.Controls.DataGridColumnHeaderDragStartedEventArgs.yml\" sourcestartlinenumber=\"1\">Provides data for the <xref href=\"Avalonia.Controls.DataGrid.ColumnHeaderDragStarted\" data-throw-if-not-resolved=\"false\"></xref> event.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -6598,6 +6696,20 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/Avalonia.Controls.DataGridRowGroupSlotInfo.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Avalonia.Controls.DataGridRowGroupSlotInfo.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Avalonia.Controls.DataGridRowGroupSlotInfo",
+      "Summary": "<p sourcefile=\"api/Avalonia.Controls.DataGridRowGroupSlotInfo.yml\" sourcestartlinenumber=\"1\">Represents a read-only snapshot of a row group's slot metadata in a <xref href=\"Avalonia.Controls.DataGrid\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/Avalonia.Controls.DataGridRowRealizationContext.yml",
       "output": {
         ".html": {
@@ -7956,6 +8068,20 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/Avalonia.Controls.IDataGridCellMergeProvider.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Avalonia.Controls.IDataGridCellMergeProvider.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Avalonia.Controls.IDataGridCellMergeProvider",
+      "Summary": "<p sourcefile=\"api/Avalonia.Controls.IDataGridCellMergeProvider.yml\" sourcestartlinenumber=\"1\">Supplies merged cell span definitions for a <xref href=\"Avalonia.Controls.DataGrid\" data-throw-if-not-resolved=\"false\"></xref> in its current view coordinates.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/Avalonia.Controls.IDataGridClipboardExporter.yml",
       "output": {
         ".html": {
@@ -8555,6 +8681,20 @@
       "IsMRef": true,
       "Title": "Avalonia.Controls.IDataGridSummaryState",
       "Summary": "<p sourcefile=\"api/Avalonia.Controls.IDataGridSummaryState.yml\" sourcestartlinenumber=\"1\">State object for incremental summary calculations.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Avalonia.Controls.INotifyCellMergeChanged.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Avalonia.Controls.INotifyCellMergeChanged.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Avalonia.Controls.INotifyCellMergeChanged",
+      "Summary": "<p sourcefile=\"api/Avalonia.Controls.INotifyCellMergeChanged.yml\" sourcestartlinenumber=\"1\">Optional change notification interface implemented by <xref href=\"Avalonia.Controls.IDataGridCellMergeProvider\" data-throw-if-not-resolved=\"false\"></xref> instances\nthat can mutate spans dynamically at runtime.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -12633,6 +12773,16 @@
     },
     {
       "type": "Conceptual",
+      "source_relative_path": "articles/cell-merging.md",
+      "output": {
+        ".html": {
+          "relative_path": "articles/cell-merging.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
       "source_relative_path": "articles/cell-template-reuse.md",
       "output": {
         ".html": {
@@ -13727,6 +13877,16 @@
       "output": {
         ".html": {
           "relative_path": "articles/selection-model-end-to-end.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "articles/slots-and-drag-api.md",
+      "output": {
+        ".html": {
+          "relative_path": "articles/slots-and-drag-api.html"
         }
       },
       "version": ""
