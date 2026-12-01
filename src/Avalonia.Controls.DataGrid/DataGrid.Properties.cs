@@ -815,6 +815,25 @@ internal
         }
 
         /// <summary>
+        /// Identifies the <see cref="RowGroupSublevelIndent"/> property.
+        /// </summary>
+        public static readonly StyledProperty<double> RowGroupSublevelIndentProperty =
+            AvaloniaProperty.Register<DataGrid, double>(
+                nameof(RowGroupSublevelIndent),
+                defaultValue: DATAGRID_defaultRowGroupSublevelIndent,
+                validate: value => !double.IsNaN(value) && !double.IsInfinity(value) && value >= 0);
+
+        /// <summary>
+        /// Gets or sets the indent of each grouping level: the width the row group spacer column
+        /// adds per level, before any row group header has been shown.
+        /// </summary>
+        public double RowGroupSublevelIndent
+        {
+            get { return GetValue(RowGroupSublevelIndentProperty); }
+            set { SetValue(RowGroupSublevelIndentProperty, value); }
+        }
+
+        /// <summary>
         /// Defines the <see cref="IsScrollInertiaEnabled"/> property.
         /// </summary>
         public static readonly AttachedProperty<bool> IsScrollInertiaEnabledProperty =
@@ -994,6 +1013,44 @@ internal
         {
             get { return GetValue(SelectionUnitProperty); }
             set { SetValue(SelectionUnitProperty, value); }
+        }
+
+        /// <summary>
+        /// Identifies the <see cref="TrackSelectedCellsByItem"/> property.
+        /// </summary>
+#if !DATAGRID_INTERNAL
+        public
+#else
+        internal
+#endif
+        static readonly StyledProperty<bool> TrackSelectedCellsByItemProperty =
+            AvaloniaProperty.Register<DataGrid, bool>(nameof(TrackSelectedCellsByItem));
+
+        /// <summary>
+        /// Gets or sets whether selected cells follow their row item instead of their row index.
+        /// When <c>true</c>, the <see cref="DataGridCellInfo.RowIndex"/> of a selected cell reports
+        /// the current row of its item, and inserting, removing, moving or sorting rows no longer
+        /// rewrites the selected cells or raises <see cref="SelectedCellsChanged"/> for cells that only
+        /// moved; cells only leave the selection when their row leaves the view. When <c>false</c>
+        /// (the default), selected cells are kept by row index and every row change that moves a selected
+        /// cell reports it with its new row index.
+        /// </summary>
+        /// <remarks>
+        /// Rows are identified by item reference (value-type items by value). A selected cell whose item is
+        /// shown by more than one row cannot follow its item, so as soon as the cell selection includes such
+        /// an item (a cell is selected in one of those rows, or a row change shows a selected item again),
+        /// the selected cells are kept by row index, exactly as when this property is <c>false</c>, until
+        /// the cell selection is cleared. Each of those rows then has its own cells.
+        /// </remarks>
+#if !DATAGRID_INTERNAL
+        public
+#else
+        internal
+#endif
+        bool TrackSelectedCellsByItem
+        {
+            get { return GetValue(TrackSelectedCellsByItemProperty); }
+            set { SetValue(TrackSelectedCellsByItemProperty, value); }
         }
 
         /// <summary>
@@ -1196,6 +1253,25 @@ internal
         {
             get { return GetValue(AutoExpandSelectedItemProperty); }
             set { SetValue(AutoExpandSelectedItemProperty, value); }
+        }
+
+        /// <summary>
+        /// Gets or sets whether the grid selects the current item when a new
+        /// <see cref="IDataGridCollectionView"/> is assigned to <see cref="ItemsSource"/>.
+        /// </summary>
+        public static readonly StyledProperty<bool> AutoSelectCurrentItemOnItemsSourceChangeProperty =
+            AvaloniaProperty.Register<DataGrid, bool>(
+                nameof(AutoSelectCurrentItemOnItemsSourceChange),
+                defaultValue: true);
+
+        /// <summary>
+        /// Gets or sets whether the grid selects the current item when a new
+        /// <see cref="IDataGridCollectionView"/> is assigned to <see cref="ItemsSource"/>.
+        /// </summary>
+        public bool AutoSelectCurrentItemOnItemsSourceChange
+        {
+            get { return GetValue(AutoSelectCurrentItemOnItemsSourceChangeProperty); }
+            set { SetValue(AutoSelectCurrentItemOnItemsSourceChangeProperty, value); }
         }
 
         private int _selectedIndex = -1;
@@ -1740,13 +1816,16 @@ internal
         IDataGridCollectionView CollectionView =>
             DataConnection.CollectionView;
 
+        // Estimators keep per-grid state, so no grid uses this instance: EffectiveRowHeightEstimator replaces it with the grid's own.
+        private static readonly AdvancedRowHeightEstimator SharedDefaultRowHeightEstimator = new AdvancedRowHeightEstimator();
+
         /// <summary>
         /// Identifies the RowHeightEstimator dependency property.
         /// </summary>
         public static readonly StyledProperty<IDataGridRowHeightEstimator> RowHeightEstimatorProperty =
             AvaloniaProperty.Register<DataGrid, IDataGridRowHeightEstimator>(
                 nameof(RowHeightEstimator),
-                defaultValue: new AdvancedRowHeightEstimator());
+                defaultValue: SharedDefaultRowHeightEstimator);
 
         /// <summary>
         /// Gets or sets the row height estimator used for scroll calculations.

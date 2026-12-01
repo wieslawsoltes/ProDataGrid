@@ -286,7 +286,7 @@ internal
             {
                 var arrangedConstraint = new Size(
                     double.IsInfinity(originalConstraint.Width) ? originalConstraint.Width : viewport.Width,
-                    double.IsInfinity(originalConstraint.Height) && MatchesDesiredHeight(viewport.Height)
+                    !AreScrollInfoSizeClose(originalConstraint.Height, viewport.Height) && MatchesDesiredHeight(viewport.Height)
                         ? originalConstraint.Height
                         : viewport.Height);
                 _arrangedMeasureSize = AreClose(originalConstraint, arrangedConstraint) ? null : arrangedConstraint;
@@ -305,9 +305,21 @@ internal
                     !AreScrollInfoSizeClose(measuredHeight, effectiveRowsHeight);
                 if (widthChanged || heightChanged)
                 {
-                    OwningGrid.RowsPresenterAvailableSize = viewport;
-                    DataGridDiagnostics.RecordRowsArrangeMeasureInvalidated();
-                    InvalidateMeasure();
+                    var contentSizedShorterThanMeasured = heightChanged && !widthChanged &&
+                        !double.IsInfinity(measuredHeight) &&
+                        effectiveRowsHeight + threshold < measuredHeight;
+                    if (!contentSizedShorterThanMeasured)
+                    {
+                        OwningGrid.RowsPresenterAvailableSize = viewport;
+                    }
+
+                    // A presenter arranged at the height it measured measures the same again, and another measure would only repeat this arrange.
+                    var arrangedAtDesiredHeight = !widthChanged && AreScrollInfoSizeClose(DesiredSize.Height, effectiveRowsHeight);
+                    if (!arrangedAtDesiredHeight)
+                    {
+                        DataGridDiagnostics.RecordRowsArrangeMeasureInvalidated();
+                        InvalidateMeasure();
+                    }
                 }
             }
 

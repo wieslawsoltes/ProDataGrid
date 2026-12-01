@@ -123,7 +123,7 @@ internal
                     return fixedRowHeight * visibleSlotCount;
                 }
 
-                var estimator = RowHeightEstimator;
+                var estimator = EffectiveRowHeightEstimator;
                 double previousRowEstimate = estimator?.RowHeightEstimate ?? 0;
                 double previousDetailsEstimate = estimator?.RowDetailsHeightEstimate ?? 0;
 
@@ -137,10 +137,10 @@ internal
                     {
                         height = row.TargetHeight;
                         bool hasDetails = GetRowDetailsVisibility(displayedSlot);
-                        // Record with estimator - details height is already included in TargetHeight
                         if (estimator != null)
                         {
-                            estimator.RecordMeasuredHeight(displayedSlot, height, hasDetails, detailsHeight: 0);
+                            double rowHeight = hasDetails ? row.HeightWithoutDetails : height;
+                            estimator.RecordMeasuredHeight(displayedSlot, rowHeight, hasDetails, height - rowHeight);
                         }
                     }
                     else if (element is DataGridRowGroupHeader groupHeader)
@@ -463,7 +463,7 @@ internal
             object item = DataConnection.GetDataItem(rowIndex);
 
             // Notify the estimator about the insertion
-            RowHeightEstimator?.OnItemsInserted(slot, 1);
+            EffectiveRowHeightEstimator?.OnItemsInserted(slot, 1);
 
             // isCollapsed below is always false because we only use the method if we're not grouping
             InsertElementAt(slot, rowIndex, item, null/*DataGridRowGroupInfo*/, false /*isCollapsed*/);
@@ -476,7 +476,7 @@ internal
             Debug.Assert(count > 0);
 
             var slot = SlotFromRowIndex(rowIndex);
-            RowHeightEstimator?.OnItemsInserted(slot, count);
+            EffectiveRowHeightEstimator?.OnItemsInserted(slot, count);
 
             for (var offset = 0; offset < count; offset++)
             {
@@ -680,7 +680,7 @@ internal
                     ResetDisplayedRows();
                 }
 
-                RefreshRowGroupHeaders();
+                bool isGrouping = RefreshRowGroupHeaders();
 
                 // Update the CurrentSlot because it might have changed
                 if (recycleRows && DataConnection.CollectionView != null)
@@ -716,7 +716,7 @@ internal
                     }
                 }
 
-                EnsureRowGroupSpacerColumn();
+                EnsureRowGroupSpacerColumn(isGrouping);
 
                 var suppressPendingScrollHeight = IsScrollStateRestoreActive ||
                                                  (_restoredScrollSlot.HasValue && _restoredScrollSlot.Value == DisplayData.FirstScrollingSlot);
@@ -766,7 +766,7 @@ internal
             int slot = SlotFromRowIndex(rowIndex);
             
             // Notify the estimator about the removal
-            RowHeightEstimator?.OnItemsRemoved(slot, 1);
+            EffectiveRowHeightEstimator?.OnItemsRemoved(slot, 1);
             
             RemoveElementAt(slot, item, true);
             RequestPointerOverRefresh();
@@ -968,6 +968,10 @@ internal
             SetCurrentCellCore(-1, -1, commitEdit: false, endRowEdit: false);
             ClearRowSelection(resetAnchorSlot: true);
             UnloadElements(recycle);
+            if (recycle)
+            {
+                DisplayData.ReleaseRecycledRowDetailsOfRemovedItems(DataConnection);
+            }
 
             _showDetailsTable.Clear();
             SlotCount = 0;
@@ -1241,16 +1245,19 @@ internal
                     if (!isDisplayed)
                     {
                         // Estimate the height change if the slots aren't displayed.  If they are displayed, we can add real values
-                        var estimator = RowHeightEstimator;
+                        var estimator = EffectiveRowHeightEstimator;
                         if (estimator != null)
                         {
+                            var rowDetailsVisibilityMode = RowDetailsVisibilityMode;
+                            bool canHaveDetails = !_showDetailsTable.IsEmpty ||
+                                                  rowDetailsVisibilityMode != DataGridRowDetailsVisibilityMode.Collapsed;
                             // Use the estimator for per-slot height estimation
                             for (int slot = firstSlot; slot <= lastSlot; slot++)
                             {
                                 var rowGroupInfo = GetGroupInfoForSlot(slot);
                                 bool isGroupSlot = rowGroupInfo != null;
                                 int level = isGroupSlot ? rowGroupInfo.Level : 0;
-                                bool hasDetails = !isGroupSlot && GetRowDetailsVisibility(slot);
+                                bool hasDetails = canHaveDetails && !isGroupSlot && GetRowDetailsVisibility(slot, rowDetailsVisibilityMode);
                                 currentHeightChange += estimator.GetEstimatedHeight(slot, isGroupSlot, level, hasDetails);
                             }
                         }
@@ -1387,12 +1394,13 @@ internal
             IDataGridRowHeightEstimator estimator,
             int slot,
             double measuredHeight,
-            bool hasDetails)
+            bool hasDetails,
+            double detailsHeight)
         {
             double previousRowEstimate = estimator.RowHeightEstimate;
             double previousDetailsEstimate = estimator.RowDetailsHeightEstimate;
 
-            estimator.RecordMeasuredHeight(slot, measuredHeight, hasDetails, detailsHeight: 0);
+            estimator.RecordMeasuredHeight(slot, measuredHeight, hasDetails, detailsHeight);
 
             if (!MathUtilities.AreClose(previousRowEstimate, estimator.RowHeightEstimate) ||
                 !MathUtilities.AreClose(previousDetailsEstimate, estimator.RowDetailsHeightEstimate))
@@ -1453,9 +1461,12 @@ internal
         // Returns an estimate for the height of the slots between fromSlot and toSlot
         private double GetHeightEstimate(int fromSlot, int toSlot)
         {
-            var estimator = RowHeightEstimator;
+            var estimator = EffectiveRowHeightEstimator;
             if (estimator != null)
             {
+                var rowDetailsVisibilityMode = RowDetailsVisibilityMode;
+                bool canHaveDetails = !_showDetailsTable.IsEmpty ||
+                                      rowDetailsVisibilityMode != DataGridRowDetailsVisibilityMode.Collapsed;
                 double totalHeight = 0;
                 for (int slot = fromSlot; slot <= toSlot; slot++)
                 {
@@ -1464,7 +1475,7 @@ internal
                         var rowGroupInfo = GetGroupInfoForSlot(slot);
                         bool isGroupSlot = rowGroupInfo != null;
                         int level = isGroupSlot ? rowGroupInfo.Level : 0;
-                        bool hasDetails = !isGroupSlot && GetRowDetailsVisibility(slot);
+                        bool hasDetails = canHaveDetails && !isGroupSlot && GetRowDetailsVisibility(slot, rowDetailsVisibilityMode);
                         totalHeight += estimator.GetEstimatedHeight(slot, isGroupSlot, level, hasDetails);
                     }
                 }
@@ -1498,7 +1509,7 @@ internal
             }
             else
             {
-                var estimator = RowHeightEstimator;
+                var estimator = EffectiveRowHeightEstimator;
                 DataGridRowGroupInfo rowGroupInfo = GetGroupInfoForSlot(slot);
                 
                 if (estimator != null)
@@ -1605,6 +1616,10 @@ internal
                 {
                     _selectedItems.DeleteSlot(slotDeleted);
                 }
+                else
+                {
+                    _selectedItems.RemoveIndex(slotDeleted, null);
+                }
             }
             else if (IsGroupFooterSlot(slotDeleted))
             {
@@ -1615,6 +1630,10 @@ internal
                 if (_selectionModelAdapter == null)
                 {
                     _selectedItems.DeleteSlot(slotDeleted);
+                }
+                else
+                {
+                    _selectedItems.RemoveIndex(slotDeleted, null);
                 }
             }
             else
@@ -1627,6 +1646,10 @@ internal
                 if (_selectionModelAdapter == null)
                 {
                     _selectedItems.Delete(slotDeleted, itemDeleted);
+                }
+                else
+                {
+                    _selectedItems.RemoveIndex(slotDeleted, itemDeleted);
                 }
                 RowGroupHeadersTable.RemoveIndex(slotDeleted);
                 RowGroupFootersTable.RemoveIndex(slotDeleted);

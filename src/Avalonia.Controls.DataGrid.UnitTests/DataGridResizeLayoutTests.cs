@@ -172,6 +172,52 @@ public class DataGridResizeLayoutTests
     }
 
     [AvaloniaTheory]
+    [InlineData(DataGridTheme.Fluent, double.PositiveInfinity)]
+    [InlineData(DataGridTheme.Fluent, 360)]
+    [InlineData(DataGridTheme.FluentV2, double.PositiveInfinity)]
+    [InlineData(DataGridTheme.FluentV2, 360)]
+    public void Content_Sized_Grid_In_ScrollViewer_Settles_Without_A_Layout_Cycle(DataGridTheme theme, double maxHeight)
+    {
+        var grid = new DataGrid
+        {
+            AutoGenerateColumns = false,
+            ItemsSource = new[] { "Oslo", "Bergen" },
+            MaxHeight = maxHeight,
+        };
+        grid.Columns.Add(new DataGridTextColumn { Header = "City", Width = new DataGridLength(1, DataGridLengthUnitType.Star) });
+        var window = new Window
+        {
+            Width = 800,
+            Height = 600,
+            Content = new ScrollViewer { Content = new StackPanel { Children = { grid } } }
+        };
+        window.SetThemeStyles(theme);
+        var previousSink = Logger.Sink;
+        var log = new LayoutLogSink
+        {
+            Describe = () => $"grid={grid.Bounds}; measured={grid.RowsPresenterAvailableSize}"
+        };
+        Logger.Sink = log;
+        try
+        {
+            window.Show();
+            Assert.True(grid.TryFindResource(typeof(DataGrid), out var resource));
+            grid.Theme = Assert.IsType<ControlTheme>(resource);
+            window.UpdateLayout();
+            Dispatcher.UIThread.RunJobs();
+
+            var rows = grid.GetVisualDescendants().OfType<DataGridRow>().Count(row => row.IsVisible);
+            Assert.True(log.Cycles.Count == 0, string.Join(Environment.NewLine, log.Cycles));
+            Assert.Equal(2, rows);
+        }
+        finally
+        {
+            window.Close();
+            Logger.Sink = previousSink;
+        }
+    }
+
+    [AvaloniaTheory]
     [InlineData(DataGridTheme.Simple)]
     [InlineData(DataGridTheme.Fluent)]
     public void Legacy_Presenter_Uses_Parent_Measure_Constraint_After_A_Smaller_Arrange(DataGridTheme theme)

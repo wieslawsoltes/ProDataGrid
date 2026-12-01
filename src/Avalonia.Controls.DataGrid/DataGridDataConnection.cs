@@ -43,6 +43,9 @@ namespace Avalonia.Controls
         private IList _referenceIndexLookupList;
         private Dictionary<object, int> _referenceIndexLookup;
         private int _referenceIndexNullIndex = -1;
+        private int _referenceIndexLinearLookups;
+        private object _lastReferenceItem;
+        private int _lastReferenceIndex = -1;
 
         public DataGridDataConnection(DataGrid owner)
         {
@@ -134,6 +137,7 @@ namespace Avalonia.Controls
             {
                 _dataSource = value;
                 InvalidateReferenceIndexLookup();
+                _owner?.OnRowsChangedForSelectionOverlay(NotifyCollectionChangedAction.Reset);
                 // Because the DataSource is changing, we need to reset our cached values for DataType and DataProperties,
                 // which are dependent on the current DataSource
                 _dataType = null;
@@ -741,8 +745,8 @@ namespace Avalonia.Controls
                 return fastIndex;
             }
 
-            var cachedIndex = FindReferenceIndexWithCache(list, dataItem);
-            if (cachedIndex >= 0)
+            var cachedIndex = FindReferenceIndexWithCache(list, dataItem, out bool scanned);
+            if (cachedIndex >= 0 || scanned)
             {
                 return cachedIndex;
             }
@@ -794,8 +798,31 @@ namespace Avalonia.Controls
             return true;
         }
 
-        private int FindReferenceIndexWithCache(IList list, object dataItem)
+        private int FindReferenceIndexWithCache(IList list, object dataItem, out bool scanned)
         {
+            scanned = false;
+            if (!ReferenceEquals(_referenceIndexLookupList, list))
+            {
+                InvalidateReferenceIndexLookup();
+                _referenceIndexLookupList = list;
+            }
+
+            // Most live-source mutations are followed by only a handful of lookups.
+            // Delay the full table until repeated distinct queries justify its allocation.
+            if (_referenceIndexLookup == null && _referenceIndexLinearLookups < 16)
+            {
+                scanned = true;
+                if (_lastReferenceIndex >= 0 && ReferenceEquals(_lastReferenceItem, dataItem))
+                {
+                    return _lastReferenceIndex;
+                }
+
+                _referenceIndexLinearLookups++;
+                _lastReferenceItem = dataItem;
+                _lastReferenceIndex = FindReferenceIndexLinear(list, dataItem);
+                return _lastReferenceIndex;
+            }
+
             EnsureReferenceIndexLookup(list);
             if (dataItem == null)
             {
@@ -816,7 +843,7 @@ namespace Avalonia.Controls
                 return;
             }
 
-            var lookup = new Dictionary<object, int>(ReferenceEqualityComparer.Instance);
+            var lookup = new Dictionary<object, int>(list.Count, ReferenceEqualityComparer.Instance);
             var nullIndex = -1;
             for (var i = 0; i < list.Count; i++)
             {
@@ -866,6 +893,9 @@ namespace Avalonia.Controls
             _referenceIndexLookupList = null;
             _referenceIndexLookup = null;
             _referenceIndexNullIndex = -1;
+            _referenceIndexLinearLookups = 0;
+            _lastReferenceItem = null;
+            _lastReferenceIndex = -1;
         }
 
         /// <summary>
@@ -1035,7 +1065,14 @@ namespace Avalonia.Controls
 
             _owner.PrepareBuiltInCollectionViewMutationPreflight(
                 _owner.CaptureSelectionSnapshot(),
-                e.ProspectiveSource);
+                e.ProspectiveSource,
+                e.CollectionChange.Action switch
+                {
+                    NotifyCollectionChangedAction.Add => Array.Empty<object>(),
+                    NotifyCollectionChangedAction.Remove or NotifyCollectionChangedAction.Replace => e.CollectionChange.OldItems,
+                    _ => null
+                },
+                e.CollectionChange);
         }
 
         private void CollectionView_SourceMutationCompleted(
@@ -1232,8 +1269,14 @@ namespace Avalonia.Controls
         private void NotifyingDataSource_CollectionChanged(object sender, NotifyCollectionChangedEventArgs e)
         {
             InvalidateReferenceIndexLookup();
+            _owner.OnRowsChangedForSelectionOverlay(e.Action);
             if (IsHierarchicalItemsSource())
             {
+                if (CollectionView?.Filter != null)
+                {
+                    _owner.RecordFilteredHierarchicalViewChange(e);
+                }
+
                 return;
             }
 
@@ -1266,7 +1309,8 @@ namespace Avalonia.Controls
                         ? null
                         : _owner.TakeItemsSourceSelectionTransaction(
                             selectionSnapshot,
-                            CollectionView);
+                            CollectionView,
+                            e);
                 using var selectionCommit = selectionTransaction != null
                     ? _owner.BeginSelectionCommit()
                     : default;
@@ -1461,7 +1505,7 @@ namespace Avalonia.Controls
                         _owner.ApplyVisibleSelectionFromSelectionModel();
                         _owner.RestoreSelectionModelIndexes(pageSelectionIndexes);
                     }
-                    else
+                    else if (!_owner.SourceMutationKeepsRows)
                     {
                         _owner.RefreshSelectionFromModel();
                     }
@@ -1470,11 +1514,12 @@ namespace Avalonia.Controls
                 if (selectionTransaction == null &&
                     !_owner.IsSelectionModelSourceResetPreflightPending)
                 {
-                    _owner.RemapSelectedCellsToCurrentRows();
+                    _owner.RemapSelectedCellsToCurrentRows(e);
                 }
                 _owner.RequestSelectionOverlayRefresh();
 
                 _owner.CompleteItemsSourceSelectionTransaction(selectionTransaction);
+                _owner.RetargetSelectedCellColumns();
 
                 if (restoreSyncingSelectionModel)
                 {

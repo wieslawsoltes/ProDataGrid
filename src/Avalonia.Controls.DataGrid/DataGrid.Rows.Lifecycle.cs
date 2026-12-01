@@ -58,7 +58,7 @@ namespace Avalonia.Controls
             if (_suppressVerticalOffsetAdjustments == 0 && slot < DisplayData.FirstScrollingSlot - 1)
             {
                 // The element was added above our viewport so it pushes the VerticalOffset down
-                var estimator = RowHeightEstimator;
+                var estimator = EffectiveRowHeightEstimator;
                 double elementHeight;
                 
                 if (estimator != null)
@@ -190,10 +190,7 @@ namespace Avalonia.Controls
             // because it's dependent on the slots being correct with regards to grouping.
             RowGroupHeadersTable.InsertIndex(slotInserted);
             RowGroupFootersTable.InsertIndex(slotInserted);
-            if (_selectionModelAdapter == null)
-            {
-                _selectedItems.InsertIndex(slotInserted);
-            }
+            _selectedItems.InsertIndex(slotInserted);
 
             if (isCollapsed)
             {
@@ -255,6 +252,11 @@ namespace Avalonia.Controls
             {
                 // The element was removed beyond the viewport so we just need to update the tables
                 UpdateTablesForRemoval(slotDeleted, itemDeleted);
+            }
+
+            if (itemDeleted != null)
+            {
+                DisplayData.ReleaseRecycledRowDetails(itemDeleted);
             }
 
             // If a row was removed before the currently selected row, update its index
@@ -484,7 +486,8 @@ namespace Avalonia.Controls
 
             // Raise UnloadingRow regardless of whether the row will be recycled
             OnUnloadingRow(new DataGridRowEventArgs(dataGridRow));
-            bool recycleRow = CurrentSlot != dataGridRow.Index;
+            // The current row is not recycled, unless recycling keeps its loaded details for its item
+            bool recycleRow = CurrentSlot != dataGridRow.Index || dataGridRow.HasLoadedDetails;
 
             if (recycleRow)
             {
