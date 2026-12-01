@@ -3,12 +3,15 @@
 
 #nullable disable
 
+using System;
 using System.Globalization;
+using System.Runtime.CompilerServices;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Data;
 using Avalonia.Data.Converters;
 using Avalonia.Markup.Xaml.MarkupExtensions;
+using Avalonia.Markup.Xaml.MarkupExtensions.CompiledBindings;
 
 namespace Avalonia.Controls.Utils
 {
@@ -242,32 +245,113 @@ namespace Avalonia.Controls.Utils
             return false;
         }
 
+        private enum DirectReadPathKind
+        {
+            Direct,
+            WrappedHierarchyItem,
+            Unsupported
+        }
+
+        private sealed class CachedPathKind
+        {
+            public static readonly CachedPathKind Direct = new(DirectReadPathKind.Direct);
+            public static readonly CachedPathKind WrappedHierarchyItem = new(DirectReadPathKind.WrappedHierarchyItem);
+            public static readonly CachedPathKind Unsupported = new(DirectReadPathKind.Unsupported);
+
+            private CachedPathKind(DirectReadPathKind kind)
+            {
+                Kind = kind;
+            }
+
+            public DirectReadPathKind Kind { get; }
+
+            public static CachedPathKind FromKind(DirectReadPathKind kind)
+            {
+                return kind switch
+                {
+                    DirectReadPathKind.Direct => Direct,
+                    DirectReadPathKind.WrappedHierarchyItem => WrappedHierarchyItem,
+                    _ => Unsupported
+                };
+            }
+        }
+
+        private static readonly ConditionalWeakTable<CompiledBindingPath, CachedPathKind> s_compiledPathKinds = new();
+
         private static bool HasObservableDirectReadPath(
             BindingBase? binding,
             bool observesWrappedHierarchyItem,
             out bool requiresWrappedHierarchyItemObservation)
         {
             requiresWrappedHierarchyItemObservation = false;
-            var path = GetPath(binding);
-            if (string.IsNullOrWhiteSpace(path))
+            var kind = ClassifyDirectReadPath(binding);
+            if (kind == DirectReadPathKind.Direct)
             {
                 return true;
             }
 
-            path = path.Trim();
-            if (path.IndexOf('.') < 0 && path.IndexOf('[') < 0)
+            if (kind == DirectReadPathKind.WrappedHierarchyItem && observesWrappedHierarchyItem)
             {
+                requiresWrappedHierarchyItemObservation = true;
                 return true;
+            }
+
+            return false;
+        }
+
+        private static DirectReadPathKind ClassifyDirectReadPath(BindingBase? binding)
+        {
+            return binding switch
+            {
+                Binding avaloniaBinding => ClassifyDirectReadPath(avaloniaBinding.Path),
+                ReflectionBinding reflectionBinding => ClassifyDirectReadPath(reflectionBinding.Path),
+                CompiledBindingExtension compiledBindingExtension => ClassifyCompiledPath(compiledBindingExtension.Path),
+                CompiledBinding compiledBinding => ClassifyCompiledPath(compiledBinding.Path),
+                _ => DirectReadPathKind.Direct
+            };
+        }
+
+        private static DirectReadPathKind ClassifyCompiledPath(CompiledBindingPath? compiledPath)
+        {
+            if (compiledPath is null)
+            {
+                return DirectReadPathKind.Direct;
+            }
+
+            if (s_compiledPathKinds.TryGetValue(compiledPath, out var cached))
+            {
+                return cached.Kind;
+            }
+
+            var kind = ClassifyDirectReadPath(compiledPath.ToString());
+            s_compiledPathKinds.AddOrUpdate(compiledPath, CachedPathKind.FromKind(kind));
+            return kind;
+        }
+
+        private static DirectReadPathKind ClassifyDirectReadPath(string? path)
+        {
+            if (string.IsNullOrWhiteSpace(path))
+            {
+                return DirectReadPathKind.Direct;
+            }
+
+            var span = path.AsSpan().Trim();
+            if (span.IndexOf('.') < 0 && span.IndexOf('[') < 0)
+            {
+                return DirectReadPathKind.Direct;
             }
 
             const string wrappedItemPrefix = "Item.";
-            requiresWrappedHierarchyItemObservation = observesWrappedHierarchyItem &&
-                                                       path.StartsWith(
-                                                           wrappedItemPrefix,
-                                                           System.StringComparison.Ordinal) &&
-                                                       path.IndexOf('.', wrappedItemPrefix.Length) < 0 &&
-                                                       path.IndexOf('[', wrappedItemPrefix.Length) < 0;
-            return requiresWrappedHierarchyItemObservation;
+            if (span.StartsWith(wrappedItemPrefix.AsSpan(), StringComparison.Ordinal))
+            {
+                var remainder = span.Slice(wrappedItemPrefix.Length);
+                if (remainder.IndexOf('.') < 0 && remainder.IndexOf('[') < 0)
+                {
+                    return DirectReadPathKind.WrappedHierarchyItem;
+                }
+            }
+
+            return DirectReadPathKind.Unsupported;
         }
 
         public static bool SupportsDirectRawDataContextRead(BindingBase? binding)
