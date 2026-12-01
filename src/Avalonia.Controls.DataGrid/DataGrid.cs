@@ -624,6 +624,7 @@ internal
             IsEnabledProperty.Changed.AddClassHandler<DataGrid>((x, e) => x.DataGrid_IsEnabledChanged(e));
             Visual.IsVisibleProperty.Changed.AddClassHandler<DataGrid>((x, e) => x.OnIsVisibleChanged(e));
             AreRowGroupHeadersFrozenProperty.Changed.AddClassHandler<DataGrid>((x, e) => x.OnAreRowGroupHeadersFrozenChanged(e));
+            RowGroupSublevelIndentProperty.Changed.AddClassHandler<DataGrid>((x, e) => x.OnRowGroupSublevelIndentChanged(e));
             RowDetailsTemplateProperty.Changed.AddClassHandler<DataGrid>((x, e) => x.OnRowDetailsTemplateChanged(e));
             RowDetailsVisibilityModeProperty.Changed.AddClassHandler<DataGrid>((x, e) => x.OnRowDetailsVisibilityModeChanged(e));
             AutoGenerateColumnsProperty.Changed.AddClassHandler<DataGrid>((x, e) => x.OnAutoGenerateColumnsChanged(e));
@@ -1744,20 +1745,22 @@ internal
         }
 
         /// <summary>
-        /// Gets the effective row height estimator, creating a default one if none is set.
+        /// Gets the effective row height estimator, creating the grid's own default one on first use.
         /// </summary>
         internal IDataGridRowHeightEstimator EffectiveRowHeightEstimator
         {
             get
             {
                 var estimator = RowHeightEstimator;
-                if (estimator == null)
-                {
-                    // Use the internal estimates directly when no custom estimator is set
-                    return null;
-                }
-                return estimator;
+                return ReferenceEquals(estimator, SharedDefaultRowHeightEstimator) ? CreateOwnRowHeightEstimator() : estimator;
             }
+        }
+
+        private IDataGridRowHeightEstimator CreateOwnRowHeightEstimator()
+        {
+            var estimator = new AdvancedRowHeightEstimator();
+            SetCurrentValue(RowHeightEstimatorProperty, estimator);
+            return estimator;
         }
 
         /// <summary>
@@ -1769,7 +1772,7 @@ internal
             var oldEstimator = e.OldValue as IDataGridRowHeightEstimator;
             var newEstimator = e.NewValue as IDataGridRowHeightEstimator;
 
-            if (newEstimator != null)
+            if (newEstimator != null && !ReferenceEquals(newEstimator, SharedDefaultRowHeightEstimator))
             {
                 // Initialize the new estimator with current state
                 newEstimator.DefaultRowHeight = DATAGRID_defaultRowHeight;
@@ -1782,7 +1785,10 @@ internal
                 }
             }
 
-            if (!ReferenceEquals(oldEstimator, newEstimator) && _scrollStateManager.PendingRestore)
+            // No grid uses the shared default, so replacing it changes nothing a pending restore depends on.
+            if (!ReferenceEquals(oldEstimator, newEstimator) &&
+                !ReferenceEquals(oldEstimator, SharedDefaultRowHeightEstimator) &&
+                _scrollStateManager.PendingRestore)
             {
                 _scrollStateManager.Clear();
             }
@@ -3043,6 +3049,7 @@ internal
             if (DataConnection?.CollectionView != null)
             {
                 RefreshRowsAndColumns(clearRows: false);
+                _hierarchicalAdapter?.FilteredViewChanges?.Clear();
                 List<object> snapshot = _filteringSelectionSnapshot;
                 _filteringSelectionSnapshot = null;
                 if (snapshot != null)
@@ -3120,7 +3127,12 @@ internal
                 _pendingHierarchicalAnchorHint = null;
             }
 
-            var canApplyChanges = CanApplyHierarchicalFlattenedChanges(e);
+            // The flattened indexes count the nodes a filter hides, so a filtered view applies the
+            // row changes it reported itself instead.
+            var isFilteredView = DataConnection?.CollectionView is IDataGridCollectionView { Filter: not null, IsGrouping: false };
+            var canApplyChanges = isFilteredView
+                ? TryGetFilteredHierarchicalViewChanges(ref e) && (e.Changes.Count == 0 || CanApplyHierarchicalFlattenedChanges(e))
+                : CanApplyHierarchicalFlattenedChanges(e);
             var requiresBulkRefresh = canApplyChanges && RequiresHierarchicalBulkRefresh(e.Changes);
             var canApplyBulkSplice = requiresBulkRefresh && CanApplyHierarchicalBulkSplice(e.Changes, e.IndexMap);
             canApplyChanges = canApplyChanges && !requiresBulkRefresh;
@@ -3210,8 +3222,66 @@ internal
                 }
             }
 
+            if (isFilteredView)
+            {
+                _hierarchicalAdapter?.FilteredViewChanges?.Clear();
+            }
+
             OnCollectionChangedForSummaries(new NotifyCollectionChangedEventArgs(NotifyCollectionChangedAction.Reset));
             RaiseAutomationStructureChanged();
+        }
+
+        internal void RecordFilteredHierarchicalViewChange(NotifyCollectionChangedEventArgs e)
+        {
+            var adapter = _hierarchicalAdapter;
+            if (adapter == null)
+            {
+                return;
+            }
+
+            var viewChanges = adapter.FilteredViewChanges ??= new DataGridHierarchicalViewChanges();
+            if (HasModelCallbackThreadAccess())
+            {
+                viewChanges.Record(e);
+            }
+            else
+            {
+                viewChanges.MarkRefreshRequired();
+            }
+        }
+
+        private bool TryGetFilteredHierarchicalViewChanges(ref FlattenedChangedEventArgs e)
+        {
+            if (_hierarchicalAdapter == null || e?.Changes == null || e.IndexMap == null)
+            {
+                return false;
+            }
+
+            var rowCount = DataConnection.Count;
+            var viewChanges = _hierarchicalAdapter.FilteredViewChanges;
+            // While the view shows every flattened node, flattened indexes are row indexes.
+            var showsEveryNode = SlotCount == e.IndexMap.OldCount && rowCount == e.IndexMap.NewCount;
+            if (viewChanges?.RequiresRefresh == true)
+            {
+                return showsEveryNode;
+            }
+
+            if (showsEveryNode && viewChanges?.Matches(e.Changes) == true)
+            {
+                return true;
+            }
+
+            var rowChanges = new FlattenedChangedEventArgs(
+                viewChanges?.ToChanges() ?? Array.Empty<FlattenedChange>(),
+                e.Version,
+                rowCount);
+            if (rowChanges.IndexMap.OldCount != SlotCount)
+            {
+                return false;
+            }
+
+            e = rowChanges;
+            return true;
         }
 
         private bool FlushPendingScrollForHierarchyChange()
@@ -3632,7 +3702,7 @@ internal
                 return false;
             }
 
-            var estimator = RowHeightEstimator;
+            var estimator = EffectiveRowHeightEstimator;
             var estimatedNewBaseOffset = estimator != null
                 ? EstimateOffsetToVisibleSlot(newSlot, estimator)
                 : newSlot * RowHeightEstimate;
@@ -3704,7 +3774,7 @@ internal
                 return false;
             }
 
-            var estimator = RowHeightEstimator;
+            var estimator = EffectiveRowHeightEstimator;
             var estimatedOldBaseOffset = estimator != null
                 ? EstimateOffsetToVisibleSlot(oldSlot, estimator)
                 : oldSlot * RowHeightEstimate;
@@ -3761,7 +3831,7 @@ internal
                 viewportOffset = -NegVerticalOffset;
             }
 
-            var estimator = RowHeightEstimator;
+            var estimator = EffectiveRowHeightEstimator;
             var estimatedOldBaseOffset = estimator != null
                 ? EstimateOffsetToVisibleSlot(slot, estimator)
                 : slot * RowHeightEstimate;
@@ -4061,7 +4131,7 @@ internal
 
         private void UpdateRowHeightEstimatorForHierarchicalChange(IReadOnlyList<FlattenedChange> changes)
         {
-            if (RowHeightEstimator == null || changes == null || changes.Count == 0)
+            if (EffectiveRowHeightEstimator == null || changes == null || changes.Count == 0)
             {
                 return;
             }
@@ -4081,12 +4151,12 @@ internal
 
                 if (change.OldCount > 0)
                 {
-                    RowHeightEstimator.OnItemsRemoved(slot, change.OldCount);
+                    EffectiveRowHeightEstimator.OnItemsRemoved(slot, change.OldCount);
                 }
 
                 if (change.NewCount > 0)
                 {
-                    RowHeightEstimator.OnItemsInserted(slot, change.NewCount);
+                    EffectiveRowHeightEstimator.OnItemsInserted(slot, change.NewCount);
                 }
             }
         }
@@ -4148,6 +4218,7 @@ internal
                     if (_hierarchicalRowsEnabled)
                     {
                         RefreshRowsAndColumns(clearRows: false);
+                        _hierarchicalAdapter?.FilteredViewChanges?.Clear();
                         RefreshSelectionFromModel();
                         RequestHierarchicalIndentationRefresh();
                     }
