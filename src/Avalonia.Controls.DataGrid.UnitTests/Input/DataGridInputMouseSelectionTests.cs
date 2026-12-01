@@ -2877,7 +2877,7 @@ public class DataGridInputMouseSelectionTests
 
     private static void EnsureSlotCount(DataGrid grid, int slot)
     {
-        var slotCountProperty = typeof(DataGrid).GetProperty("SlotCount", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic);
+        var slotCountProperty = typeof(DataGrid).GetProperty("SlotCount", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic);
         var currentSlotCount = (int?)slotCountProperty?.GetValue(grid) ?? 0;
         var newSlotCount = Math.Max(currentSlotCount + 1, slot + 1);
         slotCountProperty?.SetValue(grid, newSlotCount);

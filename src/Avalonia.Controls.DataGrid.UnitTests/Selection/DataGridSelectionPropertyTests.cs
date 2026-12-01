@@ -745,7 +745,7 @@ public class DataGridSelectionPropertyTests
 
     private static void SetPrivateProperty<TValue>(object target, string propertyName, TValue value)
     {
-        var property = target.GetType().GetProperty(propertyName, BindingFlags.Instance | BindingFlags.NonPublic);
+        var property = target.GetType().GetProperty(propertyName, BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
         Assert.NotNull(property);
         property!.SetValue(target, value);
     }

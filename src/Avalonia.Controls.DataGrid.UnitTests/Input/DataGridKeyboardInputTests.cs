@@ -805,7 +805,7 @@ public class DataGridKeyboardInputTests
 
     private static void SetCurrentCellCoordinates(DataGrid grid, int columnIndex, int slot)
     {
-        var slotProperty = typeof(DataGrid).GetProperty("CurrentSlot", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic);
+        var slotProperty = typeof(DataGrid).GetProperty("CurrentSlot", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic);
         var columnProperty = typeof(DataGrid).GetProperty("CurrentColumnIndex", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic);
         slotProperty?.SetValue(grid, slot);
         columnProperty?.SetValue(grid, columnIndex);
@@ -878,7 +878,7 @@ public class DataGridKeyboardInputTests
 
     private static void ForceSlotCount(DataGrid grid, int slotCount)
     {
-        var slotCountProperty = typeof(DataGrid).GetProperty("SlotCount", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic);
+        var slotCountProperty = typeof(DataGrid).GetProperty("SlotCount", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic);
         slotCountProperty?.SetValue(grid, slotCount);
         grid.VisibleSlotCount = slotCount;
         grid.UpdateLayout();
