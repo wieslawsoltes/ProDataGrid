@@ -6789,6 +6789,25 @@ references:
   commentId: F:Avalonia.Controls.DataGrid.RowEditEndingEvent
   fullName: Avalonia.Controls.DataGrid.RowEditEndingEvent
   nameWithType: DataGrid.RowEditEndingEvent
+- uid: Avalonia.Controls.DataGrid.RowGroupSublevelIndent
+  name: RowGroupSublevelIndent
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_RowGroupSublevelIndent
+  commentId: P:Avalonia.Controls.DataGrid.RowGroupSublevelIndent
+  fullName: Avalonia.Controls.DataGrid.RowGroupSublevelIndent
+  nameWithType: DataGrid.RowGroupSublevelIndent
+- uid: Avalonia.Controls.DataGrid.RowGroupSublevelIndent*
+  name: RowGroupSublevelIndent
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_RowGroupSublevelIndent_
+  commentId: Overload:Avalonia.Controls.DataGrid.RowGroupSublevelIndent
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGrid.RowGroupSublevelIndent
+  nameWithType: DataGrid.RowGroupSublevelIndent
+- uid: Avalonia.Controls.DataGrid.RowGroupSublevelIndentProperty
+  name: RowGroupSublevelIndentProperty
+  href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_RowGroupSublevelIndentProperty
+  commentId: F:Avalonia.Controls.DataGrid.RowGroupSublevelIndentProperty
+  fullName: Avalonia.Controls.DataGrid.RowGroupSublevelIndentProperty
+  nameWithType: DataGrid.RowGroupSublevelIndentProperty
 - uid: Avalonia.Controls.DataGrid.RowGroupTheme
   name: RowGroupTheme
   href: api/Avalonia.Controls.DataGrid.html#Avalonia_Controls_DataGrid_RowGroupTheme
