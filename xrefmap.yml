@@ -9652,6 +9652,19 @@ references:
   isSpec: "True"
   fullName: Avalonia.Controls.DataGridCell.OnCreateAutomationPeer
   nameWithType: DataGridCell.OnCreateAutomationPeer
+- uid: Avalonia.Controls.DataGridCell.OnDataContextBeginUpdate
+  name: OnDataContextBeginUpdate()
+  href: api/Avalonia.Controls.DataGridCell.html#Avalonia_Controls_DataGridCell_OnDataContextBeginUpdate
+  commentId: M:Avalonia.Controls.DataGridCell.OnDataContextBeginUpdate
+  fullName: Avalonia.Controls.DataGridCell.OnDataContextBeginUpdate()
+  nameWithType: DataGridCell.OnDataContextBeginUpdate()
+- uid: Avalonia.Controls.DataGridCell.OnDataContextBeginUpdate*
+  name: OnDataContextBeginUpdate
+  href: api/Avalonia.Controls.DataGridCell.html#Avalonia_Controls_DataGridCell_OnDataContextBeginUpdate_
+  commentId: Overload:Avalonia.Controls.DataGridCell.OnDataContextBeginUpdate
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridCell.OnDataContextBeginUpdate
+  nameWithType: DataGridCell.OnDataContextBeginUpdate
 - uid: Avalonia.Controls.DataGridCell.OnGettingFocus(Avalonia.Input.FocusChangingEventArgs)
   name: OnGettingFocus(FocusChangingEventArgs)
   href: api/Avalonia.Controls.DataGridCell.html#Avalonia_Controls_DataGridCell_OnGettingFocus_Avalonia_Input_FocusChangingEventArgs_
@@ -15280,6 +15293,19 @@ references:
   isSpec: "True"
   fullName: Avalonia.Controls.DataGridColumnHeader.OnCreateAutomationPeer
   nameWithType: DataGridColumnHeader.OnCreateAutomationPeer
+- uid: Avalonia.Controls.DataGridColumnHeader.OnPointerCaptureLost(Avalonia.Input.PointerCaptureLostEventArgs)
+  name: OnPointerCaptureLost(PointerCaptureLostEventArgs)
+  href: api/Avalonia.Controls.DataGridColumnHeader.html#Avalonia_Controls_DataGridColumnHeader_OnPointerCaptureLost_Avalonia_Input_PointerCaptureLostEventArgs_
+  commentId: M:Avalonia.Controls.DataGridColumnHeader.OnPointerCaptureLost(Avalonia.Input.PointerCaptureLostEventArgs)
+  fullName: Avalonia.Controls.DataGridColumnHeader.OnPointerCaptureLost(Avalonia.Input.PointerCaptureLostEventArgs)
+  nameWithType: DataGridColumnHeader.OnPointerCaptureLost(PointerCaptureLostEventArgs)
+- uid: Avalonia.Controls.DataGridColumnHeader.OnPointerCaptureLost*
+  name: OnPointerCaptureLost
+  href: api/Avalonia.Controls.DataGridColumnHeader.html#Avalonia_Controls_DataGridColumnHeader_OnPointerCaptureLost_
+  commentId: Overload:Avalonia.Controls.DataGridColumnHeader.OnPointerCaptureLost
+  isSpec: "True"
+  fullName: Avalonia.Controls.DataGridColumnHeader.OnPointerCaptureLost
+  nameWithType: DataGridColumnHeader.OnPointerCaptureLost
 - uid: Avalonia.Controls.DataGridColumnHeader.OwningColumn
   name: OwningColumn
   href: api/Avalonia.Controls.DataGridColumnHeader.html#Avalonia_Controls_DataGridColumnHeader_OwningColumn

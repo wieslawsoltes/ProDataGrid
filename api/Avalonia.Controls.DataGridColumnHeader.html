@@ -565,9 +565,6 @@ public class DataGridColumnHeader : ContentControl, INotifyPropertyChanged, IDat
       <span class="xref">InputElement.GetLastFocusableElementOverride()</span>
     </div>
     <div>
-      <span class="xref">InputElement.OnPointerCaptureLost(PointerCaptureLostEventArgs)</span>
-    </div>
-    <div>
       <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">InputElement.ProcessTabStopOverride(IInputElement, IInputElement, bool, bool, ref IInputElement)</a>
     </div>
     <div>
@@ -1879,6 +1876,41 @@ In simple terms, this means the method is called just before the control is disp
     <dd><p>The type-specific <span class="xref">Avalonia.Automation.Peers.AutomationPeer</span> implementation.</p>
 </dd>
   </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Avalonia_Controls_DataGridColumnHeader_OnPointerCaptureLost_" data-uid="Avalonia.Controls.DataGridColumnHeader.OnPointerCaptureLost*"></a>
+
+  <h3 id="Avalonia_Controls_DataGridColumnHeader_OnPointerCaptureLost_Avalonia_Input_PointerCaptureLostEventArgs_" data-uid="Avalonia.Controls.DataGridColumnHeader.OnPointerCaptureLost(Avalonia.Input.PointerCaptureLostEventArgs)">
+  OnPointerCaptureLost(PointerCaptureLostEventArgs)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/wieslawsoltes/ProDataGrid/blob/master/src/Avalonia.Controls.DataGrid/DataGridColumnHeader.cs/#L860"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Invoked when an unhandled <span class="xref">Avalonia.Input.InputElement.PointerCaptureLostEvent</span> reaches an element in its
+route that is derived from this class. Implement this method to add class handling
+for this event.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void OnPointerCaptureLost(PointerCaptureLostEventArgs e)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>e</code> <span class="xref">PointerCaptureLostEventArgs</span></dt>
+    <dd><p>Data about the event.</p>
+</dd>
+  </dl>
+
 
 
 
