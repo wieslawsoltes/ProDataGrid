@@ -1628,8 +1628,8 @@ internal
                 return;
             }
 
-            // ApplyState can re-enter selection (DataGridRow.IsSelected setter), which may display
-            // new rows and add them to the presenter, so iterate over a snapshot of the children.
+            // ApplyState raises property changes that can add rows to the presenter,
+            // so iterate over a snapshot of the children.
             foreach (var row in _rowsPresenter.Children.OfType<DataGridRow>().ToArray())
             {
                 row.ApplyState();
